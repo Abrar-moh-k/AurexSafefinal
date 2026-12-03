@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="vendor-01-onboarding-hub">
+  <title>vendor-01-onboarding-hub</title>
+  <rect width="390" height="844" fill="#FAF8F5"/>
+
+  <rect x="0" y="0" width="390" height="44" rx="0" fill="#FAF8F5"/>
+  <text x="366" y="27" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#151726" text-anchor="end" direction="rtl">9:41</text>
+  <text x="24" y="27" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">▮▮▮  ⌁</text>
+  <rect x="0" y="44" width="390" height="74" rx="0" fill="#FFFFFF"/>
+  <rect x="0" y="117" width="390" height="1" rx="0" fill="#E6E2DC"/>
+  <text x="338" y="80" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#151726" text-anchor="end" direction="rtl">اعتماد المنشأة</text>
+  <text x="338" y="102" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#5E6478" text-anchor="end" direction="rtl">التوثيق التجاري KYB</text>
+  <rect x="20" y="132" width="350" height="132" rx="22" fill="#5B2EFF" stroke="#E6E2DC" stroke-width="1"/>
+  <text x="346" y="166" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="400" fill="#FFFFFF" text-anchor="end" direction="rtl" opacity="0.85">نسبة الاكتمال</text>
+  <text x="346" y="200" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF" text-anchor="end" direction="rtl">62%</text>
+  <rect x="36" y="216" width="318" height="8" rx="4" fill="#FFFFFF" opacity="0.25"/>
+  <rect x="36" y="216" width="197" height="8" rx="4" fill="#D99B26"/>
+  <text x="346" y="248" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#FFFFFF" text-anchor="end" direction="rtl" opacity="0.85">9 خطوات • الخطوة 6 من 9</text>
+  <rect x="20" y="280" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="303" r="11" fill="#10B98133"/>
+  <text x="344" y="307" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#10B981" text-anchor="middle" direction="rtl">✓</text>
+  <text x="322" y="308" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#5E6478" text-anchor="end" direction="rtl">1. التحقق من التواصل</text>
+  <text x="32" y="308" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="334" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="357" r="11" fill="#10B98133"/>
+  <text x="344" y="361" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#10B981" text-anchor="middle" direction="rtl">✓</text>
+  <text x="322" y="362" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#5E6478" text-anchor="end" direction="rtl">2. نوع الكيان والنشاط</text>
+  <text x="32" y="362" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="388" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="411" r="11" fill="#10B98133"/>
+  <text x="344" y="415" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#10B981" text-anchor="middle" direction="rtl">✓</text>
+  <text x="322" y="416" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#5E6478" text-anchor="end" direction="rtl">3. البيانات القانونية</text>
+  <text x="32" y="416" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="442" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="465" r="11" fill="#10B98133"/>
+  <text x="344" y="469" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#10B981" text-anchor="middle" direction="rtl">✓</text>
+  <text x="322" y="470" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#5E6478" text-anchor="end" direction="rtl">4. الممثل النظامي</text>
+  <text x="32" y="470" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="496" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="519" r="11" fill="#10B98133"/>
+  <text x="344" y="523" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#10B981" text-anchor="middle" direction="rtl">✓</text>
+  <text x="322" y="524" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#5E6478" text-anchor="end" direction="rtl">5. خزنة الوثائق</text>
+  <text x="32" y="524" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="550" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="573" r="11" fill="#E8E0FF"/>
+  <text x="344" y="577" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#5E6478" text-anchor="middle" direction="rtl">•</text>
+  <text x="322" y="578" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#151726" text-anchor="end" direction="rtl">6. الهوية التجارية</text>
+  <text x="32" y="578" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="604" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="627" r="11" fill="#E8E0FF"/>
+  <text x="344" y="631" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#5E6478" text-anchor="middle" direction="rtl">•</text>
+  <text x="322" y="632" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#151726" text-anchor="end" direction="rtl">7. السياسات والتشغيل</text>
+  <text x="32" y="632" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="658" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="681" r="11" fill="#E8E0FF"/>
+  <text x="344" y="685" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#5E6478" text-anchor="middle" direction="rtl">•</text>
+  <text x="322" y="686" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#151726" text-anchor="end" direction="rtl">8. الحساب البنكي</text>
+  <text x="32" y="686" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+  <rect x="20" y="712" width="350" height="46" rx="12" fill="#FFFFFF" stroke="#E6E2DC" stroke-width="1"/>
+  <circle cx="344" cy="735" r="11" fill="#E8E0FF"/>
+  <text x="344" y="739" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" fill="#5E6478" text-anchor="middle" direction="rtl">•</text>
+  <text x="322" y="740" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#151726" text-anchor="end" direction="rtl">9. المراجعة والإرسال</text>
+  <text x="32" y="740" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400" fill="#5E6478" text-anchor="start" direction="rtl">‹</text>
+</svg>

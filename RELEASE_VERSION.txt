@@ -1,0 +1,3 @@
+commit=1b5ac1a1c339c685b416d68a6812409b42390e86
+date=2026-11-22
+package=AurexSafe_Complete_Release_2026-11-22.zip

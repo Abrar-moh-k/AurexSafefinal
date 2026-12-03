@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.bak
+*.backup*
+
+# Backups & Database Dumps
+backups/
+*.sql
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Flutter / Dart / Android / iOS Build Artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/local.properties
+**/*.iml
+
+# Laravel Vendor & Runtime Storage
+backend/vendor/
+backend/node_modules/
+backend/storage/*.key
+
+# Python verification tooling cache
+tools/__pycache__/
+scripts/__pycache__/
+
+# Release archives are generated, not source
+dist/

@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "message": "تم تسجيل الدخول بنجاح.",
+  "token": "1|3NoEsD3Js915Om1yzmZfXfUTrAuXLwQdurprRc8s23b4c08f",
+  "user": {
+    "id": 3,
+    "name": "AurexSafe Admin",
+    "email": "admin@aurexsafe.test",
+    "phone": null,
+    "profile_image": null,
+    "address": [],
+    "role": "admin",
+    "status": "active",
+    "email_verified_at": null
+  },
+  "roles": [
+    "Super Admin"
+  ],
+  "permissions": [
+    "view-dashboard",
+    "manage-users",
+    "manage-vendors",
+    "approve-vendors",
+    "manage-categories",
+    "manage-products",
+    "approve-products",
+    "manage-services",
+    "approve-services",
+    "manage-orders",
+    "manage-service-requests",
+    "manage-complaints",
+    "manage-notifications",
+    "view-reports",
+    "export-reports",
+    "view-payments",
+    "view-commissions",
+    "manage-commissions",
+    "view-wallets",
+    "manage-disputes",
+    "manage-refunds",
+    "approve-refunds",
+    "manage-withdrawals",
+    "approve-withdrawals",
+    "manage-content",
+    "manage-banners",
+    "manage-coupons",
+    "view-audit-logs",
+    "manage-roles",
+    "manage-settings"
+  ]
+}

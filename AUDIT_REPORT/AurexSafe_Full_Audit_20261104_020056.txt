@@ -1,0 +1,4712 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261104020056
+Username: ABRAR\dell
+RunAs User: ABRAR\dell
+Configuration Name: 
+Machine: ABRAR (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\dell\AppData\Local\Programs\Microsoft VS Code\034f571df5\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 18632
+PSVersion: 5.1.26100.9168
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9168
+BuildVersion: 10.0.26100.9168
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\xampp\htdocs\AurexSafe_Audit_2026\AUDIT_REPORT\AurexSafe_Full_Audit_20261104_020056.txt
+
+
+==================================================
+1. PROJECT IDENTITY
+==================================================
+ROOT: C:\xampp\htdocs\AurexSafe_Audit_2026
+DATE: 11/04/2026 02:00:56
+COMPUTER: ABRAR
+USER: dell
+POWERSHELL: 5.1.26100.9168
+
+
+==================================================
+2. TOP LEVEL STRUCTURE
+==================================================
+
+Mode   Name                                                L
+                                                           e
+                                                           n
+                                                           g
+                                                           t
+                                                           h
+----   ----                                                -
+d----- .venv
+d----- .vscode
+d----- AUDIT_REPORT
+d----- backend
+d----- backups
+d----- Chatbot_Missing_Files
+d----- docs
+d----- flutter
+d----- python
+d----- scripts
+d----- tools
+d----- Vendor_Chatbot_Review
+------ .env                                                2
+------ AurexSafe-Communication-Support-Batch.md            7
+------ AurexSafe-Complete-Local-Guide-AR.md                2
+------ AurexSafe-Complete-System-Final-Report-AR.md        5
+------ AurexSafe-Complete-System-Gap-Matrix-AR.md          4
+------ AurexSafe-Customer-Order-Batch.md                   5
+------ AurexSafe-Final-Validation-AR.md                    2
+------ AurexSafe-Security-Audit-Final-AR.md                2
+------ AurexSafe-Separated-Local-Guide-AR.md               3
+------ AurexSafe-Service-Batch.md                          6
+------ AurexSafe-Vendor-Completeness-Audit-AR.md           4
+------ AurexSafe-Vendor-Final-README-AR.md                 9
+------ AurexSafe-Vendor-Phase1-Audit-AR.md                 1
+------ AurexSafe-Vendor-Phase2-Architecture-Contract-AR.md 2
+------ AurexSafe-Vendor-Phase3-Auth-AR.md                  5
+------ AurexSafe-Vendor-Phase4-Dashboard-Catalog-AR.md     5
+------ AurexSafe-Vendor-Phase5-Operations-AR.md            4
+------ AurexSafe-Vendor-Phase6-AI-Chatbot-AR.md            4
+------ AurexSafe-Vendor-Phase7-Account-Finance-AR.md       3
+------ AurexSafe-Vendor-Phase8-Quality-Security-AR.md      4
+------ AurexSafe-Vendor-Phase9-Final-Report-AR.md          6
+------ AurexSafe-Vendor-PostReports-Evaluation-AR.md       5
+------ AurexSafe-Vendor-Reports-Contract-AR.md             2
+------ AurexSafe-Vendor-Reports-Implementation-AR.md       2
+------ AurexSafe_Chatbot_Review.zip                        3
+------ Chatbot_Missing_Files.zip                           6
+------ CHATBOT_PYTHON_ARCHITECTURE_AR.md                   5
+------ CUSTOMER_BROWSE_BATCH_README_AR.md                  5
+------ CUSTOMER_BROWSE_TEST_REPORT_AR.md                   1
+------ FINAL_LOCAL_SETUP_AR.md                             7
+------ FORGOT_PASSWORD_SCREEN_README_AR.md                 4
+------ LOGIN_SCREEN_README_AR.md                           5
+------ NAVIGATION_CONTRACT_AR.md                           1
+------ PRODUCT_CART_BATCH_README_AR.md                     4
+------ PRODUCT_CART_TEST_REPORT_AR.md                      1
+------ README.md                                           2
+------ README_AR.md                                        1
+------ README_SEPARATED_APPS_AR.md                         4
+------ README_V1_AR.md                                     1
+------ README_V2_AR.md                                     2
+------ REGISTER_SCREEN_README_AR.md                        4
+------ RESET_PASSWORD_SCREEN_README_AR.md                  3
+------ RUN_CUSTOMER_PROJECT_AR.md                          3
+------ RUN_WITH_LAN_IP_192.168.84.1_AR.md                  8
+------ security-audit-api-ar.md                            3
+------ security-audit-authz-ar.md                          3
+------ security-audit-client-ai-ar.md                      3
+------ security-audit-discover.md                          3
+------ security-threat-model-ar.md                         5
+------ separated-verification-evidence.txt                 3
+------ Vendor_Chatbot_Review.zip                           6
+------ VSCODE_SETUP_AR.md                                  1
+------ ادوات تشغيل.txt                                     1
+------ اصدارات.txt                                         5
+
+
+
+
+==================================================
+3. IMPORTANT DIRECTORIES
+==================================================
+
+
+
+==================================================
+4. PHP ENVIRONMENT
+==================================================
+PHP PATH: C:\php83\php.exe
+
+
+
+
+
+==================================================
+5. COMPOSER ENVIRONMENT
+==================================================
+Path                        Exists
+----                        ------
+backend                       True
+backend\app                   True
+backend\routes                True
+backend\database\migrations   True
+backend\tests                 True
+flutter                       True
+python                        True
+docs                          True
+scripts                       True
+backups                       True
+Chatbot_Missing_Files         True
+Vendor_Chatbot_Review         True
+
+
+
+
+Name        : composer.bat
+Source      : C:\ProgramData\ComposerSetup\bin\composer.bat
+CommandType : Application
+
+
+
+
+
+==================================================
+COMPOSER VALIDATE
+==================================================
+COMMAND: composer validate --no-check-publish
+./composer.json is valid
+EXIT CODE: 0
+
+
+==================================================
+COMPOSER PLATFORM REQUIREMENTS
+==================================================
+COMMAND: composer check-platform-reqs
+composer : Checking platform requirements for packages in the vendor dir
+At line:1 char:1
++ composer check-platform-reqs
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Checking platfo... the vendor dir:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+composer-runtime-api 2.2.2                                                                                                  success                                       
+ext-ctype            *                                                                                                      success provided by symfony/polyfill-ctype    
+ext-dom              20031129                                                                                               success                                       
+ext-fileinfo         8.2.12                                                                                                 success                                       
+ext-filter           8.2.12                                                                                                 success                                       
+ext-hash             8.2.12                                                                                                 success                                       
+ext-iconv            8.2.12                                                                                                 success                                       
+ext-json             8.2.12                                                                                                 success                                       
+ext-libxml           8.2.12                                                                                                 success                                       
+ext-mbstring         *                                                                                                      success provided by symfony/polyfill-mbstring 
+ext-openssl          8.2.12                                                                                                 success                                       
+ext-pcre             8.2.12                                                                                                 success                                       
+ext-phar             8.2.12                                                                                                 success                                       
+ext-session          8.2.12                                                                                                 success                                       
+ext-tokenizer        8.2.12                                                                                                 success                                       
+ext-xml              8.2.12                                                                                                 success                                       
+ext-xmlwriter        8.2.12                                                                                                 success                                       
+lib-pcre             10.40                                                                                                  success                                       
+php                  8.2.12   laravel/pint requires php ([>= 8.3.0.0-dev < 9.0.0.0-dev]) laravel/pint requires php (^8.3.0) failed
+EXIT CODE: 1
+
+
+==================================================
+COMPOSER DEPENDENCIES
+==================================================
+COMMAND: composer show --direct
+fakerphp/faker       1.24.1  Faker is a PHP library tha...
+laravel/framework    12.66.0 The Laravel Framework.
+laravel/pail         1.2.7   Easily delve into your Lar...
+laravel/pint         1.30.5  An opinionated code format...
+laravel/sail         1.66.0  Docker files for running a...
+laravel/sanctum      4.3.3   Laravel Sanctum provides a...
+laravel/tinker       2.11.1  Powerful REPL for the Lara...
+mockery/mockery      1.6.12  Mockery is a simple yet fl...
+nunomaduro/collision 8.9.5   Cli error handling for con...
+phpunit/phpunit      11.5.56 The PHP Unit Testing frame...
+EXIT CODE: 0
+
+
+==================================================
+6. BACKEND FILE INVENTORY
+==================================================
+
+Mode   Name                       Length
+----   ----                       ------
+d----- app
+d----- bootstrap
+d----- config
+d----- database
+d----- public
+d----- resources
+d----- routes
+d----- storage
+d----- tests
+d----- thunder-requests
+d----- vendor
+------ .editorconfig              252
+-a---- .env                       1562
+------ .env.backup-before-key-fix 1487
+------ .env.example               593
+------ .gitattributes             186
+------ .gitignore                 283
+------ .phpunit.result.cache      9415
+------ artisan                    425
+------ AurexSafe Backend API      1137
+------ composer.json              2884
+------ composer.lock              312422
+------ database.zip               26602
+------ package.json               414
+------ phpunit.xml                1322
+------ README.md                  3911
+------ vite.config.js             436
+
+
+
+
+==================================================
+BACKEND CORE FILES
+==================================================
+
+
+
+==================================================
+7. PHP SYNTAX CHECK - ALL PHP FILES
+==================================================
+PHP FILES CHECKED: 236
+PHP SYNTAX ERRORS: 0
+
+
+==================================================
+8. LARAVEL FRAMEWORK CHECKS
+==================================================
+
+
+==================================================
+LARAVEL VERSION
+==================================================
+COMMAND: C:\php83\php.exe artisan --version
+Laravel Framework 12.66.0
+EXIT CODE: 0
+
+
+==================================================
+LARAVEL ABOUT
+==================================================
+COMMAND: C:\php83\php.exe artisan about
+
+  Environment .............................................  
+  Application Name ................................ Laravel  
+  Laravel Version ................................. 12.66.0  
+  PHP Version ...................................... 8.3.33  
+  Composer Version ................................. 2.10.2  
+  Environment ....................................... local  
+  Debug Mode ...................................... ENABLED  
+  URL ........................................... localhost  
+  Maintenance Mode .................................... OFF  
+  Timezone ............................................ UTC  
+  Locale ............................................... en  
+
+  Cache ...................................................  
+  Config ....................................... NOT CACHED  
+  Events ....................................... NOT CACHED  
+  Routes ....................................... NOT CACHED  
+  Views ........................................ NOT CACHED  
+
+  Drivers .................................................  
+  Broadcasting ........................................ log  
+  Cache .......................................... database  
+  Database .......................................... mysql  
+  Logs ..................................... stack / single  
+  Mail ................................................ log  
+  Queue .......................................... database  
+  Session ........................................ database  
+
+  Storage .................................................  
+  C:\xampp\htdocs\AurexSafe_Audit_2026\backend\public\storage  LINKED
+EXIT CODE: 0
+
+
+==================================================
+LARAVEL ROUTE LIST
+==================================================
+COMMAND: C:\php83\php.exe artisan route:list
+
+  GET|HEAD        / ...................... routes/web.php:5
+  GET|HEAD        api/admin/activity-logs Api\Admin\AdminAظخ
+  GET|HEAD        api/admin/banners Api\Admin\AdminMarketiظخ
+  POST            api/admin/banners Api\Admin\AdminMarketiظخ
+  PUT             api/admin/banners/{banner} Api\Admin\Admظخ
+  GET|HEAD        api/admin/categories categories.index ظ║ ظخ
+  POST            api/admin/categories categories.store ظ║ ظخ
+  GET|HEAD        api/admin/categories/{category} categoriظخ
+  PUT|PATCH       api/admin/categories/{category} categoriظخ
+  DELETE          api/admin/categories/{category} categoriظخ
+  PUT             api/admin/change-password Api\Admin\Admiظخ
+  GET|HEAD        api/admin/chat Api\Admin\AdminChatControظخ
+  GET|HEAD        api/admin/chat/{chatThread} Api\Admin\Adظخ
+  POST            api/admin/chatbot Api\Admin\AdminChatbotظخ
+  GET|HEAD        api/admin/chatbot/history Api\Admin\Admiظخ
+  GET|HEAD        api/admin/commission-entries Api\Admin\Aظخ
+  GET|HEAD        api/admin/commission-rules Api\Admin\Admظخ
+  POST            api/admin/commission-rules Api\Admin\Admظخ
+  PUT             api/admin/commission-rules/{commissionRule} Api\Admin\AdminCommissionController@updateظخ
+  GET|HEAD        api/admin/complaints Api\Admin\AdminCompظخ
+  GET|HEAD        api/admin/complaints/{complaint} Api\Admظخ
+  PUT             api/admin/complaints/{complaint} Api\Admظخ
+  PUT             api/admin/complaints/{complaint}/status ظخ
+  GET|HEAD        api/admin/coupons Api\Admin\AdminMarketiظخ
+  POST            api/admin/coupons Api\Admin\AdminMarketiظخ
+  PUT             api/admin/coupons/{coupon} Api\Admin\Admظخ
+  GET|HEAD        api/admin/dashboard Api\Admin\AdminDashbظخ
+  GET|HEAD        api/admin/deliveries Api\Admin\AdminDeliظخ
+  GET|HEAD        api/admin/delivery-drivers Api\Admin\Admظخ
+  GET|HEAD        api/admin/disputes Api\Admin\AdminDisputظخ
+  POST            api/admin/disputes/from-complaint/{complaint} Api\Admin\AdminDisputeController@storeFromComظخ
+  GET|HEAD        api/admin/disputes/{dispute} Api\Admin\Aظخ
+  PUT             api/admin/disputes/{dispute}/status Api\ظخ
+  POST            api/admin/login Api\Admin\AdminAuthContrظخ
+  POST            api/admin/logout Api\Admin\AdminAuthContظخ
+  GET|HEAD        api/admin/me Api\Admin\AdminAuthControllظخ
+  GET|HEAD        api/admin/notifications Api\Admin\AdminNظخ
+  POST            api/admin/notifications/read-all Api\Admظخ
+  POST            api/admin/notifications/{notification}/read Api\Admin\AdminNotificationController@ظخ
+  GET|HEAD        api/admin/orders Api\Admin\AdminOrderConظخ
+  GET|HEAD        api/admin/orders/{order} Api\Admin\Adminظخ
+  PUT             api/admin/orders/{order} Api\Admin\Adminظخ
+  POST            api/admin/orders/{order}/delivery/assign Api\Admin\AdminDeliveryController@assigظخ
+  PUT             api/admin/orders/{order}/status Api\Admiظخ
+  GET|HEAD        api/admin/payments Api\Admin\AdminPaymenظخ
+  GET|HEAD        api/admin/payments/{payment} Api\Admin\Aظخ
+  POST            api/admin/payments/{payment}/refund-requests Api\Admin\AdminFinanceWorkflowController@requestRظخ
+  POST            api/admin/payments/{payment}/reject Api\ظخ
+  POST            api/admin/payments/{payment}/verify Api\ظخ
+  GET|HEAD        api/admin/products Api\Admin\AdminProducظخ
+  GET|HEAD        api/admin/products/{product} Api\Admin\Aظخ
+  POST            api/admin/products/{product}/approve Apiظخ
+  POST            api/admin/products/{product}/reactivate ظخ
+  POST            api/admin/products/{product}/reject Api\ظخ
+  POST            api/admin/products/{product}/suspend Apiظخ
+  GET|HEAD        api/admin/profile Api\Admin\AdminAuthConظخ
+  PUT             api/admin/profile Api\Admin\AdminAuthConظخ
+  PUT             api/admin/refund-requests/{refund}/review Api\Admin\AdminFinanceWorkflowController@reviewRefuظخ
+  GET|HEAD        api/admin/reports Api\Admin\AdminReportsظخ
+  GET|HEAD        api/admin/reports/export Api\Admin\Adminظخ
+  GET|HEAD        api/admin/roles Api\Admin\AdminRoleContrظخ
+  PUT             api/admin/roles/{role}/permissions Api\Aظخ
+  GET|HEAD        api/admin/service-requests Api\Admin\Admظخ
+  GET|HEAD        api/admin/service-requests/{serviceRequest} Api\Admin\AdminServiceRequestController@ظخ
+  PUT             api/admin/service-requests/{serviceRequest} Api\Admin\AdminServiceRequestController@updateStظخ
+  PUT             api/admin/service-requests/{serviceRequest}/status Api\Admin\AdminServiceRequestController@uظخ
+  GET|HEAD        api/admin/services Api\Admin\AdminServicظخ
+  GET|HEAD        api/admin/services/{service} Api\Admin\Aظخ
+  POST            api/admin/services/{service}/approve Apiظخ
+  POST            api/admin/services/{service}/reactivate ظخ
+  POST            api/admin/services/{service}/reject Api\ظخ
+  POST            api/admin/services/{service}/suspend Apiظخ
+  GET|HEAD        api/admin/settings Api\Admin\AdminSettinظخ
+  PUT             api/admin/settings Api\Admin\AdminSettinظخ
+  GET|HEAD        api/admin/users Api\Admin\AdminUserContrظخ
+  GET|HEAD        api/admin/users/{user} Api\Admin\AdminUsظخ
+  PUT             api/admin/users/{user}/status Api\Admin\ظخ
+  GET|HEAD        api/admin/vendors Api\Admin\AdminVendorCظخ
+  GET|HEAD        api/admin/vendors/{vendor} Api\Admin\Admظخ
+  POST            api/admin/vendors/{vendor}/approve Api\Aظخ
+  POST            api/admin/vendors/{vendor}/reactivate Apظخ
+  POST            api/admin/vendors/{vendor}/reject Api\Adظخ
+  POST            api/admin/vendors/{vendor}/suspend Api\Aظخ
+  GET|HEAD        api/admin/wallets Api\Admin\AdminWalletCظخ
+  GET|HEAD        api/admin/wallets/{wallet} Api\Admin\Admظخ
+  POST            api/admin/wallets/{wallet}/withdrawal-requests Api\Admin\AdminFinanceWorkflowController@requestWitظخ
+  PUT             api/admin/withdrawal-requests/{withdrawal}/review Api\Admin\AdminFinanceWorkflowController@reviewظخ
+  GET|HEAD        api/auth/check . Api\AuthController@check
+  POST            api/auth/login . Api\AuthController@login
+  POST            api/auth/logout Api\AuthController@logout
+  GET|HEAD        api/auth/me ....... Api\AuthController@me
+  POST            api/auth/register Api\AuthController@regظخ
+  DELETE          api/customer/account Api\Customer\Accounظخ
+  GET|HEAD        api/customer/addresses addresses.index  ظخ
+  POST            api/customer/addresses addresses.store  ظخ
+  PUT|PATCH       api/customer/addresses/{address} addressظخ
+  DELETE          api/customer/addresses/{address} addressظخ
+  PUT             api/customer/addresses/{address}/default Api\Customer\AddressController@setDefaulظخ
+  GET|HEAD        api/customer/auth/check Api\AuthControllظخ
+  POST            api/customer/cart Api\Customer\CartContrظخ
+  GET|HEAD        api/customer/cart Api\Customer\CartContrظخ
+  POST            api/customer/cart/apply-coupon Api\Custoظخ
+  PUT             api/customer/cart/{item} Api\Customer\Caظخ
+  DELETE          api/customer/cart/{item} Api\Customer\Caظخ
+  GET|HEAD        api/customer/categories Api\Customer\Catظخ
+  POST            api/customer/chat/open Api\Customer\Chatظخ
+  GET|HEAD        api/customer/chat/unread-count Api\Custoظخ
+  GET|HEAD        api/customer/chat/{thread} Api\Customer\ظخ
+  POST            api/customer/chat/{thread}/messages Api\ظخ
+  POST            api/customer/chatbot Api\Customer\Chatboظخ
+  GET|HEAD        api/customer/chatbot/history Api\Customeظخ
+  GET|HEAD        api/customer/complaints Api\Customer\Comظخ
+  POST            api/customer/complaints Api\Customer\Comظخ
+  GET|HEAD        api/customer/complaints/{complaint} Api\ظخ
+  GET|HEAD        api/customer/complaints/{complaint}/status Api\Customer\ComplaintController@staظخ
+  POST            api/customer/devices Api\Customer\Deviceظخ
+  PUT             api/customer/devices/{device}/revoke Apiظخ
+  GET|HEAD        api/customer/favorites Api\Customer\Favoظخ
+  GET|HEAD        api/customer/favorites/status Api\Customظخ
+  POST            api/customer/favorites/toggle Api\Customظخ
+  DELETE          api/customer/favorites/{type}/{id} Api\Cظخ
+  POST            api/customer/forgot-password Api\AuthConظخ
+  GET|HEAD        api/customer/home Api\Customer\HomeContrظخ
+  POST            api/customer/login Api\AuthController@cuظخ
+  GET|HEAD        api/customer/notifications Api\Customer\ظخ
+  DELETE          api/customer/notifications Api\Customer\ظخ
+  PUT             api/customer/notifications/read-all Api\ظخ
+  GET|HEAD        api/customer/notifications/unread-count ظخ
+  DELETE          api/customer/notifications/{notification} Api\Customer\NotificationController@destrظخ
+  PUT             api/customer/notifications/{notification}/read Api\Customer\NotificationControllظخ
+  POST            api/customer/orders Api\Customer\OrderCoظخ
+  GET|HEAD        api/customer/orders Api\Customer\OrderCoظخ
+  GET|HEAD        api/customer/orders/{order} Api\Customerظخ
+  GET|HEAD        api/customer/orders/{order}/payment Api\ظخ
+  POST            api/customer/orders/{order}/payments/intent Api\Customer\PaymentController@initظخ
+  GET|HEAD        api/customer/orders/{order}/status Api\Cظخ
+  GET|HEAD        api/customer/products/{product} Api\Custظخ
+  GET|HEAD        api/customer/profile Api\Customer\Accounظخ
+  PUT             api/customer/profile Api\Customer\Accounظخ
+  POST            api/customer/profile/image Api\Customer\ظخ
+  POST            api/customer/register Api\AuthControllerظخ
+  POST            api/customer/reset-password Api\AuthContظخ
+  GET|HEAD        api/customer/review-eligibility Api\Custظخ
+  POST            api/customer/reviews Api\Customer\Reviewظخ
+  GET|HEAD        api/customer/reviews/mine Api\Customer\Rظخ
+  PUT             api/customer/reviews/{review} Api\Customظخ
+  DELETE          api/customer/reviews/{review} Api\Customظخ
+  GET|HEAD        api/customer/search Api\Customer\SearchCظخ
+  POST            api/customer/service-requests Api\Customظخ
+  GET|HEAD        api/customer/service-requests Api\Customظخ
+  GET|HEAD        api/customer/service-requests/{serviceRequest} Api\Customer\ServiceRequestControllظخ
+  PUT             api/customer/service-requests/{serviceRequest}/confirm Api\Customer\ServiceRequestConظخ
+  GET|HEAD        api/customer/service-requests/{serviceRequest}/status Api\Customer\ServiceRequestConظخ
+  GET|HEAD        api/customer/services/{service} Api\Custظخ
+  GET|HEAD        api/customer/settings Api\Customer\Accouظخ
+  PUT             api/customer/settings Api\Customer\Accouظخ
+  POST            api/customer/settings/change-password Apظخ
+  POST            api/customer/settings/logout-all Api\Cusظخ
+  POST            api/customer/uploads Api\Customer\Uploadظخ
+  GET|HEAD        api/delivery/dashboard Api\Delivery\Deliظخ
+  GET|HEAD        api/delivery/deliveries Api\Delivery\Delظخ
+  GET|HEAD        api/delivery/deliveries/{delivery} Api\Dظخ
+  POST            api/delivery/deliveries/{delivery}/confirm Api\Delivery\DeliveryController@confirmDelivظخ
+  PUT             api/delivery/deliveries/{delivery}/status Api\Delivery\DeliveryController@updateStatظخ
+  POST            api/delivery/deliveries/{delivery}/status Api\Delivery\DeliveryController@updateStatظخ
+  POST            api/delivery/login Api\Delivery\Deliveryظخ
+  POST            api/delivery/logout Api\Delivery\Deliverظخ
+  GET|HEAD        api/delivery/me Api\Delivery\DeliveryAutظخ
+  POST            api/delivery/register Api\Delivery\Delivظخ
+  GET|HEAD        api/products/{product}/reviews Api\Custoظخ
+  GET|HEAD        api/services/{service}/reviews Api\Custoظخ
+  PUT             api/vendor/change-password Api\Vendor\Acظخ
+  GET|HEAD        api/vendor/chat Api\Vendor\ChatControlleظخ
+  GET|HEAD        api/vendor/chat/{thread} Api\Vendor\Chatظخ
+  POST            api/vendor/chat/{thread}/messages Api\Veظخ
+  POST            api/vendor/chatbot Api\Vendor\ChatbotConظخ
+  GET|HEAD        api/vendor/chatbot/history Api\Vendor\Chظخ
+  GET|HEAD        api/vendor/complaints Api\Vendor\Complaiظخ
+  GET|HEAD        api/vendor/complaints/{complaint} Api\Veظخ
+  GET|HEAD        api/vendor/complaints/{complaint}/status Api\Vendor\ComplaintController@statuظخ
+  GET|HEAD        api/vendor/dashboard Api\Vendor\Dashboarظخ
+  POST            api/vendor/forgot-password Api\Vendor\Auظخ
+  POST            api/vendor/login Api\Vendor\AuthControllظخ
+  POST            api/vendor/logout Api\Vendor\AuthControlظخ
+  GET|HEAD        api/vendor/me Api\Vendor\AuthController@ظخ
+  GET|HEAD        api/vendor/notifications Api\Vendor\Notiظخ
+  PUT             api/vendor/notifications/read-all Api\Veظخ
+  GET|HEAD        api/vendor/notifications/unread-count Apظخ
+  PUT             api/vendor/notifications/{notification}/read Api\Vendor\NotificationControllerظخ
+  GET|HEAD        api/vendor/orders Api\Vendor\OrderControظخ
+  GET|HEAD        api/vendor/orders/{order} Api\Vendor\Ordظخ
+  PUT             api/vendor/orders/{order}/status Api\Venظخ
+  GET|HEAD        api/vendor/products Api\Vendor\ProductCoظخ
+  POST            api/vendor/products Api\Vendor\ProductCoظخ
+  GET|HEAD        api/vendor/products/{product} Api\Vendorظخ
+  PUT             api/vendor/products/{product} Api\Vendorظخ
+  DELETE          api/vendor/products/{product} Api\Vendorظخ
+  PUT             api/vendor/products/{product}/visibility Api\Vendor\ProductController@visibilitظخ
+  GET|HEAD        api/vendor/profile Api\Vendor\AccountConظخ
+  PUT             api/vendor/profile Api\Vendor\AccountConظخ
+  POST            api/vendor/register Api\Vendor\AuthContrظخ
+  GET|HEAD        api/vendor/reports Api\Vendor\ReportsConظخ
+  GET|HEAD        api/vendor/reports/export Api\Vendor\Repظخ
+  GET|HEAD        api/vendor/reports/summary Api\Vendor\Acظخ
+  POST            api/vendor/reset-password Api\Vendor\Autظخ
+  GET|HEAD        api/vendor/service-requests Api\Vendor\Sظخ
+  GET|HEAD        api/vendor/service-requests/{serviceRequest} Api\Vendor\ServiceRequestControllerظخ
+  PUT             api/vendor/service-requests/{serviceRequest}/status Api\Vendor\ServiceRequestController@ظخ
+  GET|HEAD        api/vendor/services Api\Vendor\ServiceCoظخ
+  POST            api/vendor/services Api\Vendor\ServiceCoظخ
+  GET|HEAD        api/vendor/services/{service} Api\Vendorظخ
+  PUT             api/vendor/services/{service} Api\Vendorظخ
+  DELETE          api/vendor/services/{service} Api\Vendorظخ
+  PUT             api/vendor/services/{service}/availability Api\Vendor\ServiceController@availabilظخ
+  POST            api/vendor/uploads Api\Vendor\UploadContظخ
+  POST            api/vendor/verify-reset-code Api\Vendor\ظخ
+  GET|HEAD        api/vendor/wallet Api\Vendor\AccountContظخ
+  POST            api/vendor/wallet/withdrawals Api\Vendorظخ
+  GET|HEAD        sanctum/csrf-cookie sanctum.csrf-cookie ظخ
+  GET|HEAD        storage/{path} storage.local ظ║ vendor/laظخ
+  PUT             storage/{path} storage.local.upload ظ║ veظخ
+  GET|HEAD        up vendor/laravel/framework/src/Illuminaظخ
+
+                                       Showing [222] routes
+EXIT CODE: 0
+
+
+==================================================
+LARAVEL ROUTE SUMMARY
+==================================================
+COMMAND: C:\php83\php.exe artisan route:list --except-vendor
+
+  GET|HEAD        / ...................... routes/web.php:5
+  GET|HEAD        api/admin/activity-logs Api\Admin\AdminAظخ
+  GET|HEAD        api/admin/banners Api\Admin\AdminMarketiظخ
+  POST            api/admin/banners Api\Admin\AdminMarketiظخ
+  PUT             api/admin/banners/{banner} Api\Admin\Admظخ
+  GET|HEAD        api/admin/categories categories.index ظ║ ظخ
+  POST            api/admin/categories categories.store ظ║ ظخ
+  GET|HEAD        api/admin/categories/{category} categoriظخ
+  PUT|PATCH       api/admin/categories/{category} categoriظخ
+  DELETE          api/admin/categories/{category} categoriظخ
+  PUT             api/admin/change-password Api\Admin\Admiظخ
+  GET|HEAD        api/admin/chat Api\Admin\AdminChatControظخ
+  GET|HEAD        api/admin/chat/{chatThread} Api\Admin\Adظخ
+  POST            api/admin/chatbot Api\Admin\AdminChatbotظخ
+  GET|HEAD        api/admin/chatbot/history Api\Admin\Admiظخ
+  GET|HEAD        api/admin/commission-entries Api\Admin\Aظخ
+  GET|HEAD        api/admin/commission-rules Api\Admin\Admظخ
+  POST            api/admin/commission-rules Api\Admin\Admظخ
+  PUT             api/admin/commission-rules/{commissionRule} Api\Admin\AdminCommissionController@updateظخ
+  GET|HEAD        api/admin/complaints Api\Admin\AdminCompظخ
+  GET|HEAD        api/admin/complaints/{complaint} Api\Admظخ
+  PUT             api/admin/complaints/{complaint} Api\Admظخ
+  PUT             api/admin/complaints/{complaint}/status ظخ
+  GET|HEAD        api/admin/coupons Api\Admin\AdminMarketiظخ
+  POST            api/admin/coupons Api\Admin\AdminMarketiظخ
+  PUT             api/admin/coupons/{coupon} Api\Admin\Admظخ
+  GET|HEAD        api/admin/dashboard Api\Admin\AdminDashbظخ
+  GET|HEAD        api/admin/deliveries Api\Admin\AdminDeliظخ
+  GET|HEAD        api/admin/delivery-drivers Api\Admin\Admظخ
+  GET|HEAD        api/admin/disputes Api\Admin\AdminDisputظخ
+  POST            api/admin/disputes/from-complaint/{complaint} Api\Admin\AdminDisputeController@storeFromComظخ
+  GET|HEAD        api/admin/disputes/{dispute} Api\Admin\Aظخ
+  PUT             api/admin/disputes/{dispute}/status Api\ظخ
+  POST            api/admin/login Api\Admin\AdminAuthContrظخ
+  POST            api/admin/logout Api\Admin\AdminAuthContظخ
+  GET|HEAD        api/admin/me Api\Admin\AdminAuthControllظخ
+  GET|HEAD        api/admin/notifications Api\Admin\AdminNظخ
+  POST            api/admin/notifications/read-all Api\Admظخ
+  POST            api/admin/notifications/{notification}/read Api\Admin\AdminNotificationController@ظخ
+  GET|HEAD        api/admin/orders Api\Admin\AdminOrderConظخ
+  GET|HEAD        api/admin/orders/{order} Api\Admin\Adminظخ
+  PUT             api/admin/orders/{order} Api\Admin\Adminظخ
+  POST            api/admin/orders/{order}/delivery/assign Api\Admin\AdminDeliveryController@assigظخ
+  PUT             api/admin/orders/{order}/status Api\Admiظخ
+  GET|HEAD        api/admin/payments Api\Admin\AdminPaymenظخ
+  GET|HEAD        api/admin/payments/{payment} Api\Admin\Aظخ
+  POST            api/admin/payments/{payment}/refund-requests Api\Admin\AdminFinanceWorkflowController@requestRظخ
+  POST            api/admin/payments/{payment}/reject Api\ظخ
+  POST            api/admin/payments/{payment}/verify Api\ظخ
+  GET|HEAD        api/admin/products Api\Admin\AdminProducظخ
+  GET|HEAD        api/admin/products/{product} Api\Admin\Aظخ
+  POST            api/admin/products/{product}/approve Apiظخ
+  POST            api/admin/products/{product}/reactivate ظخ
+  POST            api/admin/products/{product}/reject Api\ظخ
+  POST            api/admin/products/{product}/suspend Apiظخ
+  GET|HEAD        api/admin/profile Api\Admin\AdminAuthConظخ
+  PUT             api/admin/profile Api\Admin\AdminAuthConظخ
+  PUT             api/admin/refund-requests/{refund}/review Api\Admin\AdminFinanceWorkflowController@reviewRefuظخ
+  GET|HEAD        api/admin/reports Api\Admin\AdminReportsظخ
+  GET|HEAD        api/admin/reports/export Api\Admin\Adminظخ
+  GET|HEAD        api/admin/roles Api\Admin\AdminRoleContrظخ
+  PUT             api/admin/roles/{role}/permissions Api\Aظخ
+  GET|HEAD        api/admin/service-requests Api\Admin\Admظخ
+  GET|HEAD        api/admin/service-requests/{serviceRequest} Api\Admin\AdminServiceRequestController@ظخ
+  PUT             api/admin/service-requests/{serviceRequest} Api\Admin\AdminServiceRequestController@updateStظخ
+  PUT             api/admin/service-requests/{serviceRequest}/status Api\Admin\AdminServiceRequestController@uظخ
+  GET|HEAD        api/admin/services Api\Admin\AdminServicظخ
+  GET|HEAD        api/admin/services/{service} Api\Admin\Aظخ
+  POST            api/admin/services/{service}/approve Apiظخ
+  POST            api/admin/services/{service}/reactivate ظخ
+  POST            api/admin/services/{service}/reject Api\ظخ
+  POST            api/admin/services/{service}/suspend Apiظخ
+  GET|HEAD        api/admin/settings Api\Admin\AdminSettinظخ
+  PUT             api/admin/settings Api\Admin\AdminSettinظخ
+  GET|HEAD        api/admin/users Api\Admin\AdminUserContrظخ
+  GET|HEAD        api/admin/users/{user} Api\Admin\AdminUsظخ
+  PUT             api/admin/users/{user}/status Api\Admin\ظخ
+  GET|HEAD        api/admin/vendors Api\Admin\AdminVendorCظخ
+  GET|HEAD        api/admin/vendors/{vendor} Api\Admin\Admظخ
+  POST            api/admin/vendors/{vendor}/approve Api\Aظخ
+  POST            api/admin/vendors/{vendor}/reactivate Apظخ
+  POST            api/admin/vendors/{vendor}/reject Api\Adظخ
+  POST            api/admin/vendors/{vendor}/suspend Api\Aظخ
+  GET|HEAD        api/admin/wallets Api\Admin\AdminWalletCظخ
+  GET|HEAD        api/admin/wallets/{wallet} Api\Admin\Admظخ
+  POST            api/admin/wallets/{wallet}/withdrawal-requests Api\Admin\AdminFinanceWorkflowController@requestWitظخ
+  PUT             api/admin/withdrawal-requests/{withdrawal}/review Api\Admin\AdminFinanceWorkflowController@reviewظخ
+  GET|HEAD        api/auth/check . Api\AuthController@check
+  POST            api/auth/login . Api\AuthController@login
+  POST            api/auth/logout Api\AuthController@logout
+  GET|HEAD        api/auth/me ....... Api\AuthController@me
+  POST            api/auth/register Api\AuthController@regظخ
+  DELETE          api/customer/account Api\Customer\Accounظخ
+  GET|HEAD        api/customer/addresses addresses.index  ظخ
+  POST            api/customer/addresses addresses.store  ظخ
+  PUT|PATCH       api/customer/addresses/{address} addressظخ
+  DELETE          api/customer/addresses/{address} addressظخ
+  PUT             api/customer/addresses/{address}/default Api\Customer\AddressController@setDefaulظخ
+  GET|HEAD        api/customer/auth/check Api\AuthControllظخ
+  POST            api/customer/cart Api\Customer\CartContrظخ
+  GET|HEAD        api/customer/cart Api\Customer\CartContrظخ
+  POST            api/customer/cart/apply-coupon Api\Custoظخ
+  PUT             api/customer/cart/{item} Api\Customer\Caظخ
+  DELETE          api/customer/cart/{item} Api\Customer\Caظخ
+  GET|HEAD        api/customer/categories Api\Customer\Catظخ
+  POST            api/customer/chat/open Api\Customer\Chatظخ
+  GET|HEAD        api/customer/chat/unread-count Api\Custoظخ
+  GET|HEAD        api/customer/chat/{thread} Api\Customer\ظخ
+  POST            api/customer/chat/{thread}/messages Api\ظخ
+  POST            api/customer/chatbot Api\Customer\Chatboظخ
+  GET|HEAD        api/customer/chatbot/history Api\Customeظخ
+  GET|HEAD        api/customer/complaints Api\Customer\Comظخ
+  POST            api/customer/complaints Api\Customer\Comظخ
+  GET|HEAD        api/customer/complaints/{complaint} Api\ظخ
+  GET|HEAD        api/customer/complaints/{complaint}/status Api\Customer\ComplaintController@staظخ
+  POST            api/customer/devices Api\Customer\Deviceظخ
+  PUT             api/customer/devices/{device}/revoke Apiظخ
+  GET|HEAD        api/customer/favorites Api\Customer\Favoظخ
+  GET|HEAD        api/customer/favorites/status Api\Customظخ
+  POST            api/customer/favorites/toggle Api\Customظخ
+  DELETE          api/customer/favorites/{type}/{id} Api\Cظخ
+  POST            api/customer/forgot-password Api\AuthConظخ
+  GET|HEAD        api/customer/home Api\Customer\HomeContrظخ
+  POST            api/customer/login Api\AuthController@cuظخ
+  GET|HEAD        api/customer/notifications Api\Customer\ظخ
+  DELETE          api/customer/notifications Api\Customer\ظخ
+  PUT             api/customer/notifications/read-all Api\ظخ
+  GET|HEAD        api/customer/notifications/unread-count ظخ
+  DELETE          api/customer/notifications/{notification} Api\Customer\NotificationController@destrظخ
+  PUT             api/customer/notifications/{notification}/read Api\Customer\NotificationControllظخ
+  POST            api/customer/orders Api\Customer\OrderCoظخ
+  GET|HEAD        api/customer/orders Api\Customer\OrderCoظخ
+  GET|HEAD        api/customer/orders/{order} Api\Customerظخ
+  GET|HEAD        api/customer/orders/{order}/payment Api\ظخ
+  POST            api/customer/orders/{order}/payments/intent Api\Customer\PaymentController@initظخ
+  GET|HEAD        api/customer/orders/{order}/status Api\Cظخ
+  GET|HEAD        api/customer/products/{product} Api\Custظخ
+  GET|HEAD        api/customer/profile Api\Customer\Accounظخ
+  PUT             api/customer/profile Api\Customer\Accounظخ
+  POST            api/customer/profile/image Api\Customer\ظخ
+  POST            api/customer/register Api\AuthControllerظخ
+  POST            api/customer/reset-password Api\AuthContظخ
+  GET|HEAD        api/customer/review-eligibility Api\Custظخ
+  POST            api/customer/reviews Api\Customer\Reviewظخ
+  GET|HEAD        api/customer/reviews/mine Api\Customer\Rظخ
+  PUT             api/customer/reviews/{review} Api\Customظخ
+  DELETE          api/customer/reviews/{review} Api\Customظخ
+  GET|HEAD        api/customer/search Api\Customer\SearchCظخ
+  POST            api/customer/service-requests Api\Customظخ
+  GET|HEAD        api/customer/service-requests Api\Customظخ
+  GET|HEAD        api/customer/service-requests/{serviceRequest} Api\Customer\ServiceRequestControllظخ
+  PUT             api/customer/service-requests/{serviceRequest}/confirm Api\Customer\ServiceRequestConظخ
+  GET|HEAD        api/customer/service-requests/{serviceRequest}/status Api\Customer\ServiceRequestConظخ
+  GET|HEAD        api/customer/services/{service} Api\Custظخ
+  GET|HEAD        api/customer/settings Api\Customer\Accouظخ
+  PUT             api/customer/settings Api\Customer\Accouظخ
+  POST            api/customer/settings/change-password Apظخ
+  POST            api/customer/settings/logout-all Api\Cusظخ
+  POST            api/customer/uploads Api\Customer\Uploadظخ
+  GET|HEAD        api/delivery/dashboard Api\Delivery\Deliظخ
+  GET|HEAD        api/delivery/deliveries Api\Delivery\Delظخ
+  GET|HEAD        api/delivery/deliveries/{delivery} Api\Dظخ
+  POST            api/delivery/deliveries/{delivery}/confirm Api\Delivery\DeliveryController@confirmDelivظخ
+  PUT             api/delivery/deliveries/{delivery}/status Api\Delivery\DeliveryController@updateStatظخ
+  POST            api/delivery/deliveries/{delivery}/status Api\Delivery\DeliveryController@updateStatظخ
+  POST            api/delivery/login Api\Delivery\Deliveryظخ
+  POST            api/delivery/logout Api\Delivery\Deliverظخ
+  GET|HEAD        api/delivery/me Api\Delivery\DeliveryAutظخ
+  POST            api/delivery/register Api\Delivery\Delivظخ
+  GET|HEAD        api/products/{product}/reviews Api\Custoظخ
+  GET|HEAD        api/services/{service}/reviews Api\Custoظخ
+  PUT             api/vendor/change-password Api\Vendor\Acظخ
+  GET|HEAD        api/vendor/chat Api\Vendor\ChatControlleظخ
+  GET|HEAD        api/vendor/chat/{thread} Api\Vendor\Chatظخ
+  POST            api/vendor/chat/{thread}/messages Api\Veظخ
+  POST            api/vendor/chatbot Api\Vendor\ChatbotConظخ
+  GET|HEAD        api/vendor/chatbot/history Api\Vendor\Chظخ
+  GET|HEAD        api/vendor/complaints Api\Vendor\Complaiظخ
+  GET|HEAD        api/vendor/complaints/{complaint} Api\Veظخ
+  GET|HEAD        api/vendor/complaints/{complaint}/status Api\Vendor\ComplaintController@statuظخ
+  GET|HEAD        api/vendor/dashboard Api\Vendor\Dashboarظخ
+  POST            api/vendor/forgot-password Api\Vendor\Auظخ
+  POST            api/vendor/login Api\Vendor\AuthControllظخ
+  POST            api/vendor/logout Api\Vendor\AuthControlظخ
+  GET|HEAD        api/vendor/me Api\Vendor\AuthController@ظخ
+  GET|HEAD        api/vendor/notifications Api\Vendor\Notiظخ
+  PUT             api/vendor/notifications/read-all Api\Veظخ
+  GET|HEAD        api/vendor/notifications/unread-count Apظخ
+  PUT             api/vendor/notifications/{notification}/read Api\Vendor\NotificationControllerظخ
+  GET|HEAD        api/vendor/orders Api\Vendor\OrderControظخ
+  GET|HEAD        api/vendor/orders/{order} Api\Vendor\Ordظخ
+  PUT             api/vendor/orders/{order}/status Api\Venظخ
+  GET|HEAD        api/vendor/products Api\Vendor\ProductCoظخ
+  POST            api/vendor/products Api\Vendor\ProductCoظخ
+  GET|HEAD        api/vendor/products/{product} Api\Vendorظخ
+  PUT             api/vendor/products/{product} Api\Vendorظخ
+  DELETE          api/vendor/products/{product} Api\Vendorظخ
+  PUT             api/vendor/products/{product}/visibility Api\Vendor\ProductController@visibilitظخ
+  GET|HEAD        api/vendor/profile Api\Vendor\AccountConظخ
+  PUT             api/vendor/profile Api\Vendor\AccountConظخ
+  POST            api/vendor/register Api\Vendor\AuthContrظخ
+  GET|HEAD        api/vendor/reports Api\Vendor\ReportsConظخ
+  GET|HEAD        api/vendor/reports/export Api\Vendor\Repظخ
+  GET|HEAD        api/vendor/reports/summary Api\Vendor\Acظخ
+  POST            api/vendor/reset-password Api\Vendor\Autظخ
+  GET|HEAD        api/vendor/service-requests Api\Vendor\Sظخ
+  GET|HEAD        api/vendor/service-requests/{serviceRequest} Api\Vendor\ServiceRequestControllerظخ
+  PUT             api/vendor/service-requests/{serviceRequest}/status Api\Vendor\ServiceRequestController@ظخ
+  GET|HEAD        api/vendor/services Api\Vendor\ServiceCoظخ
+  POST            api/vendor/services Api\Vendor\ServiceCoظخ
+  GET|HEAD        api/vendor/services/{service} Api\Vendorظخ
+  PUT             api/vendor/services/{service} Api\Vendorظخ
+  DELETE          api/vendor/services/{service} Api\Vendorظخ
+  PUT             api/vendor/services/{service}/availability Api\Vendor\ServiceController@availabilظخ
+  POST            api/vendor/uploads Api\Vendor\UploadContظخ
+  POST            api/vendor/verify-reset-code Api\Vendor\ظخ
+  GET|HEAD        api/vendor/wallet Api\Vendor\AccountContظخ
+  POST            api/vendor/wallet/withdrawals Api\Vendorظخ
+
+                                       Showing [218] routes
+EXIT CODE: 0
+
+
+==================================================
+LARAVEL MIGRATION STATUS - READ ONLY
+==================================================
+COMMAND: C:\php83\php.exe artisan migrate:status
+
+   Illuminate\Database\QueryException 
+
+  SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: aurexsafe, SQL: select exists (select 1 from information_schema.tables where table_schema = schema() and table_name = 'migrations' and table_type in ('BASE TABLE', 'SYSTEM VERSIONED')) as `exists`)
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      PDOException::("SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it")
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      PDO::__construct("mysql:host=127.0.0.1;port=3306;dbname=aurexsafe", "root", Object(SensitiveParameterValue), [])
+EXIT CODE: 1
+
+
+==================================================
+LARAVEL CONFIG CHECK
+==================================================
+COMMAND: C:\php83\php.exe artisan config:show app
+
+  app .....................................................  
+  name ............................................ Laravel  
+  env ............................................... local  
+  debug .............................................. true  
+  url .................................... http://localhost  
+  frontend_url ...................... http://localhost:3000  
+  asset_url .......................................... null  
+  timezone ............................................ UTC  
+  locale ............................................... en  
+  fallback_locale ...................................... en  
+  faker_locale ...................................... en_US  
+  cipher ...................................... AES-256-CBC  
+  key . base64:CwVYjkb8K/UYlk7HtPcF708pWIVaIsQesuIFvcfy4kU=  
+  previous_keys ........................................ []  
+  maintenance ظç driver ............................... file  
+  maintenance ظç store ............................ database  
+  providers ظç 0 ....... Illuminate\Auth\AuthServiceProvider  
+  providers ظç 1  Illuminate\Broadcasting\BroadcastServiceProvider  
+  providers ظç 2 ......... Illuminate\Bus\BusServiceProvider  
+  providers ظç 3 ..... Illuminate\Cache\CacheServiceProvider  
+  providers ظç 4  Illuminate\Foundation\Providers\ConsoleSupportServiceProvider  
+  providers ظç 5  Illuminate\Concurrency\ConcurrencyServiceProvider  
+  providers ظç 6 ... Illuminate\Cookie\CookieServiceProvider  
+  providers ظç 7  Illuminate\Database\DatabaseServiceProvider  
+  providers ظç 8  Illuminate\Encryption\EncryptionServiceProvider  
+  providers ظç 9  Illuminate\Filesystem\FilesystemServiceProvider  
+  providers ظç 10  Illuminate\Foundation\Providers\FoundationServiceProvider  
+  providers ظç 11 ... Illuminate\Hashing\HashServiceProvider  
+  providers ظç 12 ...... Illuminate\Mail\MailServiceProvider  
+  providers ظç 13  Illuminate\Notifications\NotificationServiceProvider  
+  providers ظç 14  Illuminate\Pagination\PaginationServiceProvider  
+  providers ظç 15  Illuminate\Auth\Passwords\PasswordResetServiceProvider  
+  providers ظç 16  Illuminate\Pipeline\PipelineServiceProvider  
+  providers ظç 17 .... Illuminate\Queue\QueueServiceProvider  
+  providers ظç 18 .... Illuminate\Redis\RedisServiceProvider  
+  providers ظç 19  Illuminate\Session\SessionServiceProvider  
+  providers ظç 20  Illuminate\Translation\TranslationServiceProvider  
+  providers ظç 21  Illuminate\Validation\ValidationServiceProvider  
+  providers ظç 22 ...... Illuminate\View\ViewServiceProvider  
+  providers ظç 23 ......... App\Providers\AppServiceProvider  
+  aliases ظç App ............ Illuminate\Support\Facades\App  
+  aliases ظç Arr .................... Illuminate\Support\Arr  
+  aliases ظç Artisan .... Illuminate\Support\Facades\Artisan  
+  aliases ظç Auth .......... Illuminate\Support\Facades\Auth  
+  aliases ظç Benchmark ........ Illuminate\Support\Benchmark  
+  aliases ظç Blade ........ Illuminate\Support\Facades\Blade  
+  aliases ظç Broadcast  Illuminate\Support\Facades\Broadcast  
+  aliases ظç Bus ............ Illuminate\Support\Facades\Bus  
+  aliases ظç Cache ........ Illuminate\Support\Facades\Cache  
+  aliases ظç Concurrency  Illuminate\Support\Facades\Concurrency  
+  aliases ظç Config ...... Illuminate\Support\Facades\Config  
+  aliases ظç Context .... Illuminate\Support\Facades\Context  
+  aliases ظç Cookie ...... Illuminate\Support\Facades\Cookie  
+  aliases ظç Crypt ........ Illuminate\Support\Facades\Crypt  
+  aliases ظç Date .......... Illuminate\Support\Facades\Date  
+  aliases ظç DB .............. Illuminate\Support\Facades\DB  
+  aliases ظç Eloquent ... Illuminate\Database\Eloquent\Model  
+  aliases ظç Event ........ Illuminate\Support\Facades\Event  
+  aliases ظç File .......... Illuminate\Support\Facades\File  
+  aliases ظç Gate .......... Illuminate\Support\Facades\Gate  
+  aliases ظç Hash .......... Illuminate\Support\Facades\Hash  
+  aliases ظç Http .......... Illuminate\Support\Facades\Http  
+  aliases ظç Js ...................... Illuminate\Support\Js  
+  aliases ظç Lang .......... Illuminate\Support\Facades\Lang  
+  aliases ظç Log ............ Illuminate\Support\Facades\Log  
+  aliases ظç Mail .......... Illuminate\Support\Facades\Mail  
+  aliases ظç Notification  Illuminate\Support\Facades\Notification  
+  aliases ظç Number .............. Illuminate\Support\Number  
+  aliases ظç Password .. Illuminate\Support\Facades\Password  
+  aliases ظç Process .... Illuminate\Support\Facades\Process  
+  aliases ظç Queue ........ Illuminate\Support\Facades\Queue  
+  aliases ظç RateLimiter  Illuminate\Support\Facades\RateLimiter  
+  aliases ظç Redirect .. Illuminate\Support\Facades\Redirect  
+  aliases ظç Request .... Illuminate\Support\Facades\Request  
+  aliases ظç Response .. Illuminate\Support\Facades\Response  
+  aliases ظç Route ........ Illuminate\Support\Facades\Route  
+  aliases ظç Schedule .. Illuminate\Support\Facades\Schedule  
+  aliases ظç Schema ...... Illuminate\Support\Facades\Schema  
+  aliases ظç Session .... Illuminate\Support\Facades\Session  
+  aliases ظç Storage .... Illuminate\Support\Facades\Storage  
+  aliases ظç Str .................... Illuminate\Support\Str  
+  aliases ظç Uri .................... Illuminate\Support\Uri  
+  aliases ظç URL ............ Illuminate\Support\Facades\URL  
+  aliases ظç Validator  Illuminate\Support\Facades\Validator  
+  aliases ظç View .......... Illuminate\Support\Facades\View  
+  aliases ظç Vite .......... Illuminate\Support\Facades\Vite
+EXIT CODE: 0
+
+
+==================================================
+LARAVEL CACHE CHECK
+==================================================
+COMMAND: C:\php83\php.exe artisan about --only=environment
+
+  Environment .............................................  
+  Application Name ................................ Laravel  
+  Laravel Version ................................. 12.66.0  
+  PHP Version ...................................... 8.3.33  
+  Composer Version ................................. 2.10.2  
+  Environment ....................................... local  
+  Debug Mode ...................................... ENABLED  
+  URL ........................................... localhost  
+  Maintenance Mode .................................... OFF  
+  Timezone ............................................ UTC  
+  Locale ............................................... en
+EXIT CODE: 0
+
+
+==================================================
+LARAVEL TEST SUITE
+==================================================
+
+
+==================================================
+PHPUNIT / PEST TESTS
+==================================================
+COMMAND: C:\php83\php.exe artisan test
+
+   PASS  Tests\Unit\ExampleTest
+  ظ£ô that true is true                                 0.17s  
+
+   FAIL  Tests\Feature\AdminAuthApiTest
+  ظذ» admin can login load profile and logout
+  ظذ» customer cannot access admin api and permission is role based
+
+   FAIL  Tests\Feature\AdminCatalogApiTest
+  ظذ» admin can manage categories and cannot delete used category
+  ظذ» admin can approve reject and suspend product and service
+  ظذ» moderator can approve but cannot list products without manage permission
+
+   FAIL  Tests\Feature\AdminDashboardApiTest
+  ظذ» super admin receives dynamic dashboard payload
+  ظذ» dashboard accepts custom date range
+  ظذ» customer cannot read admin dashboard
+
+   FAIL  Tests\Feature\AdminFinanceDisputeApiTest
+  ظذ» admin can manage commission rules and view wallets
+  ظذ» admin can open dispute from complaint and follow safe transition
+  ظذ» moderator cannot access finance or disputes
+
+   FAIL  Tests\Feature\AdminFinanceHardeningApiTest
+  ظذ» refund request is idempotent and requires separate review
+  ظذ» withdrawal request rejects duplicate and does not move balance before provider
+
+   FAIL  Tests\Feature\AdminMarketingApiTest
+  ظذ» content manager can manage coupons and banners
+  ظذ» finance role cannot manage marketing
+
+   FAIL  Tests\Feature\AdminOperationsApiTest
+  ظذ» admin can filter and progress product order with side effects
+  ظذ» admin can cancel pending order and restore stock
+  ظذ» admin can progress service request and notify parties
+  ظذ» moderator cannot list orders or service requests without manage permissions
+
+   FAIL  Tests\Feature\AdminPaymentApiTest
+  ظذ» admin can list and view payments with operational stats
+  ظذ» moderator cannot view payments without finance permission
+
+   FAIL  Tests\Feature\AdminSupportApiTest
+  ظذ» admin can review and resolve complaint with side effects
+  ظذ» admin can monitor chat threads and messages read only
+  ظذ» moderator cannot access complaints or chat without manage permission
+
+   FAIL  Tests\Feature\AdminSystemApiTest
+  ظذ» admin can read notifications reports settings and roles
+  ظذ» moderator cannot access system settings or roles
+  ظذ» super admin role permissions are locked
+  ظذ» admin with manage roles but without super admin cannot mutate role permissions
+
+   FAIL  Tests\Feature\AdminUsersVendorsApiTest
+  ظذ» admin can filter users and update customer status
+  ظذ» admin can approve reject suspend and reactivate vendor
+  ظذ» moderator permission does not allow vendor listing without manage permission
+
+   FAIL  Tests\Feature\CustomerAccountApiTest
+  ظذ» customer can load and update profile and settings
+  ظذ» customer can delete account with password confirmation
+
+   FAIL  Tests\Feature\CustomerBrowseApiTest
+  ظذ» customer home returns dynamic marketplace payload
+  ظذ» customer search filters approved products and services
+
+   FAIL  Tests\Feature\CustomerOrderApiTest
+  ظذ» customer can create track and complete checkout contract
+
+   FAIL  Tests\Feature\CustomerProductCartApiTest
+  ظذ» customer can view product and add update remove cart item
+  ظذ» cart rejects quantity above available stock
+
+   FAIL  Tests\Feature\CustomerRemainingFeaturesApiTest
+  ظذ» customer can manage favorites addresses lists and cash payment
+  ظذ» customer can review a delivered product once
+
+   FAIL  Tests\Feature\CustomerServiceApiTest
+  ظذ» customer can request track and confirm a service
+
+   FAIL  Tests\Feature\CustomerSupportApiTest
+  ظذ» customer can chat use chatbot submit complaint and manage notifications
+
+   PASS  Tests\Feature\ExampleTest
+  ظ£ô the application returns a successful response     0.56s  
+
+   FAIL  Tests\Feature\SecurityAuthorizationApiTest
+  ظذ» login rate limit blocks repeated attempts
+  ظذ» public registration cannot select vendor role
+  ظذ» customer cannot access vendor or admin routes
+  ظذ» customer cannot read another customers order
+  ظذ» customer cannot open a chat for an order belonging to another vendor
+  ظذ» vendor upload rejects executable or mismatched content
+  ظذ» chat rejects external attachment urls
+  ظذ» customer and vendor cannot read another partys service request
+  ظذ» customer cannot claim another customers push token
+  ظذ» vendor cannot update another vendors product
+
+   FAIL  Tests\Feature\SecurityFinanceApiTest
+  ظذ» vendor withdrawal is idempotent for retries
+  ظذ» vendor withdrawal rejects negative amount
+  ظذ» payment idempotency key cannot cross orders
+
+   FAIL  Tests\Feature\VendorAccountApiTest
+  ظذ» vendor can update profile and change password securely
+  ظذ» vendor wallet and withdrawal are dynamic and balance is not moved
+
+   FAIL  Tests\Feature\VendorAuthApiTest
+  ظذ» vendor registration creates pending user and vendor transactionally
+  ظذ» pending vendor cannot login and active vendor can login and read me
+  ظذ» vendor password reset uses one time otp and invalidates tokens
+  ظذ» vendor register requires strong password and terms
+
+   FAIL  Tests\Feature\VendorCatalogApiTest
+  ظذ» vendor can manage own products and new product is pending
+  ظذ» vendor cannot access another vendors product
+  ظذ» vendor can manage services and service is pending
+
+   FAIL  Tests\Feature\VendorCommunicationApiTest
+  ظذ» vendor can read and reply to customer chat and notify customer
+  ظذ» vendor cannot access another vendors chat
+
+   FAIL  Tests\Feature\VendorReportsApiTest
+  ظذ» vendor report returns dynamic scoped kpis and csv
+  ظذ» vendor report does not include another vendor data
+
+   FAIL  Tests\Feature\VendorSupportApiTest
+  ظذ» vendor can read owned complaints and upload safe attachment
+  ظذ» vendor cannot read another vendors complaint
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminAuthApiTestظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminAuthApiTestظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminCatalogApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminCatalogApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminCatalogApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminDashboardApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminDashboardApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminDashboardApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminFinanceDispظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminFinanceDispظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminFinanceDispظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminFinanceHardظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminFinanceHardظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminMarketingApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminMarketingApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminOperationsAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminOperationsAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminOperationsAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminOperationsAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminPaymentApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminPaymentApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSupportApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSupportApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSupportApiTظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSystemApiTeظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSystemApiTeظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSystemApiTeظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminSystemApiTeظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminUsersVendorظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminUsersVendorظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\AdminUsersVendorظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerAccountAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerAccountAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerBrowseApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerBrowseApظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerOrderApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerProductCظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerProductCظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerRemaininظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerRemaininظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerServiceAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\CustomerSupportAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityAuthorizظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityFinanceAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityFinanceAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\SecurityFinanceAظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorAccountApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorAccountApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorAuthApiTesظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorAuthApiTesظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorAuthApiTesظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorAuthApiTesظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorCatalogApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorCatalogApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorCatalogApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorCommunicatظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorCommunicatظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorReportsApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorReportsApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorSupportApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+  ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤  
+   FAILED  Tests\Feature\VendorSupportApiظخ  QueryException   
+  could not find driver (Connection: sqlite, Database: :memory:, SQL: select exists (select 1 from "main".sqlite_master where name = 'migrations' and type = 'table') as "exists")
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834ظûـ             $exceptionType = $this->isUniqueConstraintError($e)
+    835ظûـ                 ? UniqueConstraintViolationException::class
+    836ظûـ                 : QueryException::class;
+    837ظûـ 
+  ظئ£ 838ظûـ             throw new $exceptionType(
+    839ظûـ                 $this->getNameWithReadWriteType(),
+    840ظûـ                 $query,
+    841ظûـ                 $this->prepareBindings($bindings),
+    842ظûـ                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connectors\Connector.php:66
+      NunoMaduro\Collision\Exceptions\TestException::("could not find driver")
+
+
+  Tests:    70 failed, 2 passed (2 assertions)
+  Duration: 9.48s
+EXIT CODE: 2
+
+
+==================================================
+9. AUTH CONTROLLERS AND ROUTE REFERENCES
+==================================================
+File                                        Exists
+----                                        ------
+composer.json                                 True
+.env                                          True
+.env.example                                  True
+artisan                                       True
+routes\api.php                                True
+routes\web.php                                True
+app\Models\User.php                           True
+app\Models\Vendor.php                         True
+app\Http\Controllers\Api\AuthController.php   True
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==================================================
+10. CONTROLLERS INVENTORY
+==================================================
+\app\Http\Controllers\Api\AuthController.php
+\app\Http\Controllers\Api\Admin\AdminActivityLogController.php
+\app\Http\Controllers\Api\Admin\AdminAuthController.php
+\app\Http\Controllers\Api\Admin\AdminCategoryController.php
+\app\Http\Controllers\Api\Admin\AdminChatbotController.php
+\app\Http\Controllers\Api\Admin\AdminChatController.php
+\app\Http\Controllers\Api\Admin\AdminCommissionController.php
+\app\Http\Controllers\Api\Admin\AdminComplaintController.php
+\app\Http\Controllers\Api\Admin\AdminDashboardController.php
+\app\Http\Controllers\Api\Admin\AdminDeliveryController.php
+\app\Http\Controllers\Api\Admin\AdminDisputeController.php
+\app\Http\Controllers\Api\Admin\AdminFinanceWorkflowController.php
+\app\Http\Controllers\Api\Admin\AdminMarketingController.php
+\app\Http\Controllers\Api\Admin\AdminNotificationController.php
+\app\Http\Controllers\Api\Admin\AdminOrderController.php
+\app\Http\Controllers\Api\Admin\AdminPaymentController.php
+\app\Http\Controllers\Api\Admin\AdminProductController.php
+\app\Http\Controllers\Api\Admin\AdminReportsController.php
+\app\Http\Controllers\Api\Admin\AdminRoleController.php
+\app\Http\Controllers\Api\Admin\AdminServiceController.php
+\app\Http\Controllers\Api\Admin\AdminServiceRequestController.php
+\app\Http\Controllers\Api\Admin\AdminSettingsController.php
+\app\Http\Controllers\Api\Admin\AdminUserController.php
+\app\Http\Controllers\Api\Admin\AdminVendorController.php
+\app\Http\Controllers\Api\Admin\AdminWalletController.php
+\app\Http\Controllers\Api\Customer\AccountController.php
+\app\Http\Controllers\Api\Customer\AddressController.php
+\app\Http\Controllers\Api\Customer\CartController.php
+\app\Http\Controllers\Api\Customer\CategoriesController.php
+\app\Http\Controllers\Api\Customer\ChatbotController.php
+\app\Http\Controllers\Api\Customer\ChatController.php
+\app\Http\Controllers\Api\Customer\ComplaintController.php
+\app\Http\Controllers\Api\Customer\DeviceController.php
+\app\Http\Controllers\Api\Customer\FavoriteController.php
+\app\Http\Controllers\Api\Customer\HomeController.php
+\app\Http\Controllers\Api\Customer\MetaController.php
+\app\Http\Controllers\Api\Customer\NotificationController.php
+\app\Http\Controllers\Api\Customer\OrderController.php
+\app\Http\Controllers\Api\Customer\PaymentController.php
+\app\Http\Controllers\Api\Customer\ProductController.php
+\app\Http\Controllers\Api\Customer\ReviewController.php
+\app\Http\Controllers\Api\Customer\SearchController.php
+\app\Http\Controllers\Api\Customer\ServiceController.php
+\app\Http\Controllers\Api\Customer\ServiceRequestController.php
+\app\Http\Controllers\Api\Customer\UploadController.php
+\app\Http\Controllers\Api\Delivery\DeliveryAuthController.php
+\app\Http\Controllers\Api\Delivery\DeliveryController.php
+\app\Http\Controllers\Api\Vendor\AccountController.php
+\app\Http\Controllers\Api\Vendor\AuthController.php
+\app\Http\Controllers\Api\Vendor\ChatbotController.php
+\app\Http\Controllers\Api\Vendor\ChatController.php
+\app\Http\Controllers\Api\Vendor\ComplaintController.php
+\app\Http\Controllers\Api\Vendor\DashboardController.php
+\app\Http\Controllers\Api\Vendor\NotificationController.php
+\app\Http\Controllers\Api\Vendor\OrderController.php
+\app\Http\Controllers\Api\Vendor\ProductController.php
+\app\Http\Controllers\Api\Vendor\ReportsController.php
+\app\Http\Controllers\Api\Vendor\ServiceController.php
+\app\Http\Controllers\Api\Vendor\ServiceRequestController.php
+\app\Http\Controllers\Api\Vendor\UploadController.php
+
+
+==================================================
+11. REQUESTS / RESOURCES / MODELS
+==================================================
+
+--- app\Http\Requests ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- app\Http\Resources ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- app\Models ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- app\Notifications ---
+
+
+
+--- app\Services ---
+
+
+
+
+
+==================================================
+12. MIGRATIONS INVENTORY
+==================================================
+MIGRATION COUNT: 34
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==================================================
+13. DATABASE CONFIGURATION - SECRETS MASKED
+==================================================
+APP_ENV=local
+APP_KEY= [MASKED]
+APP_DEBUG=true
+APP_URL=http://localhost
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=aurexsafe
+DB_USERNAME= [MASKED]
+DB_PASSWORD= [MASKED]
+MAIL_PASSWORD= [MASKED]
+AWS_ACCESS_KEY_ID= [MASKED]
+AWS_SECRET_ACCESS_KEY= [MASKED]
+PYTHON_CHATBOT_KEY= [MASKED]
+
+
+==================================================
+14. FLUTTER ENVIRONMENT
+==================================================
+
+
+==================================================
+FLUTTER VERSION
+==================================================
+COMMAND: flutter --version
+Flutter 3.22.1 ظت channel stable ظت https://github.com/flutter/flutter.git
+Framework ظت revision a14f74ff3a (2 years, 5 months ago) ظت 2024-05-22 11:08:21 -0500
+Engine ظت revision 55eae6864b
+Tools ظت Dart 3.4.1 ظت DevTools 2.34.3
+EXIT CODE: 0
+
+
+==================================================
+DART VERSION
+==================================================
+COMMAND: dart --version
+Dart SDK version: 3.4.1 (stable) (Tue May 21 15:46:25 2024 +0000) on "windows_x64"
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER DOCTOR
+==================================================
+COMMAND: flutter doctor -v
+[ظêأ] Flutter (Channel stable, 3.22.1, on Microsoft Windows [Version 10.0.26200.9168], locale en-US)
+    ظت Flutter version 3.22.1 on channel stable at C:\src\flutter
+    ظت Upstream repository https://github.com/flutter/flutter.git
+    ظت Framework revision a14f74ff3a (2 years, 5 months ago), 2024-05-22 11:08:21 -0500
+    ظت Engine revision 55eae6864b
+    ظت Dart version 3.4.1
+    ظت DevTools version 2.34.3
+
+[ظêأ] Windows Version (Installed version of Windows is version 10 or higher)
+
+[ظءب] Android toolchain - develop for Android devices (the doctor check crashed)
+    X Due to an error, the doctor check did not complete. If the error message below is not helpful, please let us know about this issue at https://github.com/flutter/flutter/issues.
+    X Exception: Android toolchain - develop for Android devices exceeded maximum allowed duration of 0:04:30.000000
+    ظت 
+
+[ظêأ] Chrome - develop for the web
+    ظت Chrome at C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
+
+[ظêأ] Android Studio (version 2025.3.3)
+    ظت Android Studio at C:\Program Files\Android\Android Studio
+    ظت Flutter plugin can be installed from:
+       https://plugins.jetbrains.com/plugin/9212-flutter
+    ظت Dart plugin can be installed from:
+       https://plugins.jetbrains.com/plugin/6351-dart
+    ظت Java version OpenJDK Runtime Environment (build 21.0.10+-14961533-b1163.108)
+
+[ظêأ] VS Code (version 1.67.0)
+    ظت VS Code at C:\Users\dell\AppData\Local\Programs\Microsoft VS Code
+    ظت Flutter extension version 3.134.0
+
+[ظêأ] Connected device (2 available)
+    ظت Chrome (web) ظت chrome ظت web-javascript ظت Google Chrome 153.0.8010.47
+    ظت Edge (web)   ظت edge   ظت web-javascript ظت Microsoft Edge 156.0.4314.50
+
+[ظêأ] Network resources
+    ظت All expected network resources are available.
+
+! Doctor found issues in 1 category.
+EXIT CODE: 0
+
+
+==================================================
+15. FLUTTER PROJECT DISCOVERY
+==================================================
+
+
+
+
+
+
+==================================================
+16. FLUTTER PROJECT CHECKS
+==================================================
+
+
+==================================================
+FLUTTER PROJECT: Admin
+==================================================
+
+
+==================================================
+PUB GET
+==================================================
+COMMAND: flutter pub get
+Resolving dependencies...
+Downloading packages...
+  async 2.11.0 (2.13.1 available)
+  boolean_selector 2.1.1 (2.1.2 available)
+  characters 1.3.0 (1.4.1 available)
+  clock 1.1.1 (1.1.3 available)
+  collection 1.18.0 (1.19.1 available)
+  cross_file 0.3.4+2 (0.4.0 available)
+  cupertino_icons 1.0.8 (2.0.0 available)
+  fake_async 1.3.1 (1.3.3 available)
+  ffi 2.1.3 (2.2.0 available)
+  file_picker 8.3.2 (13.3.2 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  flutter_plugin_android_lifecycle 2.0.22 (2.0.35 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  http_parser 4.0.2 (4.1.2 available)
+  js 0.6.7 (0.7.2 available)
+  leak_tracker 10.0.4 (11.0.2 available)
+  leak_tracker_flutter_testing 3.0.3 (3.0.10 available)
+  leak_tracker_testing 3.0.1 (3.0.2 available)
+  lints 4.0.0 (6.1.0 available)
+  matcher 0.12.16+1 (0.12.20 available)
+  material_color_utilities 0.8.0 (0.13.1 available)
+  meta 1.12.0 (1.19.0 available)
+  path 1.9.0 (1.9.1 available)
+  path_provider 2.1.5 (2.1.6 available)
+  path_provider_android 2.2.10 (2.3.1 available)
+  path_provider_foundation 2.4.1 (2.6.0 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  path_provider_platform_interface 2.1.2 (2.1.3 available)
+  platform 3.1.6 (3.2.0 available)
+  source_span 1.10.0 (1.10.2 available)
+  stack_trace 1.11.1 (1.12.2 available)
+  stream_channel 2.1.2 (2.1.4 available)
+  string_scanner 1.2.0 (1.4.1 available)
+  term_glyph 1.2.1 (1.2.2 available)
+  test_api 0.7.0 (0.7.15 available)
+  typed_data 1.3.2 (1.4.0 available)
+  vector_math 2.1.4 (2.4.4 available)
+  vm_service 14.2.1 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.5.4 (6.4.0 available)
+Got dependencies!
+45 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER ANALYZE
+==================================================
+COMMAND: flutter analyze
+Analyzing Admin...                                              
+No issues found! (ran in 7.3s)
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER TEST
+==================================================
+COMMAND: flutter test
+00:00 +0: loading C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Admin/test/widget_test.dart
+00:00 +0: Admin entrypoint builds
+00:01 +1: All tests passed!
+EXIT CODE: 0
+
+
+==================================================
+ANDROID APK DEBUG BUILD
+==================================================
+COMMAND: flutter build apk --debug
+flutter : warning: [options] source value 8 is obsolete and will be removed in a future release
+At line:1 char:1
++ flutter build apk --debug
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: [optio... future release:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+Running Gradle task 'assembleDebug'...                          
+Running Gradle task 'assembleDebug'...                            175.5s
+ظêأ Built build\app\outputs\flutter-apk\app-debug.apk
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER PROJECT: Customer
+==================================================
+
+
+==================================================
+PUB GET
+==================================================
+COMMAND: flutter pub get
+Resolving dependencies...
+Downloading packages...
+  android_intent_plus 5.3.1 (6.1.0 available)
+  async 2.11.0 (2.13.1 available)
+  boolean_selector 2.1.1 (2.1.2 available)
+  characters 1.3.0 (1.4.1 available)
+  clock 1.1.1 (1.1.3 available)
+  collection 1.18.0 (1.19.1 available)
+  cross_file 0.3.4+2 (0.4.0 available)
+  cupertino_icons 1.0.8 (2.0.0 available)
+  fake_async 1.3.1 (1.3.3 available)
+  ffi 2.1.3 (2.2.0 available)
+  file_picker 8.3.2 (13.3.2 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  flutter_plugin_android_lifecycle 2.0.22 (2.0.35 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  http_parser 4.0.2 (4.1.2 available)
+  intl 0.19.0 (0.20.3 available)
+  js 0.6.7 (0.7.2 available)
+  leak_tracker 10.0.4 (11.0.2 available)
+  leak_tracker_flutter_testing 3.0.3 (3.0.10 available)
+  leak_tracker_testing 3.0.1 (3.0.2 available)
+  lints 4.0.0 (6.1.0 available)
+  matcher 0.12.16+1 (0.12.20 available)
+  material_color_utilities 0.8.0 (0.13.1 available)
+  meta 1.12.0 (1.19.0 available)
+  model_viewer_plus 1.9.0 (1.10.0 available)
+  path 1.9.0 (1.9.1 available)
+  path_provider 2.1.5 (2.1.6 available)
+  path_provider_android 2.2.10 (2.3.1 available)
+  path_provider_foundation 2.4.1 (2.6.0 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  path_provider_platform_interface 2.1.2 (2.1.3 available)
+  platform 3.1.6 (3.2.0 available)
+  source_span 1.10.0 (1.10.2 available)
+  stack_trace 1.11.1 (1.12.2 available)
+  stream_channel 2.1.2 (2.1.4 available)
+  string_scanner 1.2.0 (1.4.1 available)
+  term_glyph 1.2.1 (1.2.2 available)
+  test_api 0.7.0 (0.7.15 available)
+  typed_data 1.3.2 (1.4.0 available)
+  url_launcher 6.3.1 (6.3.3 available)
+  url_launcher_android 6.3.9 (6.3.33 available)
+  url_launcher_ios 6.3.3 (6.4.2 available)
+  url_launcher_linux 3.2.1 (3.2.3 available)
+  url_launcher_macos 3.2.2 (3.2.6 available)
+  url_launcher_web 2.3.3 (2.4.3 available)
+  url_launcher_windows 3.1.4 (3.1.6 available)
+  vector_math 2.1.4 (2.4.4 available)
+  vm_service 14.2.1 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter 4.8.0 (4.14.1 available)
+  webview_flutter_android 3.16.8 (4.14.1 available)
+  webview_flutter_platform_interface 2.13.0 (2.15.1 available)
+  webview_flutter_wkwebview 3.14.0 (3.27.2 available)
+  win32 5.5.4 (6.4.0 available)
+Got dependencies!
+59 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER ANALYZE
+==================================================
+COMMAND: flutter analyze
+Analyzing Customer...                                           
+No issues found! (ran in 15.9s)
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER TEST
+==================================================
+COMMAND: flutter test
+flutter : lib/features/product_details/widgets/product_3d_viewer.dart:4:8: Error: Error when reading 
+'core/constants/app_constants.dart': The system cannot find the path specified.
+At line:1 char:1
++ flutter test
++ ~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (lib/features/pr...path specified.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+import '../../../../core/constants/app_constants.dart';
+       ^
+lib/features/product_details/widgets/product_3d_viewer.dart:33:47: Error: Undefined name 'AppColors'.
+        border: Border.all(color: const Color(AppColors.border)),
+                                              ^^^^^^^^^
+lib/features/product_details/widgets/product_3d_viewer.dart:74:28: Error: Undefined name 'AppColors'.
+        color: const Color(AppColors.surface),
+                           ^^^^^^^^^
+lib/features/product_details/widgets/product_3d_viewer.dart:76:47: Error: Undefined name 'AppColors'.
+        border: Border.all(color: const Color(AppColors.border)),
+                                              ^^^^^^^^^
+lib/features/product_details/widgets/product_3d_viewer.dart:87:83: Error: Undefined name 'AppColors'.
+                    const Icon(Icons.inventory_2_outlined, size: 64, color: Color(AppColors.brandBurgundy)),
+                                                                                  ^^^^^^^^^
+lib/features/product_details/widgets/product_3d_viewer.dart:91:74: Error: Undefined name 'AppColors'.
+            const Icon(Icons.view_in_ar_outlined, size: 64, color: Color(AppColors.brandBurgundy)),
+                                                                         ^^^^^^^^^
+00:00 +0: loading C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Customer/test/widget_test.dart
+00:00 +0 -1: loading C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Customer/test/widget_test.dart [E]
+  Failed to load "C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Customer/test/widget_test.dart": Compilation failed for testPath=C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Customer/test/widget_test.dart
+00:00 +0 -1: Some tests failed.
+EXIT CODE: 1
+
+
+==================================================
+ANDROID APK DEBUG BUILD
+==================================================
+COMMAND: flutter build apk --debug
+
+Running Gradle task 'assembleDebug'...                             64.2s
+ظêأ Built build\app\outputs\flutter-apk\app-debug.apk
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER PROJECT: Delivery
+==================================================
+
+
+==================================================
+PUB GET
+==================================================
+COMMAND: flutter pub get
+Resolving dependencies...
+Downloading packages...
+  async 2.11.0 (2.13.1 available)
+  boolean_selector 2.1.1 (2.1.2 available)
+  characters 1.3.0 (1.4.1 available)
+  clock 1.1.1 (1.1.3 available)
+  collection 1.18.0 (1.19.1 available)
+  fake_async 1.3.1 (1.3.3 available)
+  ffi 2.1.3 (2.2.0 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  flutter_map 7.0.2 (8.3.2 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  http_parser 4.0.2 (4.1.2 available)
+  intl 0.19.0 (0.20.3 available)
+  js 0.6.7 (0.7.2 available)
+  latlong2 0.9.1 (0.10.1 available)
+  leak_tracker 10.0.4 (11.0.2 available)
+  leak_tracker_flutter_testing 3.0.3 (3.0.10 available)
+  leak_tracker_testing 3.0.1 (3.0.2 available)
+  lints 4.0.0 (6.1.0 available)
+  matcher 0.12.16+1 (0.12.20 available)
+  material_color_utilities 0.8.0 (0.13.1 available)
+  meta 1.12.0 (1.19.0 available)
+  mgrs_dart 2.0.0 (3.0.0 available)
+  path 1.9.0 (1.9.1 available)
+  path_provider 2.1.5 (2.1.6 available)
+  path_provider_android 2.2.10 (2.3.1 available)
+  path_provider_foundation 2.4.1 (2.6.0 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  path_provider_platform_interface 2.1.2 (2.1.3 available)
+  platform 3.1.6 (3.2.0 available)
+  proj4dart 2.1.0 (3.0.0 available)
+  source_span 1.10.0 (1.10.2 available)
+  stack_trace 1.11.1 (1.12.2 available)
+  stream_channel 2.1.2 (2.1.4 available)
+  string_scanner 1.2.0 (1.4.1 available)
+  term_glyph 1.2.1 (1.2.2 available)
+  test_api 0.7.0 (0.7.15 available)
+  typed_data 1.3.2 (1.4.0 available)
+  unicode 0.3.1 (1.1.9 available)
+  vector_math 2.1.4 (2.4.4 available)
+  vm_service 14.2.1 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.5.4 (6.4.0 available)
+Got dependencies!
+47 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER ANALYZE
+==================================================
+COMMAND: flutter analyze
+Analyzing Delivery...                                           
+No issues found! (ran in 3.9s)
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER TEST
+==================================================
+COMMAND: flutter test
+00:00 +0: loading C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Delivery/test/widget_test.dart
+00:00 +0: MaterialApp is a widget
+00:00 +1: All tests passed!
+EXIT CODE: 0
+ANDROID DIRECTORY MISSING - APK BUILD SKIPPED
+
+
+==================================================
+FLUTTER PROJECT: Vendor
+==================================================
+
+
+==================================================
+PUB GET
+==================================================
+COMMAND: flutter pub get
+Resolving dependencies...
+Downloading packages...
+  async 2.11.0 (2.13.1 available)
+  boolean_selector 2.1.1 (2.1.2 available)
+  characters 1.3.0 (1.4.1 available)
+  clock 1.1.1 (1.1.3 available)
+  collection 1.18.0 (1.19.1 available)
+  cross_file 0.3.4+2 (0.4.0 available)
+  cupertino_icons 1.0.8 (2.0.0 available)
+  fake_async 1.3.1 (1.3.3 available)
+  ffi 2.1.3 (2.2.0 available)
+  file_picker 8.3.2 (13.3.2 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  flutter_plugin_android_lifecycle 2.0.22 (2.0.35 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  http_parser 4.0.2 (4.1.2 available)
+  js 0.6.7 (0.7.2 available)
+  leak_tracker 10.0.4 (11.0.2 available)
+  leak_tracker_flutter_testing 3.0.3 (3.0.10 available)
+  leak_tracker_testing 3.0.1 (3.0.2 available)
+  lints 4.0.0 (6.1.0 available)
+  matcher 0.12.16+1 (0.12.20 available)
+  material_color_utilities 0.8.0 (0.13.1 available)
+  meta 1.12.0 (1.19.0 available)
+  path 1.9.0 (1.9.1 available)
+  path_provider 2.1.5 (2.1.6 available)
+  path_provider_android 2.2.10 (2.3.1 available)
+  path_provider_foundation 2.4.1 (2.6.0 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  path_provider_platform_interface 2.1.2 (2.1.3 available)
+  platform 3.1.6 (3.2.0 available)
+  source_span 1.10.0 (1.10.2 available)
+  stack_trace 1.11.1 (1.12.2 available)
+  stream_channel 2.1.2 (2.1.4 available)
+  string_scanner 1.2.0 (1.4.1 available)
+  term_glyph 1.2.1 (1.2.2 available)
+  test_api 0.7.0 (0.7.15 available)
+  typed_data 1.3.2 (1.4.0 available)
+  vector_math 2.1.4 (2.4.4 available)
+  vm_service 14.2.1 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  win32 5.5.4 (6.4.0 available)
+Got dependencies!
+45 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER ANALYZE
+==================================================
+COMMAND: flutter analyze
+Analyzing Vendor...                                             
+No issues found! (ran in 7.6s)
+EXIT CODE: 0
+
+
+==================================================
+FLUTTER TEST
+==================================================
+COMMAND: flutter test
+flutter : /C:/Users/dell/AppData/Local/Temp/flutter_tools.4f4e0cec/flutter_test_listener.2b3bd23e/listener.dart:19:21: 
+Error: Undefined name 'main'.
+At line:1 char:1
++ flutter test
++ ~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (/C:/Users/dell/...ed name 'main'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+  await Future(test.main);
+                    ^^^^
+00:00 +0: loading C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Vendor/test/widget_test.dart
+00:00 +0 -1: loading C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Vendor/test/widget_test.dart [E]
+  Failed to load "C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Vendor/test/widget_test.dart": Compilation failed for testPath=C:/xampp/htdocs/AurexSafe_Audit_2026/flutter/Vendor/test/widget_test.dart
+00:00 +0 -1: Some tests failed.
+EXIT CODE: 1
+
+
+==================================================
+ANDROID APK DEBUG BUILD
+==================================================
+COMMAND: flutter build apk --debug
+flutter : warning: [options] source value 8 is obsolete and will be removed in a future release
+At line:1 char:1
++ flutter build apk --debug
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: [optio... future release:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+
+Running Gradle task 'assembleDebug'...                          
+Running Gradle task 'assembleDebug'...                            109.0s
+ظêأ Built build\app\outputs\flutter-apk\app-debug.apk
+EXIT CODE: 0
+
+
+==================================================
+17. PYTHON ENVIRONMENT
+==================================================
+
+
+==================================================
+PYTHON VERSION
+==================================================
+COMMAND: python --version
+Python 3.14.5
+EXIT CODE: 0
+
+
+==================================================
+PIP VERSION
+==================================================
+COMMAND: python -m pip --version
+pip 26.1.1 from C:\Python314\Lib\site-packages\pip (python 3.14)
+EXIT CODE: 0
+
+
+==================================================
+18. PYTHON PROJECTS AND FILES
+==================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+==================================================
+19. PYTHON CHATBOT SYNTAX
+==================================================
+python : Traceback (most recent call last):
+At line:289 char:9
++         python -c "import ast,pathlib;
+ast.parse(pathlib.Path(r'$($Fi ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (mos
+   t recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib; ast.parse(pathlib.Path(r'C:\xampp\ht
+docs\AurexSafe_Audit_2026\python\chatbot_ai\app.py').read_te
+xt(encoding='utf-8')); print('PASS: app.py')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeff
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+
+python : Traceback (most recent call last):
+At line:289 char:9
++         python -c "import ast,pathlib;
+ast.parse(pathlib.Path(r'$($Fi ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (mos
+   t recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib; ast.parse(pathlib.Path(r'C:\xampp\ht
+docs\AurexSafe_Audit_2026\python\chatbot_ai\check_key_format
+.py').read_text(encoding='utf-8')); print('PASS:
+check_key_format.py')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufefffrom pathlib import Path
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+
+python : Traceback (most recent call last):
+At line:289 char:9
++         python -c "import ast,pathlib;
+ast.parse(pathlib.Path(r'$($Fi ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (mos
+   t recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib; ast.parse(pathlib.Path(r'C:\xampp\ht
+docs\AurexSafe_Audit_2026\python\chatbot_ai\check_openrouter
+_auth.py').read_text(encoding='utf-8')); print('PASS:
+check_openrouter_auth.py')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeffimport os
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+
+python : Traceback (most recent call last):
+At line:289 char:9
++         python -c "import ast,pathlib;
+ast.parse(pathlib.Path(r'$($Fi ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (mos
+   t recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib; ast.parse(pathlib.Path(r'C:\xampp\ht
+docs\AurexSafe_Audit_2026\python\chatbot_ai\encoding_test.py
+').read_text(encoding='utf-8')); print('PASS:
+encoding_test.py')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeffimport os
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+
+
+python : Traceback (most recent call last):
+At line:289 char:9
++         python -c "import ast,pathlib;
+ast.parse(pathlib.Path(r'$($Fi ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (mos
+   t recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib; ast.parse(pathlib.Path(r'C:\xampp\ht
+docs\AurexSafe_Audit_2026\python\chatbot_ai\test_openrouter.
+py').read_text(encoding='utf-8')); print('PASS:
+test_openrouter.py')
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeffimport os
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+httpx>=0.27,<1.0
+pydantic>=2.7,<3.0
+
+
+==================================================
+20. CHATBOT API REFERENCES
+==================================================
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\api_key.py:81: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\api_key.py:173: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\api_key.py:261: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\http.py:136: @app.get("/users/me")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\http.py:248: @app.get("/users/me")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\http.py:353: @app.get("/users/me")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\oauth2.py:39: @app.post("/login")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\oauth2.py:193: @app.post("/login")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:252: * `@app.get("/users/", tags=["users"])`
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:253: * `@app.get("/items/", tags=["items"])`
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:410: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:2030: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:2786: @app.post("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\background.py:34: @app.post("/send-notification/{email}")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\datastructures.py:44: @app.post("/files/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\datastructures.py:49: @app.post("/uploadfile/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\exceptions.py:37: @app.get("/items/{item_id}")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\param_functions.py:317: @app.get("/items/{item_id}")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\param_functions.py:2364: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\param_functions.py:2453: @app.get("/users/me/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\routing.py:2027: return await self._fallback_response("404.html", scope, status_code=404)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\routing.py:2036: return await self._fallback_response("index.html", scope, status_code=200)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\routing.py:2071: async def _fallback_response(
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.env.example:1: PYTHON_SERVICE_KEY=change-this-in-private-env
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:285: def fallback_response(request: RespondRequest) -> RespondResponse:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:643: return fallback_response(payload)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:648: return fallback_response(payload)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:651: @app.get("/health")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:656: @app.post("/v1/chatbot/respond", response_model=RespondResponse)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:662: expected_key = os.getenv("PYTHON_SERVICE_KEY", "").strip()
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:666: LOGGER.error("PYTHON_SERVICE_KEY is not configured")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:69: previous = os.environ.pop('PYTHON_SERVICE_KEY', None)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:74: os.environ['PYTHON_SERVICE_KEY'] = previous
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:78: previous = os.environ.get('PYTHON_SERVICE_KEY')
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:79: os.environ['PYTHON_SERVICE_KEY'] = 'test-service-key'
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:81: wrong = asyncio.run(self._post({'X-Service-Key': 'wrong-key'}))
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:82: right = asyncio.run(self._post({'X-Service-Key': 'test-service-key'}))
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:85: os.environ.pop('PYTHON_SERVICE_KEY', None)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:87: os.environ['PYTHON_SERVICE_KEY'] = previous
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:95: return await client.post('/v1/chatbot/respond', headers=headers or {}, json={'message': 'مرحبا'})
+
+
+==================================================
+21. TESTS AND DOCUMENTATION INVENTORY
+==================================================
+
+--- backend\tests ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- docs ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- scripts ---
+
+
+
+
+
+
+
+
+
+
+
+
+--- tools ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--- backups ---
+
+
+
+==================================================
+22. PROJECT SIZE AND FILE COUNTS
+==================================================
+TOTAL SOURCE FILES: 5442
+TOTAL SIZE MB: 279.49
+
+
+==================================================
+23. POSSIBLE MISSING / EMPTY FILES
+==================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==================================================
+24. GIT STATUS
+==================================================
+Git metadata not present.
+
+
+==================================================
+25. FINAL AUDIT SUMMARY
+==================================================
+PROJECT: C:\xampp\htdocs\AurexSafe_Audit_2026
+REPORT: C:\xampp\htdocs\AurexSafe_Audit_2026\AUDIT_REPORT\AurexSafe_Full_Audit_20261104_020056.txt
+AUDIT FINISHED: 11/04/2026 02:19:41
+No database migrations or seeders were executed.
+No source files were intentionally edited by this audit.
+**********************
+Windows PowerShell transcript end
+End time: 20261104021941
+**********************

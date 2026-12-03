@@ -1,0 +1,168 @@
+﻿===== AUREXSAFE MIGRATION 018 FAILURE ANALYSIS =====
+
+===== MIGRATION 018 SOURCE CODE =====
+<?php
+
+declare(strict_types=1);
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('commission_rules', function (Blueprint $table): void {
+            $table->id();
+            $table->string('name', 160);
+            $table->string('scope_type', 30)->default('global')->index();
+            $table->foreignId('category_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('vendor_id')->nullable()->constrained()->nullOnDelete();
+            $table->decimal('product_rate', 5, 2)->default(0);
+            $table->decimal('service_rate', 5, 2)->default(0);
+            $table->string('status', 20)->default('active')->index();
+            $table->date('effective_from')->nullable();
+            $table->date('effective_to')->nullable();
+            $table->foreignId('created_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamps();
+            $table->index(['scope_type', 'status']);
+        });
+
+        Schema::create('commission_entries', function (Blueprint $table): void {
+            $table->id();
+            $table->foreignId('order_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('service_request_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('vendor_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('commission_rule_id')->nullable()->constrained()->nullOnDelete();
+            $table->decimal('gross_amount', 12, 2);
+            $table->decimal('commission_rate', 5, 2);
+            $table->decimal('platform_amount', 12, 2);
+            $table->decimal('vendor_amount', 12, 2);
+            $table->string('status', 20)->default('pending')->index();
+            $table->timestamp('calculated_at')->nullable();
+            $table->timestamp('paid_at')->nullable();
+            $table->json('metadata')->nullable();
+            $table->timestamps();
+            $table->index(['vendor_id', 'status']);
+            $table->index(['order_id', 'service_request_id']);
+        });
+
+        Schema::create('vendor_wallets', function (Blueprint $table): void {
+            $table->id();
+            $table->foreignId('vendor_id')->unique()->constrained()->cascadeOnDelete();
+            $table->decimal('balance', 12, 2)->default(0);
+            $table->decimal('pending_balance', 12, 2)->default(0);
+            $table->decimal('lifetime_earnings', 12, 2)->default(0);
+            $table->decimal('total_withdrawn', 12, 2)->default(0);
+            $table->string('currency', 3)->default('SAR');
+            $table->string('status', 20)->default('active')->index();
+            $table->timestamps();
+        });
+
+        Schema::create('wallet_transactions', function (Blueprint $table): void {
+            $table->id();
+            $table->foreignId('wallet_id')->constrained('vendor_wallets')->cascadeOnDelete();
+            $table->foreignId('vendor_id')->constrained()->cascadeOnDelete();
+            $table->string('type', 30)->index();
+            $table->decimal('amount', 12, 2);
+            $table->decimal('balance_after', 12, 2);
+            $table->nullableMorphs('reference');
+            $table->string('status', 20)->default('completed')->index();
+            $table->string('description', 255)->nullable();
+            $table->json('metadata')->nullable();
+            $table->timestamps();
+            $table->index(['vendor_id', 'created_at']);
+        });
+
+        Schema::create('disputes', function (Blueprint $table): void {
+            $table->id();
+            $table->foreignId('complaint_id')->nullable()->unique()->constrained()->nullOnDelete();
+            $table->foreignId('order_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('service_request_id')->nullable()->constrained()->nullOnDelete();
+            $table->foreignId('customer_id')->constrained('users')->cascadeOnDelete();
+            $table->foreignId('vendor_id')->nullable()->constrained()->nullOnDelete();
+            $table->string('case_number', 50)->unique();
+            $table->string('priority', 20)->default('medium')->index();
+            $table->string('status', 30)->default('new')->index();
+            $table->text('decision')->nullable();
+            $table->text('resolution')->nullable();
+            $table->decimal('refund_amount', 12, 2)->default(0);
+            $table->decimal('vendor_liability_amount', 12, 2)->default(0);
+            $table->string('evidence_url')->nullable();
+            $table->string('evidence_name')->nullable();
+            $table->foreignId('decided_by')->nullable()->constrained('users')->nullOnDelete();
+            $table->timestamp('decided_at')->nullable();
+            $table->timestamps();
+            $table->index(['customer_id', 'vendor_id', 'status']);
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('disputes');
+        Schema::dropIfExists('wallet_transactions');
+        Schema::dropIfExists('vendor_wallets');
+        Schema::dropIfExists('commission_entries');
+        Schema::dropIfExists('commission_rules');
+    }
+};
+
+===== FINANCIAL TABLES IN DATABASE =====
+
+===== COMMISSION RULES STRUCTURE =====
+array:13 [
+  0 => "id"
+  1 => "name"
+  2 => "scope_type"
+  3 => "category_id"
+  4 => "vendor_id"
+  5 => "product_rate"
+  6 => "service_rate"
+  7 => "status"
+  8 => "effective_from"
+  9 => "effective_to"
+  10 => "created_by"
+  11 => "created_at"
+  12 => "updated_at"
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:2
+array:1 [
+  0 => {#7323
+    +"Table": "commission_rules"
+    +"Create Table": """
+      CREATE TABLE `commission_rules` (\n
+        `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,\n
+        `name` varchar(160) NOT NULL,\n
+        `scope_type` varchar(30) NOT NULL DEFAULT 'global',\n
+        `category_id` bigint(20) unsigned DEFAULT NULL,\n
+        `vendor_id` bigint(20) unsigned DEFAULT NULL,\n
+        `product_rate` decimal(5,2) NOT NULL DEFAULT 0.00,\n
+        `service_rate` decimal(5,2) NOT NULL DEFAULT 0.00,\n
+        `status` varchar(20) NOT NULL DEFAULT 'active',\n
+        `effective_from` date DEFAULT NULL,\n
+        `effective_to` date DEFAULT NULL,\n
+        `created_by` bigint(20) unsigned DEFAULT NULL,\n
+        `created_at` timestamp NULL DEFAULT NULL,\n
+        `updated_at` timestamp NULL DEFAULT NULL,\n
+        PRIMARY KEY (`id`),\n
+        KEY `commission_rules_category_id_foreign` (`category_id`),\n
+        KEY `commission_rules_vendor_id_foreign` (`vendor_id`),\n
+        KEY `commission_rules_created_by_foreign` (`created_by`),\n
+        KEY `commission_rules_scope_type_status_index` (`scope_type`,`status`),\n
+        KEY `commission_rules_scope_type_index` (`scope_type`),\n
+        KEY `commission_rules_status_index` (`status`),\n
+        CONSTRAINT `commission_rules_category_id_foreign` FOREIGN KEY (`category_id`) REFERENCES `categories` (`id`) ON DELETE SET NULL,\n
+        CONSTRAINT `commission_rules_created_by_foreign` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`) ON DELETE SET NULL,\n
+        CONSTRAINT `commission_rules_vendor_id_foreign` FOREIGN KEY (`vendor_id`) REFERENCES `vendors` (`id`) ON DELETE SET NULL\n
+      ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+      """
+  }
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:3
+
+===== MIGRATION 018 RECORD =====
+Illuminate\Support\Collection {#7298
+  #items: []
+  #escapeWhenCastingToString: false
+} // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+===== END OF REPORT =====

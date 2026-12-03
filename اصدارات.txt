@@ -1,0 +1,121 @@
+:تاريخ الفحص
+:مسار النسخة
+:إن وجد commit اسم الفرع أو
+:PHP إصدار
+:Composer إصدار
+:Flutter إصدار
+:Dart إصدار
+:Python إصدار
+:MySQL/MariaDB إصدار
+:المستخدم API عنوان
+:AI عنوان خدمة
+:
+اسم الفاحص
+
+
+
+ows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32>
+PS C:\WINDOWS\system32> dart --version
+>> python --version
+>> mysql --versionphp -v
+>> composer --version
+>> flutter --version
+Error: Unable to find git in your PATH.
+Python 3.14.5
+mysql : The term 'mysql' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:1
++ mysql --versionphp -v
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (mysql:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+Composer version 2.10.2 2026-07-01 11:24:45
+PHP version 8.2.12 (C:\xampp\php\php.exe)
+Run the "diagnose" command to get more detailed diagnostics output.
+Flutter 3.22.1 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision a14f74ff3a (2 years, 4 months ago) • 2024-05-22 11:08:21 -0500
+Engine • revision 55eae6864b
+Tools • Dart 3.4.1 • DevTools 2.34.3
+PS C:\WINDOWS\system32>  dart --version
+>> >> python --version
+>> >> mysql --versionphp -v
+>> >> composer --version
+>> >> flutter --version
+Error: Unable to find git in your PATH.
+>> : The term '>>' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:2 char:1
++ >> python --version
++ ~~
+    + CategoryInfo          : ObjectNotFound: (>>:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+>> : The term '>>' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:1
++ >> mysql --versionphp -v
++ ~~
+    + CategoryInfo          : ObjectNotFound: (>>:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+>> : The term '>>' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:4 char:1
++ >> composer --version
++ ~~
+    + CategoryInfo          : ObjectNotFound: (>>:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+>> : The term '>>' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:5 char:1
++ >> flutter --version
++ ~~
+    + CategoryInfo          : ObjectNotFound: (>>:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> dart --version
+>> python --version
+>> mysql --version
+Error: Unable to find git in your PATH.
+Python 3.14.5
+mysql : The term 'mysql' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:1
++ mysql --version
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (mysql:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32> php -v
+>> composer --version
+>> flutter --version
+PHP 8.2.12 (cli) (built: Oct 24 2023 21:15:15) (ZTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.2.12, Copyright (c) Zend Technologies
+Composer version 2.10.2 2026-07-01 11:24:45
+PHP version 8.2.12 (C:\xampp\php\php.exe)
+Run the "diagnose" command to get more detailed diagnostics output.
+Flutter 3.22.1 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision a14f74ff3a (2 years, 4 months ago) • 2024-05-22 11:08:21 -0500
+Engine • revision 55eae6864b
+Tools • Dart 3.4.1 • DevTools 2.34.3
+PS C:\WINDOWS\system32> dart --version
+>> python --version
+>> mysql --version
+Error: Unable to find git in your PATH.
+Python 3.14.5
+mysql : The term 'mysql' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:3 char:1
++ mysql --version
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (mysql:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\WINDOWS\system32>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="customer-01-sessions">
+  <title>customer-01-sessions</title>
+  <rect width="390" height="844" fill="#FAFAFC"/>
+
+  <rect x="0" y="0" width="390" height="44" rx="0" fill="#FAFAFC"/>
+  <text x="366" y="27" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#181A20" text-anchor="end" direction="rtl">9:41</text>
+  <text x="24" y="27" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#6E7485" text-anchor="start" direction="rtl">▮▮▮  ⌁</text>
+  <rect x="0" y="44" width="390" height="74" rx="0" fill="#FFFFFF"/>
+  <rect x="0" y="117" width="390" height="1" rx="0" fill="#ECEEF2"/>
+  <text x="364" y="82" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="400" fill="#181A20" text-anchor="start" direction="rtl">›</text>
+  <text x="338" y="80" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#181A20" text-anchor="end" direction="rtl">الأجهزة والجلسات</text>
+  <text x="338" y="102" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">أنهِ أي جلسة لا تعرفها</text>
+  <rect x="20" y="136" width="350" height="96" rx="18" fill="#FFFFFF" stroke="#ECEEF2" stroke-width="1"/>
+  <circle cx="44" cy="176" r="20" fill="#FFF3E8"/>
+  <circle cx="44" cy="176" r="8" fill="#FF6A00"/>
+  <text x="330" y="170" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#181A20" text-anchor="end" direction="rtl">iPhone 15 • الرياض</text>
+  <text x="330" y="190" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">iOS • هذا الجهاز</text>
+  <text x="330" y="212" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">الآن</text>
+  <rect x="252" y="198" width="72.0" height="22" rx="11.0" fill="#10B98155"/>
+  <text x="288.0" y="211.5" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#181A20" text-anchor="middle" direction="rtl">هذا الجهاز</text>
+  <rect x="20" y="244" width="350" height="96" rx="18" fill="#FFFFFF" stroke="#ECEEF2" stroke-width="1"/>
+  <circle cx="44" cy="284" r="20" fill="#FFF3E8"/>
+  <circle cx="44" cy="284" r="8" fill="#FF6A00"/>
+  <text x="330" y="278" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#181A20" text-anchor="end" direction="rtl">Samsung S23 • صنعاء</text>
+  <text x="330" y="298" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">Android • آخر نشاط</text>
+  <text x="330" y="320" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">قبل ساعتين</text>
+  <rect x="262" y="304" width="68" height="26" rx="13" fill="#C6282814"/>
+  <text x="296" y="321" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#C62828" text-anchor="middle" direction="rtl">إنهاء</text>
+  <rect x="20" y="352" width="350" height="96" rx="18" fill="#FFFFFF" stroke="#ECEEF2" stroke-width="1"/>
+  <circle cx="44" cy="392" r="20" fill="#FFF3E8"/>
+  <circle cx="44" cy="392" r="8" fill="#FF6A00"/>
+  <text x="330" y="386" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#181A20" text-anchor="end" direction="rtl">Chrome • Windows</text>
+  <text x="330" y="406" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">Web • آخر نشاط</text>
+  <text x="330" y="428" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="400" fill="#6E7485" text-anchor="end" direction="rtl">أمس</text>
+  <rect x="262" y="412" width="68" height="26" rx="13" fill="#C6282814"/>
+  <text x="296" y="429" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#C62828" text-anchor="middle" direction="rtl">إنهاء</text>
+  <rect x="20" y="470" width="350" height="48" rx="16" fill="#FFFFFF" stroke="#ECEEF2" stroke-width="1"/>
+  <text x="195" y="501" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#181A20" text-anchor="middle" direction="rtl">تسجيل الخروج من الأجهزة الأخرى</text>
+  <rect x="20" y="528" width="350" height="48" rx="16" fill="#C6282812"/>
+  <text x="195" y="559" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="800" fill="#C62828" text-anchor="middle" direction="rtl">تسجيل الخروج من جميع الأجهزة</text>
+  <rect x="128.0" y="822" width="134" height="5" rx="3" fill="#181A20" opacity="0.25"/>
+</svg>

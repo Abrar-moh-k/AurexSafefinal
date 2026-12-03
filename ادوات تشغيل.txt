@@ -1,0 +1,93 @@
+
+
+
+cd C:\xampp\htdocs\AurexSafe\flutter\Admin
+flutter clean
+flutter pub get
+flutter run -d emulator-5554 -t lib/main.dart --dart-define=API_BASE_URL=http://192.168.84.58:8000/api
+
+
+
+
+cd C:\xampp\htdocs\AurexSafe\flutter\Vendor
+flutter clean
+flutter pub get
+flutter run -d emulator-5554 -t lib/main.dart --dart-define=API_BASE_URL=http://192.168.84.1:8000/api
+
+
+
+
+cd C:\xampp\htdocs\AurexSafe_Audit_2026\flutter\admin
+flutter clean
+flutter pub get
+flutter run -d emulator-5554 -t lib/main.dart --dart-define=API_BASE_URL=http://192.168.84.1:8000/api
+  
+
+
+cd C:\xampp\htdocs\AurexSafe\flutter\Customer
+flutter clean
+flutter pub get
+flutter run -d emulator-5554 -t lib/main.dart --dart-define=API_BASE_URL=http://192.168.84.1:8000/api
+
+
+
+cd C:\xampp\htdocs\AurexSafe\flutter\delivery
+flutter clean
+flutter pub get
+flutter run -d emulator-5554 -t lib/main.dart --dart-define=API_BASE_URL=http://192.168.84.1:8000/api
+
+
+
+php artisan optimize:clear
+php artisan route:list --path=customer/chatbot
+php artisan serve --host=0.0.0.0 --port=8000
+
+
+cd C:\xampp\htdocs\AurexSafe\backend
+php artisan serve --host=0.0.0.0 --port=8000
+
+admin@aurexsafe.test
+password
+
+
+vendor.test@aurexsafe.local
+12345678
+
+
+driver.test@aurexsafe.local
+
+
+Customer@aurexsafe.test
+
+cd C:\xampp\htdocs\AurexSafe\flutter\Customer
+flutter clean
+flutter pub get
+flutter run -d emulator-5554 -t lib/main.dart --dart-define=API_BASE_URL=http://192.168.84.1:8000/api
+
+
+
+cd C:\xampp\htdocs\AurexSafe\backend
+php artisan serve --host=0.0.0.0 --port=8000
+
+
+cd python\chatbot_ai
+python -m uvicorn app:app --reload --host 0.0.0.0 --port 8010
+
+
+demo.vendor@aurexsafe.test
+AurexDemo@2026!
+
+
+
+
+cd C:\xampp\htdocs\AurexSafe_Audit_2026\flutter\admin
+
+flutter run -d web-server --web-hostname 0.0.0.0 --web-port 8080 --web-launch-url false -t lib/main.dart --dart-define=API_BASE_URL=http://127.0.0.1:8000/api
+
+
+dart run flutter_launcher_icons
+
+
+
+
+192.168.43.58

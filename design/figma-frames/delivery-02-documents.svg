@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="delivery-02-documents">
+  <title>delivery-02-documents</title>
+  <rect width="390" height="844" fill="#FAFAFA"/>
+
+  <rect x="0" y="0" width="390" height="44" rx="0" fill="#FAFAFA"/>
+  <text x="366" y="27" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#262629" text-anchor="end" direction="rtl">9:41</text>
+  <text x="24" y="27" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#7A7A86" text-anchor="start" direction="rtl">▮▮▮  ⌁</text>
+  <rect x="0" y="44" width="390" height="74" rx="0" fill="#FFFFFF"/>
+  <rect x="0" y="117" width="390" height="1" rx="0" fill="#ECEAF2"/>
+  <text x="364" y="82" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="400" fill="#262629" text-anchor="start" direction="rtl">›</text>
+  <text x="338" y="80" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#262629" text-anchor="end" direction="rtl">الوثائق والتوثيق</text>
+  <text x="338" y="102" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#7A7A86" text-anchor="end" direction="rtl">يجب اعتماد الوثائق لتلقي المهام</text>
+  <rect x="20" y="134" width="350" height="84" rx="18" fill="#C6282814" stroke="#C6282833" stroke-width="1"/>
+  <text x="346" y="166" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#C62828" text-anchor="end" direction="rtl">وثيقة واحدة مرفوضة</text>
+  <text x="346" y="186" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="400" fill="#7A7A86" text-anchor="end" direction="rtl">أعد رفعها لتعود إلى قائمة المتاحين</text>
+  <rect x="20" y="234" width="350" height="74" rx="16" fill="#FFFFFF" stroke="#ECEAF2" stroke-width="1"/>
+  <circle cx="44" cy="271" r="18" fill="#B6F2CF22"/>
+  <circle cx="44" cy="271" r="6" fill="#B6F2CF"/>
+  <text x="330" y="266" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#262629" text-anchor="end" direction="rtl">الهوية الوطنية</text>
+  <text x="330" y="286" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#B6F2CF" text-anchor="end" direction="rtl">معتمدة</text>
+  <rect x="276" y="258" width="44" height="26" rx="13" fill="#EEEAFC"/>
+  <text x="298" y="275" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#262629" text-anchor="middle" direction="rtl">عرض</text>
+  <rect x="20" y="318" width="350" height="74" rx="16" fill="#FFFFFF" stroke="#ECEAF2" stroke-width="1"/>
+  <circle cx="44" cy="355" r="18" fill="#D6CCFA22"/>
+  <circle cx="44" cy="355" r="6" fill="#D6CCFA"/>
+  <text x="330" y="350" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#262629" text-anchor="end" direction="rtl">رخصة القيادة</text>
+  <text x="330" y="370" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#D6CCFA" text-anchor="end" direction="rtl">قيد المراجعة</text>
+  <rect x="276" y="342" width="44" height="26" rx="13" fill="#EEEAFC"/>
+  <text x="298" y="359" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#262629" text-anchor="middle" direction="rtl">عرض</text>
+  <rect x="20" y="402" width="350" height="74" rx="16" fill="#FFFFFF" stroke="#ECEAF2" stroke-width="1"/>
+  <circle cx="44" cy="439" r="18" fill="#C6282822"/>
+  <circle cx="44" cy="439" r="6" fill="#C62828"/>
+  <text x="330" y="434" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#262629" text-anchor="end" direction="rtl">ملكية المركبة</text>
+  <text x="330" y="454" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#C62828" text-anchor="end" direction="rtl">مرفوضة — الصورة غير واضحة</text>
+  <rect x="276" y="426" width="44" height="26" rx="13" fill="#EEEAFC"/>
+  <text x="298" y="443" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#262629" text-anchor="middle" direction="rtl">عرض</text>
+  <rect x="20" y="486" width="350" height="74" rx="16" fill="#FFFFFF" stroke="#ECEAF2" stroke-width="1"/>
+  <circle cx="44" cy="523" r="18" fill="#D6CCFA22"/>
+  <circle cx="44" cy="523" r="6" fill="#D6CCFA"/>
+  <text x="330" y="518" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#262629" text-anchor="end" direction="rtl">تأمين المركبة</text>
+  <text x="330" y="538" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#D6CCFA" text-anchor="end" direction="rtl">تنتهي خلال 12 يوم</text>
+  <rect x="276" y="510" width="44" height="26" rx="13" fill="#EEEAFC"/>
+  <text x="298" y="527" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#262629" text-anchor="middle" direction="rtl">عرض</text>
+  <rect x="20" y="578" width="350" height="46" rx="16" fill="#262629"/>
+  <text x="195" y="607" font-family="Cairo, Poppins, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle" direction="rtl">رفع وثيقة جديدة</text>
+  <rect x="128.0" y="822" width="134" height="5" rx="3" fill="#262629" opacity="0.25"/>
+</svg>

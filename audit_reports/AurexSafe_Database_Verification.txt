@@ -1,0 +1,258 @@
+﻿=====================================================
+       AUREXSAFE - DATABASE VERIFICATION REPORT
+Date: 2026-11-05 23:21:50
+=====================================================
+
+
+========== CURRENT DATABASE AND SERVER ==========
+array:1 [
+  0 => {#7275
+    +"db": "aurexsafe"
+    +"server_version": "10.4.32-MariaDB"
+  }
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== MIGRATION COUNTS ==========
+{#7286
+  +"total": 20
+  +"batches": 1
+  +"last_batch": 1
+} // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== ALL MIGRATION RECORDS ==========
+Illuminate\Support\Collection {#7305
+  #items: array:20 [
+    0 => {#7299
+      +"id": 1
+      +"migration": "0001_01_01_000000_create_users_table"
+      +"batch": 1
+    }
+    1 => {#7301
+      +"id": 2
+      +"migration": "0001_01_01_000001_create_cache_table"
+      +"batch": 1
+    }
+    2 => {#7298
+      +"id": 3
+      +"migration": "0001_01_01_000002_create_jobs_table"
+      +"batch": 1
+    }
+    3 => {#7297
+      +"id": 4
+      +"migration": "2026_08_14_000001_add_aurexsafe_fields_to_users_table"
+      +"batch": 1
+    }
+    4 => {#7296
+      +"id": 5
+      +"migration": "2026_08_14_000002_create_personal_access_tokens_table"
+      +"batch": 1
+    }
+    5 => {#7295
+      +"id": 6
+      +"migration": "2026_08_14_000003_make_users_phone_unique"
+      +"batch": 1
+    }
+    6 => {#7294
+      +"id": 7
+      +"migration": "2026_08_14_000004_create_marketplace_tables"
+      +"batch": 1
+    }
+    7 => {#7293
+      +"id": 8
+      +"migration": "2026_08_14_000005_add_product_inventory_and_create_carts"
+      +"batch": 1
+    }
+    8 => {#7292
+      +"id": 9
+      +"migration": "2026_08_14_000006_create_orders_and_customer_addresses"
+      +"batch": 1
+    }
+    9 => {#7291
+      +"id": 10
+      +"migration": "2026_08_14_000007_create_service_requests_and_details"
+      +"batch": 1
+    }
+    10 => {#7290
+      +"id": 11
+      +"migration": "2026_08_14_000008_create_support_communication_tables"
+      +"batch": 1
+    }
+    11 => {#7289
+      +"id": 12
+      +"migration": "2026_08_14_000009_create_user_settings_and_profile_fields"
+      +"batch": 1
+    }
+    12 => {#7288
+      +"id": 13
+      +"migration": "2026_08_14_000010_add_ai_metadata_to_chatbot_messages"
+      +"batch": 1
+    }
+    13 => {#7287
+      +"id": 14
+      +"migration": "2026_08_14_000011_create_customer_favorites"
+      +"batch": 1
+    }
+    14 => {#7286
+      +"id": 15
+      +"migration": "2026_08_14_000012_create_customer_addresses_and_reviews"
+      +"batch": 1
+    }
+    15 => {#7285
+      +"id": 16
+      +"migration": "2026_08_14_000013_create_payments_and_device_tokens"
+      +"batch": 1
+    }
+    16 => {#7284
+      +"id": 17
+      +"migration": "2026_08_14_000014_create_admin_rbac_and_activity_logs"
+      +"batch": 1
+    }
+    17 => {#7306
+      +"id": 18
+      +"migration": "2026_08_14_000015_add_admin_status_tracking_fields"
+      +"batch": 1
+    }
+    18 => {#7307
+      +"id": 19
+      +"migration": "2026_08_14_000016_add_catalog_review_tracking_fields"
+      +"batch": 1
+    }
+    19 => {#7253
+      +"id": 20
+      +"migration": "2026_08_14_000017_create_system_settings"
+      +"batch": 1
+    }
+  ]
+  #escapeWhenCastingToString: false
+} // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== CRITICAL TABLES ==========
+array:10 [
+  "product_variants" => false
+  "cart_items" => true
+  "order_items" => true
+  "users" => true
+  "orders" => true
+  "delivery_drivers" => false
+  "deliveries" => false
+  "delivery_status_logs" => false
+  "delivery_proofs" => false
+  "delivery_earnings" => false
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== USERS COLUMNS ==========
+array:20 [
+  0 => "id"
+  1 => "name"
+  2 => "email"
+  3 => "phone"
+  4 => "profile_image"
+  5 => "address_governorate"
+  6 => "address_city"
+  7 => "address_district"
+  8 => "address_street"
+  9 => "address_details"
+  10 => "role"
+  11 => "status"
+  12 => "status_reason"
+  13 => "status_changed_at"
+  14 => "last_login_at"
+  15 => "email_verified_at"
+  16 => "password"
+  17 => "remember_token"
+  18 => "created_at"
+  19 => "updated_at"
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== ORDERS COLUMNS ==========
+array:20 [
+  0 => "id"
+  1 => "customer_id"
+  2 => "order_number"
+  3 => "status"
+  4 => "payment_method"
+  5 => "payment_status"
+  6 => "subtotal"
+  7 => "shipping_fee"
+  8 => "tax"
+  9 => "discount"
+  10 => "total"
+  11 => "delivery_address"
+  12 => "notes"
+  13 => "placed_at"
+  14 => "accepted_at"
+  15 => "processing_at"
+  16 => "shipped_at"
+  17 => "delivered_at"
+  18 => "created_at"
+  19 => "updated_at"
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== CART ITEMS COLUMNS ==========
+array:7 [
+  0 => "id"
+  1 => "cart_id"
+  2 => "product_id"
+  3 => "quantity"
+  4 => "unit_price"
+  5 => "created_at"
+  6 => "updated_at"
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== ORDER ITEMS COLUMNS ==========
+array:11 [
+  0 => "id"
+  1 => "order_id"
+  2 => "product_id"
+  3 => "vendor_id"
+  4 => "product_name"
+  5 => "unit_price"
+  6 => "quantity"
+  7 => "line_total"
+  8 => "image_url"
+  9 => "created_at"
+  10 => "updated_at"
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+
+========== PRODUCT VARIANTS COLUMNS ==========
+TABLE MISSING
+
+
+========== DELIVERY TABLE COLUMNS ==========
+ERROR:
+
+   Psy\Exception\ParseErrorException 
+
+  PHP Parse error: Syntax error, unexpected T_NS_SEPARATOR on line 1
+
+  at vendor\psy\psysh\src\Exception\ParseErrorException.php:44
+     40ظûـ      * @param \PhpParser\Error $e
+     41ظûـ      */
+     42ظûـ     public static function fromParseError(\PhpParser\Error $e): self
+     43ظûـ     {
+  ظئ£  44ظûـ         return new self($e->getRawMessage(), $e->getAttributes());
+     45ظûـ     }
+     46ظûـ }
+     47ظûـ
+
+  1   vendor\psy\psysh\src\CodeCleaner.php:657
+      Psy\Exception\ParseErrorException::fromParseError(Object(PhpParser\Error))
+
+  2   vendor\psy\psysh\src\CodeCleaner.php:273
+      Psy\CodeCleaner::parse("<?php foreach(['delivery_drivers','deliveries','delivery_status_logs','delivery_proofs','delivery_earnings'] as \){echo PHP_EOL.'===== '.\.' ====='.PHP_EOL;if(Schema::hasTable(\)){dump(Schema::getColumnListing(\));}else{echo 'TABLE MISSING'.PHP_EOL;}}
+")
+
+
+
+========== DATABASE TABLE COUNT ==========
+105 // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+
+================ END OF REPORT ================

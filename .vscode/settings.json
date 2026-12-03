@@ -1,0 +1,29 @@
+﻿{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  },
+  "dart.lineLength": 120,
+  "dart.analysisExcludedFolders": [
+    "${workspaceFolder}/localization_unused",
+    "${workspaceFolder}/backup_root_localization_20261104"
+  ],
+  "[dart]": {
+    "editor.defaultFormatter": "Dart-Code.dart-code"
+  },
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+  },
+  "files.exclude": {
+    "**/.dart_tool": true,
+    "**/build": true,
+    "**/vendor": true,
+    "**/__pycache__": true,
+    "**/.venv": true,
+    "**/localization_unused": true,
+    "**/backup_root_localization_20261104": true
+  }
+}

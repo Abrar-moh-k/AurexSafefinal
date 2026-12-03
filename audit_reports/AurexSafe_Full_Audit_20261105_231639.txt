@@ -1,0 +1,1099 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261105231639
+Username: ABRAR\dell
+RunAs User: ABRAR\dell
+Configuration Name: 
+Machine: ABRAR (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\dell\AppData\Local\Programs\Microsoft VS Code\034f571df5\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 20364
+PSVersion: 5.1.26100.9168
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9168
+BuildVersion: 10.0.26100.9168
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+============================================================
+AUDIT HEADER
+============================================================
+Date: 2026-11-05 23:16:39
+Project: C:\xampp\htdocs\AurexSafe_Audit_2026
+Mode: READ ONLY (except creating this report file/folder)
+No migrations, no DB writes, no source edits, no APK builds.
+
+============================================================
+1) PROJECT STRUCTURE
+============================================================
+
+Mode   Name                                                LastW
+                                                           riteT
+                                                           ime
+----   ----                                                -----
+d----- .venv                                               11...
+d----- .vscode                                             11...
+d----- AUDIT_REPORT                                        11...
+d----- audit_reports                                       11...
+d----- backend                                             11...
+d----- backups                                             11...
+d----- docs                                                11...
+d----- flutter                                             11...
+d----- python                                              11...
+d----- scripts                                             11...
+d----- tools                                               11...
+-a---- .env                                                11...
+-a---- .env.before_chatbot_key_fix.bak                     10...
+------ AurexSafe-Communication-Support-Batch.md            8/...
+------ AurexSafe-Complete-Local-Guide-AR.md                8/...
+------ AurexSafe-Complete-System-Final-Report-AR.md        8/...
+------ AurexSafe-Complete-System-Gap-Matrix-AR.md          8/...
+------ AurexSafe-Customer-Order-Batch.md                   8/...
+------ AurexSafe-Final-Validation-AR.md                    8/...
+------ AurexSafe-Security-Audit-Final-AR.md                8/...
+------ AurexSafe-Separated-Local-Guide-AR.md               8/...
+------ AurexSafe-Service-Batch.md                          8/...
+------ AurexSafe-Vendor-Completeness-Audit-AR.md           8/...
+------ AurexSafe-Vendor-Final-README-AR.md                 8/...
+------ AurexSafe-Vendor-Phase1-Audit-AR.md                 8/...
+------ AurexSafe-Vendor-Phase2-Architecture-Contract-AR.md 8/...
+------ AurexSafe-Vendor-Phase3-Auth-AR.md                  8/...
+------ AurexSafe-Vendor-Phase4-Dashboard-Catalog-AR.md     8/...
+------ AurexSafe-Vendor-Phase5-Operations-AR.md            8/...
+------ AurexSafe-Vendor-Phase6-AI-Chatbot-AR.md            8/...
+------ AurexSafe-Vendor-Phase7-Account-Finance-AR.md       8/...
+------ AurexSafe-Vendor-Phase8-Quality-Security-AR.md      8/...
+------ AurexSafe-Vendor-Phase9-Final-Report-AR.md          8/...
+------ AurexSafe-Vendor-PostReports-Evaluation-AR.md       8/...
+------ AurexSafe-Vendor-Reports-Contract-AR.md             8/...
+------ AurexSafe-Vendor-Reports-Implementation-AR.md       8/...
+-a---- CHATBOT_LOGIC_DIAGNOSTIC.txt                        11...
+------ CHATBOT_PYTHON_ARCHITECTURE_AR.md                   8/...
+------ CUSTOMER_BROWSE_BATCH_README_AR.md                  8/...
+------ CUSTOMER_BROWSE_TEST_REPORT_AR.md                   8/...
+------ FINAL_LOCAL_SETUP_AR.md                             8/...
+------ FORGOT_PASSWORD_SCREEN_README_AR.md                 8/...
+------ LOGIN_SCREEN_README_AR.md                           8/...
+------ NAVIGATION_CONTRACT_AR.md                           8/...
+------ PRODUCT_CART_BATCH_README_AR.md                     8/...
+------ PRODUCT_CART_TEST_REPORT_AR.md                      8/...
+------ README.md                                           8/...
+------ README_AR.md                                        9/...
+------ README_SEPARATED_APPS_AR.md                         8/...
+------ README_V1_AR.md                                     9/...
+------ README_V2_AR.md                                     9/...
+------ REGISTER_SCREEN_README_AR.md                        8/...
+------ RESET_PASSWORD_SCREEN_README_AR.md                  8/...
+------ RUN_CUSTOMER_PROJECT_AR.md                          8/...
+------ RUN_WITH_LAN_IP_192.168.84.1_AR.md                  9/...
+------ security-audit-api-ar.md                            8/...
+------ security-audit-authz-ar.md                          8/...
+------ security-audit-client-ai-ar.md                      8/...
+------ security-audit-discover.md                          8/...
+------ security-threat-model-ar.md                         8/...
+------ separated-verification-evidence.txt                 8/...
+------ VSCODE_SETUP_AR.md                                  8/...
+------ ادوات تشغيل.txt                                     10...
+------ اصدارات.txt                                         9/...
+
+
+
+Flutter apps:
+
+
+App              : Customer
+FolderExists     : True
+MainDart         : True
+Pubspec          : True
+AndroidFolder    : True
+AndroidAppGradle : True
+TestFolder       : True
+
+
+
+
+
+App              : Vendor
+FolderExists     : True
+MainDart         : True
+Pubspec          : True
+AndroidFolder    : True
+AndroidAppGradle : True
+TestFolder       : True
+
+
+
+
+
+App              : Delivery
+FolderExists     : True
+MainDart         : True
+Pubspec          : True
+AndroidFolder    : True
+AndroidAppGradle : True
+TestFolder       : True
+
+
+
+
+
+App              : Admin
+FolderExists     : True
+MainDart         : True
+Pubspec          : True
+AndroidFolder    : True
+AndroidAppGradle : True
+TestFolder       : True
+
+
+
+
+============================================================
+2) TOOLCHAIN VERSIONS
+============================================================
+
+============================================================
+PHP
+============================================================
+PHP 8.2.12 (cli) (built: Oct 24 2023 21:15:15) (ZTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.2.12, Copyright (c) Zend Technologies
+ExitCode: 0
+
+============================================================
+Composer
+============================================================
+Composer version 2.10.2 2026-07-01 11:24:45
+composer : PHP version 8.2.12 (C:\xampp\php\php.exe)
+At line:59 char:24
++ Run-Check "Composer" { composer --version }
++                        ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PHP version 8.2...pp\php\php.exe):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+PHP version 8.2.12 (C:\xampp\php\php.exe)
+Run the "diagnose" command to get more detailed diagnostics output.
+Run the "diagnose" command to get more detailed diagnostics output.
+ExitCode: 0
+
+============================================================
+Flutter
+============================================================
+Flutter 3.22.1 ظت channel stable ظت https://github.com/flutter/flutter.git
+Framework ظت revision a14f74ff3a (2 years, 5 months ago) ظت 2024-05-22 11:08:21 -0500
+Engine ظت revision 55eae6864b
+Tools ظت Dart 3.4.1 ظت DevTools 2.34.3
+ExitCode: 0
+
+============================================================
+Dart
+============================================================
+Dart SDK version: 3.4.1 (stable) (Tue May 21 15:46:25 2024 +0000) on "windows_x64"
+ExitCode: 0
+
+============================================================
+Java
+============================================================
+java : java version "21.0.12.1" 2026-08-18 LTS
+At line:62 char:20
++ Run-Check "Java" { java -version }
++                    ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (java version "21.0.12.1" 2026-08-18 LTS:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+java version "21.0.12.1" 2026-08-18 LTS
+Java(TM) SE Runtime Environment (build 21.0.12.1+1-LTS-4)
+Java(TM) SE Runtime Environment (build 21.0.12.1+1-LTS-4)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.12.1+1-LTS-4, mixed mode, sharing)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.12.1+1-LTS-4, mixed mode, sharing)
+ExitCode: 0
+
+============================================================
+Python
+============================================================
+Python 3.14.5
+ExitCode: 0
+
+============================================================
+ADB
+============================================================
+Android Debug Bridge version 1.0.41
+Version 37.0.0-14910828
+Installed as C:\src\AndroidSDK\platform-tools\adb.exe
+Running on Windows 10.0.26200
+ExitCode: 0
+
+============================================================
+3) BACKEND - BASIC FILES AND CONFIG SAFETY
+============================================================
+artisan                  True
+composer.json            True
+composer.lock            True
+.env                     True
+routes\api.php           True
+routes\web.php           True
+phpunit.xml              True
+
+.env presence only; values are intentionally NOT printed.
+
+============================================================
+Composer manifest validation
+============================================================
+./composer.json is valid
+ExitCode: 0
+
+============================================================
+Laravel application information
+============================================================
+
+  Environment .................................................
+  Application Name .................................... Laravel
+  Laravel Version ..................................... 12.66.0
+  PHP Version .......................................... 8.2.12
+  Composer Version ..................................... 2.10.2
+  Environment ........................................... local
+  Debug Mode .......................................... ENABLED
+  URL ............................................... localhost
+  Maintenance Mode ........................................ OFF
+  Timezone ................................................ UTC
+  Locale ................................................... en
+
+  Cache .......................................................
+  Config ............................................... CACHED
+  Events ........................................... NOT CACHED
+  Routes ........................................... NOT CACHED
+  Views ................................................ CACHED
+
+  Drivers .....................................................
+  Broadcasting ............................................ log
+  Cache .............................................. database
+  Database .............................................. mysql
+  Logs ......................................... stack / single
+  Mail .................................................... log
+  Queue .............................................. database
+  Session ............................................ database
+
+ExitCode: 0
+
+============================================================
+Laravel route list
+============================================================
+
+  GET|HEAD        / .......................... routes/web.php:5
+  GET|HEAD        api/admin/activity-logs Api\Admin\AdminActivظخ
+  GET|HEAD        api/admin/banners Api\Admin\AdminMarketingCoظخ
+  POST            api/admin/banners Api\Admin\AdminMarketingCoظخ
+  PUT             api/admin/banners/{banner} Api\Admin\AdminMaظخ
+  GET|HEAD        api/admin/categories categories.index ظ║ Api\ظخ
+  POST            api/admin/categories categories.store ظ║ Api\ظخ
+  GET|HEAD        api/admin/categories/{category} categories.sظخ
+  PUT|PATCH       api/admin/categories/{category} categories.uظخ
+  DELETE          api/admin/categories/{category} categories.dظخ
+  PUT             api/admin/change-password Api\Admin\AdminAutظخ
+  GET|HEAD        api/admin/chat Api\Admin\AdminChatControllerظخ
+  GET|HEAD        api/admin/chat/{chatThread} Api\Admin\AdminCظخ
+  POST            api/admin/chatbot Api\Admin\AdminChatbotContظخ
+  GET|HEAD        api/admin/chatbot/history Api\Admin\AdminChaظخ
+  GET|HEAD        api/admin/commission-entries Api\Admin\Adminظخ
+  GET|HEAD        api/admin/commission-rules Api\Admin\AdminCoظخ
+  POST            api/admin/commission-rules Api\Admin\AdminCoظخ
+  PUT             api/admin/commission-rules/{commissionRule} ظخ
+  GET|HEAD        api/admin/complaints Api\Admin\AdminComplainظخ
+  GET|HEAD        api/admin/complaints/{complaint} Api\Admin\Aظخ
+  PUT             api/admin/complaints/{complaint} Api\Admin\Aظخ
+  PUT             api/admin/complaints/{complaint}/status Api\ظخ
+  GET|HEAD        api/admin/coupons Api\Admin\AdminMarketingCoظخ
+  POST            api/admin/coupons Api\Admin\AdminMarketingCoظخ
+  PUT             api/admin/coupons/{coupon} Api\Admin\AdminMaظخ
+  GET|HEAD        api/admin/dashboard Api\Admin\AdminDashboardظخ
+  GET|HEAD        api/admin/deliveries Api\Admin\AdminDeliveryظخ
+  GET|HEAD        api/admin/delivery-drivers Api\Admin\AdminDeظخ
+  GET|HEAD        api/admin/disputes Api\Admin\AdminDisputeConظخ
+  POST            api/admin/disputes/from-complaint/{complaint} Api\Admin\AdminDisputeController@storeFromComplaiظخ
+  GET|HEAD        api/admin/disputes/{dispute} Api\Admin\Adminظخ
+  PUT             api/admin/disputes/{dispute}/status Api\Admiظخ
+  POST            api/admin/login Api\Admin\AdminAuthControlleظخ
+  POST            api/admin/logout Api\Admin\AdminAuthControllظخ
+  GET|HEAD        api/admin/me Api\Admin\AdminAuthController@me
+  GET|HEAD        api/admin/notifications Api\Admin\AdminNotifظخ
+  POST            api/admin/notifications/read-all Api\Admin\Aظخ
+  POST            api/admin/notifications/{notification}/read ظخ
+  GET|HEAD        api/admin/orders Api\Admin\AdminOrderControlظخ
+  GET|HEAD        api/admin/orders/{order} Api\Admin\AdminOrdeظخ
+  PUT             api/admin/orders/{order} Api\Admin\AdminOrdeظخ
+  POST            api/admin/orders/{order}/delivery/assign Apiظخ
+  PUT             api/admin/orders/{order}/status Api\Admin\Adظخ
+  GET|HEAD        api/admin/payments Api\Admin\AdminPaymentConظخ
+  GET|HEAD        api/admin/payments/{payment} Api\Admin\Adminظخ
+  POST            api/admin/payments/{payment}/refund-requests Api\Admin\AdminFinanceWorkflowController@requestRefunظخ
+  POST            api/admin/payments/{payment}/reject Api\Admiظخ
+  POST            api/admin/payments/{payment}/verify Api\Admiظخ
+  GET|HEAD        api/admin/products Api\Admin\AdminProductConظخ
+  GET|HEAD        api/admin/products/{product} Api\Admin\Adminظخ
+  POST            api/admin/products/{product}/approve Api\Admظخ
+  POST            api/admin/products/{product}/reactivate Api\ظخ
+  POST            api/admin/products/{product}/reject Api\Admiظخ
+  POST            api/admin/products/{product}/suspend Api\Admظخ
+  GET|HEAD        api/admin/profile Api\Admin\AdminAuthControlظخ
+  PUT             api/admin/profile Api\Admin\AdminAuthControlظخ
+  PUT             api/admin/refund-requests/{refund}/review Apظخ
+  GET|HEAD        api/admin/reports Api\Admin\AdminReportsContظخ
+  GET|HEAD        api/admin/reports/export Api\Admin\AdminRepoظخ
+  GET|HEAD        api/admin/roles Api\Admin\AdminRoleControlleظخ
+  PUT             api/admin/roles/{role}/permissions Api\Adminظخ
+  GET|HEAD        api/admin/service-requests Api\Admin\AdminSeظخ
+  GET|HEAD        api/admin/service-requests/{serviceRequest} ظخ
+  PUT             api/admin/service-requests/{serviceRequest} ظخ
+  PUT             api/admin/service-requests/{serviceRequest}/status Api\Admin\AdminServiceRequestController@updatظخ
+  GET|HEAD        api/admin/services Api\Admin\AdminServiceConظخ
+  GET|HEAD        api/admin/services/{service} Api\Admin\Adminظخ
+  POST            api/admin/services/{service}/approve Api\Admظخ
+  POST            api/admin/services/{service}/reactivate Api\ظخ
+  POST            api/admin/services/{service}/reject Api\Admiظخ
+  POST            api/admin/services/{service}/suspend Api\Admظخ
+  GET|HEAD        api/admin/settings Api\Admin\AdminSettingsCoظخ
+  PUT             api/admin/settings Api\Admin\AdminSettingsCoظخ
+  GET|HEAD        api/admin/users Api\Admin\AdminUserControlleظخ
+  GET|HEAD        api/admin/users/{user} Api\Admin\AdminUserCoظخ
+  PUT             api/admin/users/{user}/status Api\Admin\Admiظخ
+  GET|HEAD        api/admin/vendors Api\Admin\AdminVendorContrظخ
+  GET|HEAD        api/admin/vendors/{vendor} Api\Admin\AdminVeظخ
+  POST            api/admin/vendors/{vendor}/approve Api\Adminظخ
+  POST            api/admin/vendors/{vendor}/reactivate Api\Adظخ
+  POST            api/admin/vendors/{vendor}/reject Api\Admin\ظخ
+  POST            api/admin/vendors/{vendor}/suspend Api\Adminظخ
+  GET|HEAD        api/admin/wallets Api\Admin\AdminWalletContrظخ
+  GET|HEAD        api/admin/wallets/{wallet} Api\Admin\AdminWaظخ
+  POST            api/admin/wallets/{wallet}/withdrawal-requests Api\Admin\AdminFinanceWorkflowController@requestWithdraظخ
+  PUT             api/admin/withdrawal-requests/{withdrawal}/review Api\Admin\AdminFinanceWorkflowController@reviewWithظخ
+  GET|HEAD        api/auth/check ..... Api\AuthController@check
+  POST            api/auth/login ..... Api\AuthController@login
+  POST            api/auth/logout ... Api\AuthController@logout
+  GET|HEAD        api/auth/me ........... Api\AuthController@me
+  POST            api/auth/register Api\AuthController@register
+  DELETE          api/customer/account Api\Customer\AccountConظخ
+  GET|HEAD        api/customer/addresses addresses.index ظ║ Apiظخ
+  POST            api/customer/addresses addresses.store ظ║ Apiظخ
+  PUT|PATCH       api/customer/addresses/{address} addresses.uظخ
+  DELETE          api/customer/addresses/{address} addresses.dظخ
+  PUT             api/customer/addresses/{address}/default Apiظخ
+  GET|HEAD        api/customer/auth/check Api\AuthController@cظخ
+  POST            api/customer/cart Api\Customer\CartControlleظخ
+  GET|HEAD        api/customer/cart Api\Customer\CartControlleظخ
+  POST            api/customer/cart/apply-coupon Api\Customer\ظخ
+  PUT             api/customer/cart/{item} Api\Customer\CartCoظخ
+  DELETE          api/customer/cart/{item} Api\Customer\CartCoظخ
+  GET|HEAD        api/customer/categories Api\Customer\Categorظخ
+  POST            api/customer/chat/open Api\Customer\ChatContظخ
+  GET|HEAD        api/customer/chat/unread-count Api\Customer\ظخ
+  GET|HEAD        api/customer/chat/{thread} Api\Customer\Chatظخ
+  POST            api/customer/chat/{thread}/messages Api\Custظخ
+  POST            api/customer/chatbot Api\Customer\ChatbotConظخ
+  GET|HEAD        api/customer/chatbot/history Api\Customer\Chظخ
+  GET|HEAD        api/customer/complaints Api\Customer\Complaiظخ
+  POST            api/customer/complaints Api\Customer\Complaiظخ
+  GET|HEAD        api/customer/complaints/{complaint} Api\Custظخ
+  GET|HEAD        api/customer/complaints/{complaint}/status Aظخ
+  POST            api/customer/devices Api\Customer\DeviceContظخ
+  PUT             api/customer/devices/{device}/revoke Api\Cusظخ
+  GET|HEAD        api/customer/favorites Api\Customer\Favoriteظخ
+  GET|HEAD        api/customer/favorites/status Api\Customer\Fظخ
+  POST            api/customer/favorites/toggle Api\Customer\Fظخ
+  DELETE          api/customer/favorites/{type}/{id} Api\Custoظخ
+  POST            api/customer/forgot-password Api\AuthControlظخ
+  GET|HEAD        api/customer/home Api\Customer\HomeControlleظخ
+  POST            api/customer/login Api\AuthController@customظخ
+  GET|HEAD        api/customer/notifications Api\Customer\Notiظخ
+  DELETE          api/customer/notifications Api\Customer\Notiظخ
+  PUT             api/customer/notifications/read-all Api\Custظخ
+  GET|HEAD        api/customer/notifications/unread-count Api\ظخ
+  DELETE          api/customer/notifications/{notification} Apظخ
+  PUT             api/customer/notifications/{notification}/read Api\Customer\NotificationController@rظخ
+  POST            api/customer/orders Api\Customer\OrderControظخ
+  GET|HEAD        api/customer/orders Api\Customer\OrderControظخ
+  GET|HEAD        api/customer/orders/{order} Api\Customer\Ordظخ
+  GET|HEAD        api/customer/orders/{order}/payment Api\Custظخ
+  POST            api/customer/orders/{order}/payments/intent ظخ
+  GET|HEAD        api/customer/orders/{order}/status Api\Custoظخ
+  GET|HEAD        api/customer/products/{product} Api\Customerظخ
+  GET|HEAD        api/customer/profile Api\Customer\AccountConظخ
+  PUT             api/customer/profile Api\Customer\AccountConظخ
+  POST            api/customer/profile/image Api\Customer\Accoظخ
+  POST            api/customer/register Api\AuthController@cusظخ
+  POST            api/customer/reset-password Api\AuthControllظخ
+  GET|HEAD        api/customer/review-eligibility Api\Customerظخ
+  POST            api/customer/reviews Api\Customer\ReviewContظخ
+  GET|HEAD        api/customer/reviews/mine Api\Customer\Revieظخ
+  PUT             api/customer/reviews/{review} Api\Customer\Rظخ
+  DELETE          api/customer/reviews/{review} Api\Customer\Rظخ
+  GET|HEAD        api/customer/search Api\Customer\SearchContrظخ
+  POST            api/customer/service-requests Api\Customer\Sظخ
+  GET|HEAD        api/customer/service-requests Api\Customer\Sظخ
+  GET|HEAD        api/customer/service-requests/{serviceRequest} Api\Customer\ServiceRequestController@sظخ
+  PUT             api/customer/service-requests/{serviceRequest}/confirm Api\Customer\ServiceRequestControlظخ
+  GET|HEAD        api/customer/service-requests/{serviceRequest}/status Api\Customer\ServiceRequestControlظخ
+  GET|HEAD        api/customer/services/{service} Api\Customerظخ
+  GET|HEAD        api/customer/settings Api\Customer\AccountCoظخ
+  PUT             api/customer/settings Api\Customer\AccountCoظخ
+  POST            api/customer/settings/change-password Api\Cuظخ
+  POST            api/customer/settings/logout-all Api\Customeظخ
+  POST            api/customer/uploads Api\Customer\UploadContظخ
+  GET|HEAD        api/delivery/dashboard Api\Delivery\Deliveryظخ
+  GET|HEAD        api/delivery/deliveries Api\Delivery\Deliverظخ
+  GET|HEAD        api/delivery/deliveries/{delivery} Api\Delivظخ
+  POST            api/delivery/deliveries/{delivery}/confirm Aظخ
+  PUT             api/delivery/deliveries/{delivery}/status Apظخ
+  POST            api/delivery/deliveries/{delivery}/status Apظخ
+  POST            api/delivery/login Api\Delivery\DeliveryAuthظخ
+  POST            api/delivery/logout Api\Delivery\DeliveryAutظخ
+  GET|HEAD        api/delivery/me Api\Delivery\DeliveryAuthConظخ
+  POST            api/delivery/register Api\Delivery\DeliveryAظخ
+  GET|HEAD        api/products/{product}/reviews Api\Customer\ظخ
+  GET|HEAD        api/services/{service}/reviews Api\Customer\ظخ
+  PUT             api/vendor/change-password Api\Vendor\Accounظخ
+  GET|HEAD        api/vendor/chat Api\Vendor\ChatController@inظخ
+  GET|HEAD        api/vendor/chat/{thread} Api\Vendor\ChatContظخ
+  POST            api/vendor/chat/{thread}/messages Api\Vendorظخ
+  POST            api/vendor/chatbot Api\Vendor\ChatbotControlظخ
+  GET|HEAD        api/vendor/chatbot/history Api\Vendor\Chatboظخ
+  GET|HEAD        api/vendor/complaints Api\Vendor\ComplaintCoظخ
+  GET|HEAD        api/vendor/complaints/{complaint} Api\Vendorظخ
+  GET|HEAD        api/vendor/complaints/{complaint}/status Apiظخ
+  GET|HEAD        api/vendor/dashboard Api\Vendor\DashboardConظخ
+  POST            api/vendor/forgot-password Api\Vendor\AuthCoظخ
+  POST            api/vendor/login Api\Vendor\AuthController@lظخ
+  POST            api/vendor/logout Api\Vendor\AuthController@ظخ
+  GET|HEAD        api/vendor/me .. Api\Vendor\AuthController@me
+  GET|HEAD        api/vendor/notifications Api\Vendor\Notificaظخ
+  PUT             api/vendor/notifications/read-all Api\Vendorظخ
+  GET|HEAD        api/vendor/notifications/unread-count Api\Veظخ
+  PUT             api/vendor/notifications/{notification}/read Api\Vendor\NotificationController@reaظخ
+  GET|HEAD        api/vendor/orders Api\Vendor\OrderControllerظخ
+  GET|HEAD        api/vendor/orders/{order} Api\Vendor\OrderCoظخ
+  PUT             api/vendor/orders/{order}/status Api\Vendor\ظخ
+  GET|HEAD        api/vendor/products Api\Vendor\ProductControظخ
+  POST            api/vendor/products Api\Vendor\ProductControظخ
+  GET|HEAD        api/vendor/products/{product} Api\Vendor\Proظخ
+  PUT             api/vendor/products/{product} Api\Vendor\Proظخ
+  DELETE          api/vendor/products/{product} Api\Vendor\Proظخ
+  PUT             api/vendor/products/{product}/visibility Apiظخ
+  GET|HEAD        api/vendor/profile Api\Vendor\AccountControlظخ
+  PUT             api/vendor/profile Api\Vendor\AccountControlظخ
+  POST            api/vendor/register Api\Vendor\AuthControlleظخ
+  GET|HEAD        api/vendor/reports Api\Vendor\ReportsControlظخ
+  GET|HEAD        api/vendor/reports/export Api\Vendor\Reportsظخ
+  GET|HEAD        api/vendor/reports/summary Api\Vendor\Accounظخ
+  POST            api/vendor/reset-password Api\Vendor\AuthConظخ
+  GET|HEAD        api/vendor/service-requests Api\Vendor\Serviظخ
+  GET|HEAD        api/vendor/service-requests/{serviceRequest} Api\Vendor\ServiceRequestController@shoظخ
+  PUT             api/vendor/service-requests/{serviceRequest}/status Api\Vendor\ServiceRequestController@updaظخ
+  GET|HEAD        api/vendor/services Api\Vendor\ServiceControظخ
+  POST            api/vendor/services Api\Vendor\ServiceControظخ
+  GET|HEAD        api/vendor/services/{service} Api\Vendor\Serظخ
+  PUT             api/vendor/services/{service} Api\Vendor\Serظخ
+  DELETE          api/vendor/services/{service} Api\Vendor\Serظخ
+  PUT             api/vendor/services/{service}/availability Aظخ
+  POST            api/vendor/uploads Api\Vendor\UploadControllظخ
+  POST            api/vendor/verify-reset-code Api\Vendor\Authظخ
+  GET|HEAD        api/vendor/wallet Api\Vendor\AccountControllظخ
+  POST            api/vendor/wallet/withdrawals Api\Vendor\Accظخ
+  GET|HEAD        sanctum/csrf-cookie sanctum.csrf-cookie ظ║ Laظخ
+  GET|HEAD        storage/{path} storage.local ظ║ vendor/laraveظخ
+  PUT             storage/{path} storage.local.upload ظ║ vendorظخ
+  GET|HEAD        up vendor/laravel/framework/src/Illuminate/Fظخ
+
+                                           Showing [222] routes
+
+ExitCode: 0
+
+============================================================
+Laravel migration status (read-only)
+============================================================
+
+  Migration name ............................... Batch / Status
+  0001_01_01_000000_create_users_table ................ [1] Ran
+  0001_01_01_000001_create_cache_table ................ [1] Ran
+  0001_01_01_000002_create_jobs_table ................. [1] Ran
+  2026_08_14_000001_add_aurexsafe_fields_to_users_table  [1] Ran
+  2026_08_14_000002_create_personal_access_tokens_table  [1] Ran
+  2026_08_14_000003_make_users_phone_unique ........... [1] Ran
+  2026_08_14_000004_create_marketplace_tables ......... [1] Ran
+  2026_08_14_000005_add_product_inventory_and_create_carts  [1] Ran
+  2026_08_14_000006_create_orders_and_customer_addresses  [1] Ran
+  2026_08_14_000007_create_service_requests_and_details  [1] Ran
+  2026_08_14_000008_create_support_communication_tables  [1] Ran
+  2026_08_14_000009_create_user_settings_and_profile_fields  [1] Ran
+  2026_08_14_000010_add_ai_metadata_to_chatbot_messages  [1] Ran
+  2026_08_14_000011_create_customer_favorites ......... [1] Ran
+  2026_08_14_000012_create_customer_addresses_and_reviews  [1] Ran
+  2026_08_14_000013_create_payments_and_device_tokens . [1] Ran
+  2026_08_14_000014_create_admin_rbac_and_activity_logs  [1] Ran
+  2026_08_14_000015_add_admin_status_tracking_fields .. [1] Ran
+  2026_08_14_000016_add_catalog_review_tracking_fields  [1] Ran
+  2026_08_14_000017_create_system_settings ............ [1] Ran
+  2026_08_14_000018_create_finance_and_dispute_tables . Pending
+  2026_08_14_000019_create_marketing_content_tables ... Pending
+  2026_08_14_000020_create_finance_workflow_tables .... Pending
+  2026_08_14_000021_add_vendor_onboarding_fields ...... Pending
+  2026_08_14_000022_create_vendor_password_reset_codes_table  Pending
+  2026_08_14_000023_add_vendor_scope_to_chatbot_conversations  Pending
+  2026_08_26_000024_make_chatbot_customer_nullable_for_vendor_scope  Pending
+  2026_08_26_000025_add_admin_scope_to_chatbot_conversations  Pending
+  2026_08_26_000026_add_transfer_verification_fields_to_payments  Pending
+  2026_08_26_000027_add_product_commerce_enhancements . Pending
+  2026_08_26_000028_add_variant_to_cart_items ......... Pending
+  2026_08_26_000029_add_variant_to_order_items ........ Pending
+  2026_08_26_000030_add_reward_points ................. Pending
+  2026_08_27_000031_create_delivery_tables ............ Pending
+
+ExitCode: 0
+
+============================================================
+4) BACKEND - PHP SYNTAX CHECK
+============================================================
+PHP files checked: 234
+PHP syntax errors: 0
+
+============================================================
+5) BACKEND - TARGETED SECURITY / ORDER / OTP SEARCH
+============================================================
+
+Target files found: 6 / 6
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:18: private const STATUSES = ['pending', 'accepted', 'processing', 'shipped', 'delivered', 'cancelled'];
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:63: $model = Order::query()->with(['customer', 'items.vendor', 'items.product', 'items.variant'])->lockForUpdate()->findOrFail($order->id);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:77: 'delivered' => ['delivered_at' => now()],
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:92: if ($targetStatus === 'delivered' && $model->reward_points_granted_at === null && $model->customer !== null) {
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:94: $model->update(['reward_points_earned' => $points, 'reward_points_granted_at' => now()]);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:96: $model->customer->increment('reward_points', $points);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:127: 'shipped' => ['delivered'],
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Admin\AdminOrderController.php:163: 'delivered' => (clone $query)->where('status', 'delivered')->count(),
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Vendor\OrderController.php:18: public function updateStatus(VendorOrderStatusRequest $request,Order $order):JsonResponse{$this->owned($request,$order);$status=$request->string('status')->toString();$reason=trim((string)$request->input('reason',''));if($status==='cancelled'&&$reason==='')return response()->json(['success'=>false,'message'=>'سبب الإلغاء مطلوب.'],422);$updated=DB::transaction(function()use($order,$status,$reason){$m=Order::with(['customer','items.product','items.vendor'])->lockForUpdate()->findOrFail($order->id);if(!$this->canTransition($m->status,$status))abort(422,'انتقال حالة الطلب غير مسموح.');$time=match($status){'accepted'=>['accepted_at'=>now()],'processing'=>['processing_at'=>now()],'shipped'=>['shipped_at'=>now()],'delivered'=>['delivered_at'=>now()],default=>[]};$m->update(['status'=>$status,...$time]);if($status==='ready_for_pickup'){Delivery::query()->firstOrCreate(['order_id'=>$m->id],['pickup_vendor_id'=>$m->items->first()?->vendor_id,'pickup_address'=>[],'delivery_address'=>$m->delivery_address,'status'=>'unassigned','delivery_fee'=>0]);}if($status==='cancelled')foreach($m->items as $item)if($item->product)$item->product->increment('stock_quantity',$item->quantity);if($m->customer_id)DB::table('customer_notifications')->insert(['customer_id'=>$m->customer_id,'order_id'=>$m->id,'title'=>'تحديث حالة الطلب','body'=>'تم تحديث طلبك '.$m->order_number.' إلى: '.$status.($reason?' — '.$reason:''),'type'=>'order','created_at'=>now(),'updated_at'=>now()]);return $m->fresh()->load(['customer','items.product','items.vendor']);});return response()->json(['success'=>true,'message'=>'تم تحديث حالة الطلب.','data'=>(new AdminOrderResource($updated))->resolve()]);}
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Vendor\OrderController.php:20: private function canTransition(string $from,string $to):bool{return in_array($to,match($from){'pending'=>['accepted','cancelled'],'accepted'=>['processing','cancelled'],'processing'=>['ready_for_pickup','shipped','cancelled'],'ready_for_pickup'=>['shipped','cancelled'],'shipped'=>['delivered'],default=>[]},true);}
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Vendor\OrderController.php:21: private function stats(int $id):array{$q=Order::whereHas('items',fn($i)=>$i->where('vendor_id',$id));return ['total'=>(clone$q)->count(),'pending'=>(clone$q)->where('status','pending')->count(),'accepted'=>(clone$q)->where('status','accepted')->count(),'processing'=>(clone$q)->where('status','processing')->count(),'shipped'=>(clone$q)->where('status','shipped')->count(),'delivered'=>(clone$q)->where('status','delivered')->count(),'cancelled'=>(clone$q)->where('status','cancelled')->count()];}
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Requests\VendorOrderStatusRequest.php:9: public function rules(): array{return ['status'=>['required','in:accepted,processing,ready_for_pickup,shipped,delivered,cancelled'],'reason'=>['nullable','string','min:3','max:1000']];}
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:27: return response()->json(['success' => true, 'data' => ['assigned' => (clone $base)->whereIn('status', ['assigned', 'accepted', 'picking_up', 'picked_up', 'out_for_delivery', 'arrived'])->count(), 'completed' => (clone $base)->where('status', 'delivered')->count(), 'failed' => (clone $base)->whereIn('status', ['failed', 'returned', 'cancelled'])->count(), 'earnings' => (float) DeliveryEarning::query()->where('delivery_driver_id', $driver->id)->where('status', 'pending')->sum('amount')] ]);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:51: if (!$delivery->canTransitionTo($target)) throw ValidationException::withMessages(['status' => 'انتقال حالة التوصيل غير مسموح.']);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:54: $times = match ($target) { 'accepted' => ['accepted_at' => now()], 'picked_up' => ['picked_up_at' => now()], 'out_for_delivery' => ['out_for_delivery_at' => now()], 'arrived' => ['arrived_at' => now()], 'delivered' => ['delivered_at' => now()], default => [] };
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:62: public function confirmDelivery(Request $request, Delivery $delivery): JsonResponse
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:65: $data = $request->validate(['otp' => ['required', 'digits:4']]);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:66: if ($delivery->status !== 'arrived' || $delivery->delivery_otp_hash === null || $delivery->delivery_otp_expires_at?->isPast() || !Hash::check($data['otp'], $delivery->delivery_otp_hash)) {
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:70: $delivery->update(['status' => 'delivered', 'delivered_at' => now(), 'delivery_otp_hash' => null]);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:71: $order = Order::query()->lockForUpdate()->find($delivery->order_id);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:72: if ($order !== null && $order->status !== 'delivered') {
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:73: $order->update(['status' => 'delivered', 'delivered_at' => now()]);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:78: $delivery->statusLogs()->create(['actor_user_id' => $request->user()->id, 'from_status' => 'arrived', 'to_status' => 'delivered', 'note' => 'تم التحقق عبر OTP.']);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Http\Controllers\Api\Delivery\DeliveryController.php:79: $delivery->proof()->create(['verified_by_user_id' => $request->user()->id, 'method' => 'otp', 'verified_at' => now()]);
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:11: use Illuminate\Database\Eloquent\Relations\HasOne;
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:17: public const STATUSES = ['unassigned', 'assigned', 'accepted', 'picking_up', 'picked_up', 'out_for_delivery', 'arrived', 'delivered', 'cancelled', 'failed', 'returned'];
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:19: protected $fillable = ['order_id', 'delivery_driver_id', 'pickup_vendor_id', 'pickup_address', 'pickup_latitude', 'pickup_longitude', 'delivery_address', 'delivery_latitude', 'delivery_longitude', 'status', 'delivery_fee', 'assigned_at', 'accepted_at', 'picked_up_at', 'out_for_delivery_at', 'arrived_at', 'delivered_at', 'delivery_otp_hash', 'delivery_otp_expires_at'];
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:23: return ['pickup_address' => 'array', 'delivery_address' => 'array', 'pickup_latitude' => 'decimal:7', 'pickup_longitude' => 'decimal:7', 'delivery_latitude' => 'decimal:7', 'delivery_longitude' => 'decimal:7', 'delivery_fee' => 'decimal:2', 'assigned_at' => 'datetime', 'accepted_at' => 'datetime', 'picked_up_at' => 'datetime', 'out_for_delivery_at' => 'datetime', 'arrived_at' => 'datetime', 'delivered_at' => 'datetime', 'delivery_otp_expires_at' => 'datetime'];
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:30: public function proof(): HasOne { return $this->hasOne(DeliveryProof::class); }
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:31: public function earning(): HasOne { return $this->hasOne(DeliveryEarning::class); }
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:33: public function canTransitionTo(string $target): bool
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Delivery.php:42: 'arrived' => ['delivered', 'failed'],
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:26: 'reward_points_earned',
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:27: 'reward_points_granted_at',
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:35: 'delivered_at',
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:45: 'reward_points_earned' => 'integer',
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:46: 'reward_points_granted_at' => 'datetime',
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:53: 'delivered_at' => 'datetime',
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:67: public function delivery(): HasOne
+C:\xampp\htdocs\AurexSafe_Audit_2026\backend\app\Models\Order.php:69: return $this->hasOne(Delivery::class);
+
+============================================================
+6) DATABASE CONNECTIVITY / TABLE INVENTORY (READ ONLY)
+============================================================
+
+============================================================
+Migration status / DB connectivity
+============================================================
+
+  Migration name ............................... Batch / Status
+  0001_01_01_000000_create_users_table ................ [1] Ran
+  0001_01_01_000001_create_cache_table ................ [1] Ran
+  0001_01_01_000002_create_jobs_table ................. [1] Ran
+  2026_08_14_000001_add_aurexsafe_fields_to_users_table  [1] Ran
+  2026_08_14_000002_create_personal_access_tokens_table  [1] Ran
+  2026_08_14_000003_make_users_phone_unique ........... [1] Ran
+  2026_08_14_000004_create_marketplace_tables ......... [1] Ran
+  2026_08_14_000005_add_product_inventory_and_create_carts  [1] Ran
+  2026_08_14_000006_create_orders_and_customer_addresses  [1] Ran
+  2026_08_14_000007_create_service_requests_and_details  [1] Ran
+  2026_08_14_000008_create_support_communication_tables  [1] Ran
+  2026_08_14_000009_create_user_settings_and_profile_fields  [1] Ran
+  2026_08_14_000010_add_ai_metadata_to_chatbot_messages  [1] Ran
+  2026_08_14_000011_create_customer_favorites ......... [1] Ran
+  2026_08_14_000012_create_customer_addresses_and_reviews  [1] Ran
+  2026_08_14_000013_create_payments_and_device_tokens . [1] Ran
+  2026_08_14_000014_create_admin_rbac_and_activity_logs  [1] Ran
+  2026_08_14_000015_add_admin_status_tracking_fields .. [1] Ran
+  2026_08_14_000016_add_catalog_review_tracking_fields  [1] Ran
+  2026_08_14_000017_create_system_settings ............ [1] Ran
+  2026_08_14_000018_create_finance_and_dispute_tables . Pending
+  2026_08_14_000019_create_marketing_content_tables ... Pending
+  2026_08_14_000020_create_finance_workflow_tables .... Pending
+  2026_08_14_000021_add_vendor_onboarding_fields ...... Pending
+  2026_08_14_000022_create_vendor_password_reset_codes_table  Pending
+  2026_08_14_000023_add_vendor_scope_to_chatbot_conversations  Pending
+  2026_08_26_000024_make_chatbot_customer_nullable_for_vendor_scope  Pending
+  2026_08_26_000025_add_admin_scope_to_chatbot_conversations  Pending
+  2026_08_26_000026_add_transfer_verification_fields_to_payments  Pending
+  2026_08_26_000027_add_product_commerce_enhancements . Pending
+  2026_08_26_000028_add_variant_to_cart_items ......... Pending
+  2026_08_26_000029_add_variant_to_order_items ........ Pending
+  2026_08_26_000030_add_reward_points ................. Pending
+  2026_08_27_000031_create_delivery_tables ............ Pending
+
+ExitCode: 0
+
+============================================================
+Database table names via Laravel
+============================================================
+array:42 [
+  0 => {#7275
+    +"Tables_in_aurexsafe": "activity_logs"
+  }
+  1 => {#7272
+    +"Tables_in_aurexsafe": "admin_notifications"
+  }
+  2 => {#7271
+    +"Tables_in_aurexsafe": "cache"
+  }
+  3 => {#7270
+    +"Tables_in_aurexsafe": "cache_locks"
+  }
+  4 => {#7269
+    +"Tables_in_aurexsafe": "cart_items"
+  }
+  5 => {#7268
+    +"Tables_in_aurexsafe": "carts"
+  }
+  6 => {#7276
+    +"Tables_in_aurexsafe": "categories"
+  }
+  7 => {#7277
+    +"Tables_in_aurexsafe": "chat_threads"
+  }
+  8 => {#7253
+    +"Tables_in_aurexsafe": "chatbot_conversations"
+  }
+  9 => {#7278
+    +"Tables_in_aurexsafe": "chatbot_messages"
+  }
+  10 => {#7279
+    +"Tables_in_aurexsafe": "commission_entries"
+  }
+  11 => {#7280
+    +"Tables_in_aurexsafe": "commission_rules"
+  }
+  12 => {#7281
+    +"Tables_in_aurexsafe": "complaints"
+  }
+  13 => {#7282
+    +"Tables_in_aurexsafe": "customer_addresses"
+  }
+  14 => {#7283
+    +"Tables_in_aurexsafe": "customer_devices"
+  }
+  15 => {#7284
+    +"Tables_in_aurexsafe": "customer_notifications"
+  }
+  16 => {#7285
+    +"Tables_in_aurexsafe": "failed_jobs"
+  }
+  17 => {#7286
+    +"Tables_in_aurexsafe": "faqs"
+  }
+  18 => {#7287
+    +"Tables_in_aurexsafe": "favorites"
+  }
+  19 => {#7288
+    +"Tables_in_aurexsafe": "job_batches"
+  }
+  20 => {#7289
+    +"Tables_in_aurexsafe": "jobs"
+  }
+  21 => {#7290
+    +"Tables_in_aurexsafe": "messages"
+  }
+  22 => {#7291
+    +"Tables_in_aurexsafe": "migrations"
+  }
+  23 => {#7292
+    +"Tables_in_aurexsafe": "order_items"
+  }
+  24 => {#7293
+    +"Tables_in_aurexsafe": "orders"
+  }
+  25 => {#7294
+    +"Tables_in_aurexsafe": "password_reset_tokens"
+  }
+  26 => {#7295
+    +"Tables_in_aurexsafe": "payments"
+  }
+  27 => {#7296
+    +"Tables_in_aurexsafe": "permission_role"
+  }
+  28 => {#7297
+    +"Tables_in_aurexsafe": "permissions"
+  }
+  29 => {#7298
+    +"Tables_in_aurexsafe": "personal_access_tokens"
+  }
+  30 => {#7299
+    +"Tables_in_aurexsafe": "products"
+  }
+  31 => {#7300
+    +"Tables_in_aurexsafe": "reviews"
+  }
+  32 => {#7301
+    +"Tables_in_aurexsafe": "role_user"
+  }
+  33 => {#7302
+    +"Tables_in_aurexsafe": "roles"
+  }
+  34 => {#7303
+    +"Tables_in_aurexsafe": "service_requests"
+  }
+  35 => {#7304
+    +"Tables_in_aurexsafe": "services"
+  }
+  36 => {#7305
+    +"Tables_in_aurexsafe": "sessions"
+  }
+  37 => {#7306
+    +"Tables_in_aurexsafe": "system_settings"
+  }
+  38 => {#7307
+    +"Tables_in_aurexsafe": "user_settings"
+  }
+  39 => {#7308
+    +"Tables_in_aurexsafe": "users"
+  }
+  40 => {#7309
+    +"Tables_in_aurexsafe": "vendor_notifications"
+  }
+  41 => {#7310
+    +"Tables_in_aurexsafe": "vendors"
+  }
+] // vendor\psy\psysh\src\ExecutionClosure.php(41) : eval()'d code:1
+ExitCode: 0
+
+============================================================
+7) FLUTTER APPLICATION ANALYSIS
+============================================================
+
+============================================================
+Flutter Customer - analyze (no pub get)
+============================================================
+Analyzing Customer...
+No issues found! (ran in 10.6s)
+ExitCode: 0
+
+============================================================
+FLUTTER Customer - ANDROID CONFIGURATION
+============================================================
+android\settings.gradle                          False
+android\settings.gradle.kts                      True
+android\build.gradle                             False
+android\build.gradle.kts                         True
+android\app\build.gradle                         False
+android\app\build.gradle.kts                     True
+android\app\src\main\AndroidManifest.xml         True
+
+Dependencies declared in pubspec.yaml (names/constraints only):
+sdk: '>=3.2.0 <4.0.0'
+flutter:
+flutter_localizations:
+cupertino_icons: ^1.0.8
+http: ^1.2.2
+flutter_secure_storage: ^9.2.2
+file_picker: ^8.1.7
+model_viewer_plus: 1.9.0
+flutter_test:
+flutter_lints: ^4.0.0
+assets:
+
+============================================================
+Flutter Vendor - analyze (no pub get)
+============================================================
+Analyzing Vendor...
+No issues found! (ran in 2.2s)
+ExitCode: 0
+
+============================================================
+FLUTTER Vendor - ANDROID CONFIGURATION
+============================================================
+android\settings.gradle                          False
+android\settings.gradle.kts                      True
+android\build.gradle                             False
+android\build.gradle.kts                         True
+android\app\build.gradle                         False
+android\app\build.gradle.kts                     True
+android\app\src\main\AndroidManifest.xml         True
+
+Dependencies declared in pubspec.yaml (names/constraints only):
+sdk: '>=3.2.0 <4.0.0'
+flutter:
+cupertino_icons: ^1.0.8
+http: ^1.2.2
+flutter_secure_storage: ^9.2.2
+file_picker: ^8.1.7
+flutter_test:
+flutter_lints: ^4.0.0
+assets:
+
+============================================================
+Flutter Delivery - analyze (no pub get)
+============================================================
+Analyzing Delivery...
+No issues found! (ran in 2.4s)
+ExitCode: 0
+
+============================================================
+FLUTTER Delivery - ANDROID CONFIGURATION
+============================================================
+android\settings.gradle                          True
+android\settings.gradle.kts                      False
+android\build.gradle                             True
+android\build.gradle.kts                         False
+android\app\build.gradle                         True
+android\app\build.gradle.kts                     False
+android\app\src\main\AndroidManifest.xml         True
+
+Dependencies declared in pubspec.yaml (names/constraints only):
+sdk: ">=3.2.0 <4.0.0"
+flutter:
+flutter_localizations:
+http: ^1.2.2
+flutter_secure_storage: ^9.2.2
+flutter_map: ^7.0.2
+latlong2: ^0.9.1
+flutter_test:
+flutter_lints: ^4.0.0
+
+============================================================
+Flutter Admin - analyze (no pub get)
+============================================================
+Analyzing Admin...
+No issues found! (ran in 2.6s)
+ExitCode: 0
+
+============================================================
+FLUTTER Admin - ANDROID CONFIGURATION
+============================================================
+android\settings.gradle                          False
+android\settings.gradle.kts                      True
+android\build.gradle                             False
+android\build.gradle.kts                         True
+android\app\build.gradle                         False
+android\app\build.gradle.kts                     True
+android\app\src\main\AndroidManifest.xml         True
+
+Dependencies declared in pubspec.yaml (names/constraints only):
+sdk: '>=3.2.0 <4.0.0'
+flutter:
+cupertino_icons: ^1.0.8
+http: ^1.2.2
+flutter_secure_storage: ^9.2.2
+file_picker: ^8.1.7
+flutter_test:
+flutter_lints: ^4.0.0
+assets:
+
+============================================================
+8) PYTHON CHATBOT SERVICE
+============================================================
+
+Mode   Name                                 Length
+----   ----                                 ------
+d----- .venv
+d----- __pycache__
+-a---- .env                                 300
+------ .env.example                         146
+-a---- app.py                               29937
+-a---- app.py.before_duplicate_fix.bak      26268
+-a---- app.py.before_service_header_fix.bak 26166
+------ check_key_format.py                  555
+------ check_openrouter_auth.py             920
+------ encoding_test.py                     1523
+------ README_AR.md                         1868
+------ requirements.txt                     85
+------ test_app.py                          4624
+------ test_openrouter.py                   1344
+
+
+PYTHON SYNTAX FAIL: C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\check_key_format.py
+python.exe : Traceback (most recent call last):
+At line:163 char:19
++ ...   $Result = & python -c "import ast,pathlib,sys;
+ast.parse(pathlib.Pa ...
++
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most re
+   cent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib,sys;
+ast.parse(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))
+
+~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufefffrom pathlib import Path
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+PYTHON SYNTAX FAIL: C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\check_openrouter_auth.py
+python.exe : Traceback (most recent call last):
+At line:163 char:19
++ ...   $Result = & python -c "import ast,pathlib,sys;
+ast.parse(pathlib.Pa ...
++
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most re
+   cent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib,sys;
+ast.parse(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))
+
+~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeffimport os
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+PYTHON SYNTAX FAIL: C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\encoding_test.py
+python.exe : Traceback (most recent call last):
+At line:163 char:19
++ ...   $Result = & python -c "import ast,pathlib,sys;
+ast.parse(pathlib.Pa ...
++
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most re
+   cent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib,sys;
+ast.parse(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))
+
+~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeffimport os
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+PYTHON SYNTAX FAIL: C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_openrouter.py
+python.exe : Traceback (most recent call last):
+At line:163 char:19
++ ...   $Result = & python -c "import ast,pathlib,sys;
+ast.parse(pathlib.Pa ...
++
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most re
+   cent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+  File "<string>", line 1, in <module>
+    import ast,pathlib,sys;
+ast.parse(pathlib.Path(sys.argv[1]).read_text(encoding='utf-8'))
+
+~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\python314\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version,
+optimize=optimize)
+  File "<unknown>", line 1
+    \ufeffimport os
+    ^
+SyntaxError: invalid non-printable character U+FEFF
+Python files checked: 912
+Python syntax errors: 4
+
+============================================================
+Python dependency consistency (pip check)
+============================================================
+No broken requirements found.
+ExitCode: 0
+
+Service source markers:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\api_key.py:81: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\api_key.py:173: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\api_key.py:261: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\http.py:136: @app.get("/users/me")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\http.py:248: @app.get("/users/me")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\http.py:353: @app.get("/users/me")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\oauth2.py:39: @app.post("/login")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\security\oauth2.py:193: @app.post("/login")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:252: * `@app.get("/users/", tags=["users"])`
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:253: * `@app.get("/items/", tags=["items"])`
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:410: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:2030: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\applications.py:2786: @app.post("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\background.py:34: @app.post("/send-notification/{email}")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\datastructures.py:44: @app.post("/files/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\datastructures.py:49: @app.post("/uploadfile/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\exceptions.py:37: @app.get("/items/{item_id}")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\param_functions.py:317: @app.get("/items/{item_id}")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\param_functions.py:2364: @app.get("/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\fastapi\param_functions.py:2453: @app.get("/users/me/items/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\websockets\asyncio\server.py:92: def respond(self, status: StatusLike, text: str) -> Response:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\websockets\sync\server.py:101: def respond(self, status: StatusLike, text: str) -> Response:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\.venv\Lib\site-packages\websockets\trio\server.py:94: def respond(self, status: StatusLike, text: str) -> Response:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:444: self.base_url = os.getenv("AI_BASE_URL", "").rstrip("/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:549: async def respond(
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:797: async def respond(payload: RespondRequest) -> RespondResponse:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:802: @app.get("/health")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:803: async def health() -> dict[str, str]:
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:807: @app.post("/v1/chatbot/respond", response_model=RespondResponse)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:808: async def respond_endpoint(
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:810: x_service_key: str | None = Header(default=None, alias="X-Service-Key"),
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:813: expected_key = os.getenv("PYTHON_SERVICE_KEY", "").strip()
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\app.py:817: LOGGER.error("PYTHON_SERVICE_KEY is not configured")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:69: previous = os.environ.pop('PYTHON_SERVICE_KEY', None)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:74: os.environ['PYTHON_SERVICE_KEY'] = previous
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:78: previous = os.environ.get('PYTHON_SERVICE_KEY')
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:79: os.environ['PYTHON_SERVICE_KEY'] = 'test-service-key'
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:81: wrong = asyncio.run(self._post({'X-Service-Key': 'wrong-key'}))
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:82: right = asyncio.run(self._post({'X-Service-Key': 'test-service-key'}))
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:85: os.environ.pop('PYTHON_SERVICE_KEY', None)
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_app.py:87: os.environ['PYTHON_SERVICE_KEY'] = previous
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_openrouter.py:10: base_url = os.getenv("AI_BASE_URL", "").rstrip("/")
+C:\xampp\htdocs\AurexSafe_Audit_2026\python\chatbot_ai\test_openrouter.py:20: print("ERROR: AI_BASE_URL or AI_API_KEY is missing")
+
+============================================================
+9) AUTOMATED TEST FILE INVENTORY (NOT EXECUTED)
+============================================================
+
+
+Customer tests:
+
+Vendor tests:
+
+Delivery tests:
+
+Admin tests:
+
+============================================================
+10) AUDIT LIMITATIONS / SAFETY
+============================================================
+Automated tests were NOT executed because their DB/API side effects have not yet been reviewed.
+No migrations were run. No database rows were changed. No source files were edited.
+No APK builds were run. Flutter analysis may report dependency/cache prerequisites if packages are not locally available.
+Review the full output above; send the report file back or paste its contents for triage.
+**********************
+Windows PowerShell transcript end
+End time: 20261105231940
+**********************

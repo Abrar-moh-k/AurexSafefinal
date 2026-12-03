@@ -1,0 +1,534 @@
+=== BACKEND DEPENDENCIES ===
+Installing dependencies from lock file (including require-dev)
+Verifying lock file contents can be installed on current platform.
+Package operations: 112 installs, 0 updates, 0 removals
+    0 [>---------------------------]    0 [->--------------------------]
+  - Installing doctrine/inflector (2.1.0): Extracting archive
+  - Installing doctrine/lexer (3.0.1): Extracting archive
+  - Installing dragonmantank/cron-expression (v3.6.0): Extracting archive
+  - Installing symfony/deprecation-contracts (v3.7.1): Extracting archive
+  - Installing psr/container (2.0.2): Extracting archive
+  - Installing fakerphp/faker (v1.24.1): Extracting archive
+  - Installing symfony/polyfill-mbstring (v1.38.2): Extracting archive
+  - Installing symfony/http-foundation (v7.4.16): Extracting archive
+  - Installing fruitcake/php-cors (v1.4.0): Extracting archive
+  - Installing symfony/polyfill-php80 (v1.37.0): Extracting archive
+  - Installing psr/http-message (2.0): Extracting archive
+  - Installing psr/http-client (1.0.3): Extracting archive
+  - Installing ralouphie/getallheaders (3.0.3): Extracting archive
+  - Installing psr/http-factory (1.1.0): Extracting archive
+  - Installing guzzlehttp/psr7 (2.13.0): Extracting archive
+  - Installing guzzlehttp/promises (2.5.2): Extracting archive
+  - Installing guzzlehttp/guzzle (7.15.3): Extracting archive
+  - Installing guzzlehttp/uri-template (v1.0.10): Extracting archive
+  - Installing symfony/polyfill-intl-normalizer (v1.38.0): Extracting archive
+  - Installing symfony/polyfill-intl-grapheme (v1.41.0): Extracting archive
+  - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+  - Installing symfony/string (v7.4.15): Extracting archive
+  - Installing symfony/service-contracts (v3.7.1): Extracting archive
+  - Installing symfony/console (v7.4.16): Extracting archive
+  - Installing nunomaduro/termwind (v2.4.0): Extracting archive
+  - Installing voku/portable-ascii (2.1.1): Extracting archive
+  - Installing phpoption/phpoption (1.9.5): Extracting archive
+  - Installing graham-campbell/result-type (v1.1.4): Extracting archive
+  - Installing vlucas/phpdotenv (v5.6.4): Extracting archive
+  - Installing symfony/css-selector (v7.4.9): Extracting archive
+  - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+  - Installing symfony/var-dumper (v7.4.15): Extracting archive
+  - Installing symfony/polyfill-uuid (v1.37.0): Extracting archive
+  - Installing symfony/uid (v7.4.9): Extracting archive
+  - Installing symfony/routing (v7.4.15): Extracting archive
+  - Installing symfony/process (v7.4.13): Extracting archive
+  - Installing symfony/polyfill-php85 (v1.41.0): Extracting archive
+  - Installing symfony/polyfill-php84 (v1.38.1): Extracting archive
+  - Installing symfony/polyfill-php83 (v1.41.0): Extracting archive
+  - Installing symfony/polyfill-intl-idn (v1.38.1): Extracting archive
+  - Installing symfony/mime (v7.4.16): Extracting archive
+  - Installing psr/event-dispatcher (1.0.0): Extracting archive
+  - Installing symfony/event-dispatcher-contracts (v3.7.1): Extracting archive
+  - Installing symfony/event-dispatcher (v7.4.15): Extracting archive
+  - Installing psr/log (3.0.2): Extracting archive
+  - Installing egulias/email-validator (4.0.4): Extracting archive
+  - Installing symfony/mailer (v7.4.15): Extracting archive
+  - Installing symfony/error-handler (v7.4.15): Extracting archive
+  - Installing symfony/http-kernel (v7.4.16): Extracting archive
+  - Installing symfony/finder (v7.4.14): Extracting archive
+  - Installing ramsey/collection (2.1.1): Extracting archive
+  - Installing brick/math (0.14.8): Extracting archive
+  - Installing ramsey/uuid (4.9.3): Extracting archive
+  - Installing psr/simple-cache (3.0.0): Extracting archive
+  - Installing symfony/translation-contracts (v3.7.1): Extracting archive
+  - Installing symfony/translation (v7.4.16): Extracting archive
+  - Installing psr/clock (1.0.0): Extracting archive
+  - Installing symfony/clock (v7.4.8): Extracting archive
+  - Installing carbonphp/carbon-doctrine-types (3.2.0): Extracting archive
+  - Installing nesbot/carbon (3.13.2): Extracting archive
+  - Installing monolog/monolog (3.10.0): Extracting archive
+  - Installing league/uri-interfaces (7.8.1): Extracting archive
+  - Installing league/uri (7.8.1): Extracting archive
+  - Installing league/mime-type-detection (1.17.0): Extracting archive
+  - Installing league/flysystem-local (3.31.0): Extracting archive
+  - Installing league/flysystem (3.35.2): Extracting archive
+  - Installing nette/utils (v4.1.5): Extracting archive
+  - Installing nette/schema (v1.3.5): Extracting archive
+  - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+  - Installing league/config (v1.2.0): Extracting archive
+  - Installing league/commonmark (2.10.0): Extracting archive
+  - Installing laravel/serializable-closure (v2.0.15): Extracting archive
+  - Installing laravel/prompts (v0.3.22): Extracting archive
+  - Installing laravel/framework (v12.66.0): Extracting archive
+  - Installing laravel/pail (v1.2.7): Extracting archive
+  - Installing laravel/pint (v1.30.5): Extracting archive
+  - Installing symfony/yaml (v7.4.15): Extracting archive
+  - Installing laravel/sail (v1.66.0): Extracting archive
+  - Installing laravel/sanctum (v4.3.3): Extracting archive
+  - Installing nikic/php-parser (v5.8.0): Extracting archive
+  - Installing psy/psysh (v0.12.24): Extracting archive
+  - Installing laravel/tinker (v2.11.1): Extracting archive
+  - Installing hamcrest/hamcrest-php (v2.1.1): Extracting archive
+  - Installing mockery/mockery (1.6.12): Extracting archive
+  - Installing filp/whoops (2.18.4): Extracting archive
+  - Installing nunomaduro/collision (v8.9.5): Extracting archive
+  - Installing staabm/side-effects-detector (1.0.5): Extracting archive
+  - Installing sebastian/version (5.0.2): Extracting archive
+  - Installing sebastian/type (5.1.3): Extracting archive
+  - Installing sebastian/recursion-context (6.0.3): Extracting archive
+  - Installing sebastian/object-reflector (4.0.1): Extracting archive
+  - Installing sebastian/object-enumerator (6.0.1): Extracting archive
+  - Installing sebastian/global-state (7.0.2): Extracting archive
+  - Installing sebastian/exporter (6.3.2): Extracting archive
+  - Installing sebastian/environment (7.2.1): Extracting archive
+  - Installing sebastian/diff (6.0.2): Extracting archive
+  - Installing sebastian/comparator (6.3.3): Extracting archive
+  - Installing sebastian/code-unit (3.0.3): Extracting archive
+  - Installing sebastian/cli-parser (3.0.2): Extracting archive
+  - Installing phpunit/php-timer (7.0.1): Extracting archive
+  - Installing phpunit/php-text-template (4.0.1): Extracting archive
+  - Installing phpunit/php-invoker (5.0.1): Extracting archive
+  - Installing phpunit/php-file-iterator (5.1.1): Extracting archive
+  - Installing theseer/tokenizer (1.3.1): Extracting archive
+  - Installing sebastian/lines-of-code (3.0.1): Extracting archive
+  - Installing sebastian/complexity (4.0.1): Extracting archive
+  - Installing sebastian/code-unit-reverse-lookup (4.0.1): Extracting archive
+  - Installing phpunit/php-code-coverage (11.0.12): Extracting archive
+  - Installing phar-io/version (3.2.1): Extracting archive
+  - Installing phar-io/manifest (2.0.4): Extracting archive
+  - Installing myclabs/deep-copy (1.14.0): Extracting archive
+  - Installing phpunit/phpunit (11.5.56): Extracting archive
+   0/112 [>---------------------------]   0%
+  25/112 [======>---------------------]  22%
+  57/112 [==============>-------------]  50%
+  77/112 [===================>--------]  68%
+  92/112 [=======================>----]  82%
+ 111/112 [===========================>]  99%
+ 112/112 [============================] 100%
+Generating optimized autoload files
+Class App\Http\Resources\AdminCommissionRuleResource located in ./app/Http/Resources/AdminCommissionResource.php does not comply with psr-4 autoloading standard. Skipping.
+Class App\Http\Resources\AdminCommissionEntryResource located in ./app/Http/Resources/AdminCommissionResource.php does not comply with psr-4 autoloading standard. Skipping.
+> Illuminate\Foundation\ComposerScripts::postAutoloadDump
+> @php artisan package:discover --ansi
+
+  [37;44m INFO [39;49m Discovering packages.  
+
+  laravel/pail [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+  laravel/sail [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+  laravel/sanctum [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+  laravel/tinker [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+  nesbot/carbon [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+  nunomaduro/collision [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+  nunomaduro/termwind [90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m[90m.[39m [32;1mDONE[39;22m
+
+81 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+=== LARAVEL TESTS ===
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   WARN  Tests\Feature\AdminAuthApiTest
+  ! admin can login load profile and logout → file_get_contents(/home/u… 0.26s  
+  ! customer cannot access admin api and permission is role based → fil… 0.01s  
+
+   WARN  Tests\Feature\AdminCatalogApiTest
+  ! admin can manage categories and cannot delete used category → file_… 0.06s  
+  ! admin can approve reject and suspend product and service → file_get… 0.08s  
+  ! moderator can approve but cannot list products without manage permi… 0.04s  
+
+   WARN  Tests\Feature\AdminDashboardApiTest
+  ! super admin receives dynamic dashboard payload → file_get_contents(… 0.05s  
+  ! dashboard accepts custom date range → file_get_contents(/home/ubunt… 0.04s  
+  ! customer cannot read admin dashboard → file_get_contents(/home/ubun… 0.01s  
+
+   WARN  Tests\Feature\AdminFinanceDisputeApiTest
+  ! admin can manage commission rules and view wallets → file_get_conte… 0.05s  
+  ! admin can open dispute from complaint and follow safe transition →…  0.05s  
+  ! moderator cannot access finance or disputes → file_get_contents(/ho… 0.04s  
+
+   WARN  Tests\Feature\AdminFinanceHardeningApiTest
+  ! refund request is idempotent and requires separate review → file_ge… 0.06s  
+  ! withdrawal request rejects duplicate and does not move balance befo… 0.05s  
+
+   WARN  Tests\Feature\AdminMarketingApiTest
+  ! content manager can manage coupons and banners → file_get_contents(… 0.05s  
+  ! finance role cannot manage marketing → file_get_contents(/home/ubun… 0.05s  
+
+   WARN  Tests\Feature\AdminOperationsApiTest
+  ! admin can filter and progress product order with side effects → fil… 0.07s  
+  ! admin can cancel pending order and restore stock → file_get_content… 0.05s  
+  ! admin can progress service request and notify parties → file_get_co… 0.07s  
+  ! moderator cannot list orders or service requests without manage per… 0.04s  
+
+   WARN  Tests\Feature\AdminPaymentApiTest
+  ! admin can list and view payments with operational stats → file_get_… 0.05s  
+  ! moderator cannot view payments without finance permission → file_ge… 0.04s  
+
+   WARN  Tests\Feature\AdminSupportApiTest
+  ! admin can review and resolve complaint with side effects → file_get… 0.05s  
+  ! admin can monitor chat threads and messages read only → file_get_co… 0.05s  
+  ! moderator cannot access complaints or chat without manage permissio… 0.04s  
+
+   WARN  Tests\Feature\AdminSystemApiTest
+  ! admin can read notifications reports settings and roles → file_get_… 0.06s  
+  ! moderator cannot access system settings or roles → file_get_content… 0.04s  
+  ! super admin role permissions are locked → file_get_contents(/home/u… 0.04s  
+  ! admin with manage roles but without super admin cannot mutate role…  0.04s  
+
+   WARN  Tests\Feature\AdminUsersVendorsApiTest
+  ! admin can filter users and update customer status → file_get_conten… 0.06s  
+  ! admin can approve reject suspend and reactivate vendor → file_get_c… 0.06s  
+  ! moderator permission does not allow vendor listing without manage p… 0.04s  
+
+   WARN  Tests\Feature\CustomerAccountApiTest
+  ! customer can load and update profile and settings → file_get_conten… 0.05s  
+  ! customer can delete account with password confirmation → file_get_c… 0.01s  
+
+   WARN  Tests\Feature\CustomerBrowseApiTest
+  ! customer home returns dynamic marketplace payload → file_get_conten… 0.02s  
+  ! customer search filters approved products and services → file_get_c… 0.01s  
+
+   WARN  Tests\Feature\CustomerOrderApiTest
+  ! customer can create track and complete checkout contract → file_get… 0.03s  
+
+   WARN  Tests\Feature\CustomerProductCartApiTest
+  ! customer can view product and add update remove cart item → file_ge… 0.03s  
+  ! cart rejects quantity above available stock → file_get_contents(/ho… 0.01s  
+
+   WARN  Tests\Feature\CustomerRemainingFeaturesApiTest
+  ! customer can manage favorites addresses lists and cash payment → fi… 0.05s  
+  ! customer can review a delivered product once → file_get_contents(/h… 0.02s  
+
+   WARN  Tests\Feature\CustomerServiceApiTest
+  ! customer can request track and confirm a service → file_get_content… 0.03s  
+
+   WARN  Tests\Feature\CustomerSupportApiTest
+  ! customer can chat use chatbot submit complaint and manage notificat… 0.07s  
+
+   FAIL  Tests\Feature\ExampleTest
+  ⨯ the application returns a successful response                        0.02s  
+
+   WARN  Tests\Feature\SecurityAuthorizationApiTest
+  ! login rate limit blocks repeated attempts → file_get_contents(/home… 0.02s  
+  ! public registration cannot select vendor role → file_get_contents(/… 0.01s  
+  ! customer cannot access vendor or admin routes → file_get_contents(/… 0.01s  
+  ! customer cannot read another customers order → file_get_contents(/h… 0.01s  
+  ! customer cannot open a chat for an order belonging to another vendo… 0.01s  
+  ! vendor upload rejects executable or mismatched content → file_get_c… 0.02s  
+  ! chat rejects external attachment urls → file_get_contents(/home/ubu… 0.02s  
+  ! customer and vendor cannot read another partys service request → fi… 0.01s  
+  ! customer cannot claim another customers push token → file_get_conte… 0.01s  
+  ! vendor cannot update another vendors product → file_get_contents(/h… 0.01s  
+
+   WARN  Tests\Feature\SecurityFinanceApiTest
+  ! vendor withdrawal is idempotent for retries → file_get_contents(/ho… 0.02s  
+  ! vendor withdrawal rejects negative amount → file_get_contents(/home… 0.01s  
+  ! payment idempotency key cannot cross orders → file_get_contents(/ho… 0.01s  
+
+   WARN  Tests\Feature\VendorAccountApiTest
+  ! vendor can update profile and change password securely → file_get_c… 0.05s  
+  ! vendor wallet and withdrawal are dynamic and balance is not moved →… 0.05s  
+
+   WARN  Tests\Feature\VendorAuthApiTest
+  ! vendor registration creates pending user and vendor transactionally… 0.04s  
+  ! pending vendor cannot login and active vendor can login and read me… 0.05s  
+  ! vendor password reset uses one time otp and invalidates tokens → fi… 0.05s  
+  ! vendor register requires strong password and terms → file_get_conte… 0.01s  
+
+   WARN  Tests\Feature\VendorCatalogApiTest
+  ! vendor can manage own products and new product is pending → file_ge… 0.05s  
+  ! vendor cannot access another vendors product → file_get_contents(/h… 0.04s  
+  ! vendor can manage services and service is pending → file_get_conten… 0.04s  
+
+   WARN  Tests\Feature\VendorCommunicationApiTest
+  ! vendor can read and reply to customer chat and notify customer → fi… 0.05s  
+  ! vendor cannot access another vendors chat → file_get_contents(/home… 0.04s  
+
+   WARN  Tests\Feature\VendorReportsApiTest
+  ! vendor report returns dynamic scoped kpis and csv → file_get_conten… 0.05s  
+  ! vendor report does not include another vendor data → file_get_conte… 0.04s  
+
+   WARN  Tests\Feature\VendorSupportApiTest
+  ! vendor can read owned complaints and upload safe attachment → file_… 0.05s  
+  ! vendor cannot read another vendors complaint → file_get_contents(/h… 0.04s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Feature\ExampleTest > the applicati…  MissingAppKeyException   
+  No application encryption key has been specified.
+
+  at vendor/laravel/framework/src/Illuminate/Encryption/EncryptionServiceProvider.php:83
+     79▕     protected function key(array $config)
+     80▕     {
+     81▕         return tap($config['key'], function ($key) {
+     82▕             if (empty($key)) {
+  ➜  83▕                 throw new MissingAppKeyException;
+     84▕             }
+     85▕         });
+     86▕     }
+     87▕ }
+
+      [2m+19 vendor frames [22m
+  20  tests/Feature/ExampleTest.php:15
+
+
+  Tests:    1 failed, 70 warnings, 1 passed (502 assertions)
+  Duration: 3.01s
+
+=== PHP LINT ===
+No syntax errors detected in app/Notifications/CustomerResetPasswordNotification.php
+No syntax errors detected in app/Notifications/VendorPasswordResetCodeNotification.php
+No syntax errors detected in app/Http/Resources/UserResource.php
+No syntax errors detected in app/Http/Resources/CategoryResource.php
+No syntax errors detected in app/Http/Resources/ProductResource.php
+No syntax errors detected in app/Http/Resources/ServiceResource.php
+No syntax errors detected in app/Http/Resources/OrderItemResource.php
+No syntax errors detected in app/Http/Resources/OrderResource.php
+No syntax errors detected in app/Http/Resources/CartItemResource.php
+No syntax errors detected in app/Http/Resources/ServiceRequestResource.php
+No syntax errors detected in app/Http/Resources/ComplaintResource.php
+No syntax errors detected in app/Http/Resources/FavoriteResource.php
+No syntax errors detected in app/Http/Resources/CustomerAddressResource.php
+No syntax errors detected in app/Http/Resources/ReviewResource.php
+No syntax errors detected in app/Http/Resources/AdminUserResource.php
+No syntax errors detected in app/Http/Resources/AdminVendorResource.php
+No syntax errors detected in app/Http/Resources/AdminOrderResource.php
+No syntax errors detected in app/Http/Resources/AdminServiceResource.php
+No syntax errors detected in app/Http/Resources/AdminServiceRequestResource.php
+No syntax errors detected in app/Http/Resources/AdminComplaintResource.php
+No syntax errors detected in app/Http/Resources/AdminChatResource.php
+No syntax errors detected in app/Http/Resources/AdminPaymentResource.php
+No syntax errors detected in app/Http/Resources/AdminCategoryResource.php
+No syntax errors detected in app/Http/Resources/AdminCommissionResource.php
+No syntax errors detected in app/Http/Resources/AdminWalletResource.php
+No syntax errors detected in app/Http/Resources/AdminDisputeResource.php
+No syntax errors detected in app/Http/Resources/AdminCommissionRuleResource.php
+No syntax errors detected in app/Http/Resources/AdminCommissionEntryResource.php
+No syntax errors detected in app/Http/Resources/AdminWalletTransactionResource.php
+No syntax errors detected in app/Http/Resources/AdminActivityLogResource.php
+No syntax errors detected in app/Http/Resources/VendorProductResource.php
+No syntax errors detected in app/Http/Resources/VendorServiceResource.php
+No syntax errors detected in app/Http/Resources/AdminProductResource.php
+No syntax errors detected in app/Http/Requests/RegisterRequest.php
+No syntax errors detected in app/Http/Requests/LoginRequest.php
+No syntax errors detected in app/Http/Requests/CustomerRegisterRequest.php
+No syntax errors detected in app/Http/Requests/ForgotPasswordRequest.php
+No syntax errors detected in app/Http/Requests/ResetPasswordRequest.php
+No syntax errors detected in app/Http/Requests/CustomerSearchRequest.php
+No syntax errors detected in app/Http/Requests/AddToCartRequest.php
+No syntax errors detected in app/Http/Requests/CreateOrderRequest.php
+No syntax errors detected in app/Http/Requests/UpdateCartItemRequest.php
+No syntax errors detected in app/Http/Requests/CreateServiceRequest.php
+No syntax errors detected in app/Http/Requests/UpdateServiceRequestStatus.php
+No syntax errors detected in app/Http/Requests/CreateComplaintRequest.php
+No syntax errors detected in app/Http/Requests/VendorRegisterRequest.php
+No syntax errors detected in app/Http/Requests/VendorLoginRequest.php
+No syntax errors detected in app/Http/Requests/VendorProductRequest.php
+No syntax errors detected in app/Http/Requests/VendorForgotPasswordRequest.php
+No syntax errors detected in app/Http/Requests/VendorVerifyResetCodeRequest.php
+No syntax errors detected in app/Http/Requests/VendorResetPasswordRequest.php
+No syntax errors detected in app/Http/Requests/VendorServiceRequest.php
+No syntax errors detected in app/Http/Requests/VendorOrderStatusRequest.php
+No syntax errors detected in app/Http/Middleware/EnsureUserHasRole.php
+No syntax errors detected in app/Http/Middleware/EnsureAdminPermission.php
+No syntax errors detected in app/Http/Middleware/SecurityHeaders.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/HomeController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/CategoriesController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/SearchController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/MetaController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/CartController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ProductController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/OrderController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ServiceController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ServiceRequestController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ChatController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ChatbotController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ComplaintController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/NotificationController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/UploadController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/AccountController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/FavoriteController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/AddressController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/ReviewController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/PaymentController.php
+No syntax errors detected in app/Http/Controllers/Api/Customer/DeviceController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ServiceRequestController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/AuthController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ProductController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ServiceController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/DashboardController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/OrderController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ChatbotController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/AccountController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ReportsController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ChatController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/NotificationController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/ComplaintController.php
+No syntax errors detected in app/Http/Controllers/Api/Vendor/UploadController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminAuthController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminDashboardController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminUserController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminCategoryController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminOrderController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminServiceRequestController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminComplaintController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminChatController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminNotificationController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminReportsController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminPaymentController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminCommissionController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminWalletController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminDisputeController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminActivityLogController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminMarketingController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminFinanceWorkflowController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminVendorController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminProductController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminServiceController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminSettingsController.php
+No syntax errors detected in app/Http/Controllers/Api/Admin/AdminRoleController.php
+No syntax errors detected in app/Http/Controllers/Api/AuthController.php
+No syntax errors detected in app/Http/Controllers/Controller.php
+No syntax errors detected in app/Models/User.php
+No syntax errors detected in app/Models/Category.php
+No syntax errors detected in app/Models/Vendor.php
+No syntax errors detected in app/Models/Product.php
+No syntax errors detected in app/Models/Service.php
+No syntax errors detected in app/Models/Cart.php
+No syntax errors detected in app/Models/CartItem.php
+No syntax errors detected in app/Models/Order.php
+No syntax errors detected in app/Models/OrderItem.php
+No syntax errors detected in app/Models/ServiceRequest.php
+No syntax errors detected in app/Models/ChatThread.php
+No syntax errors detected in app/Models/Message.php
+No syntax errors detected in app/Models/Complaint.php
+No syntax errors detected in app/Models/Faq.php
+No syntax errors detected in app/Models/ChatbotConversation.php
+No syntax errors detected in app/Models/ChatbotMessage.php
+No syntax errors detected in app/Models/UserSettings.php
+No syntax errors detected in app/Models/Favorite.php
+No syntax errors detected in app/Models/CustomerAddress.php
+No syntax errors detected in app/Models/Review.php
+No syntax errors detected in app/Models/Payment.php
+No syntax errors detected in app/Models/CustomerDevice.php
+No syntax errors detected in app/Models/Role.php
+No syntax errors detected in app/Models/Permission.php
+No syntax errors detected in app/Models/ActivityLog.php
+No syntax errors detected in app/Models/SystemSetting.php
+No syntax errors detected in app/Models/CommissionRule.php
+No syntax errors detected in app/Models/CommissionEntry.php
+No syntax errors detected in app/Models/VendorWallet.php
+No syntax errors detected in app/Models/WalletTransaction.php
+No syntax errors detected in app/Models/Dispute.php
+No syntax errors detected in app/Models/Coupon.php
+No syntax errors detected in app/Models/Banner.php
+No syntax errors detected in app/Models/RefundRequest.php
+No syntax errors detected in app/Models/WithdrawalRequest.php
+No syntax errors detected in app/Models/VendorPasswordResetCode.php
+No syntax errors detected in app/Providers/AppServiceProvider.php
+No syntax errors detected in app/Services/PythonChatbotClient.php
+No syntax errors detected in app/Services/ActivityLogger.php
+No syntax errors detected in app/Services/ChatbotTools.php
+No syntax errors detected in app/Rules/InternalAttachmentUrl.php
+No syntax errors detected in routes/console.php
+No syntax errors detected in routes/web.php
+No syntax errors detected in routes/api.php
+No syntax errors detected in database/migrations/2026_08_14_000003_make_users_phone_unique.php
+No syntax errors detected in database/migrations/0001_01_01_000000_create_users_table.php
+No syntax errors detected in database/migrations/0001_01_01_000001_create_cache_table.php
+No syntax errors detected in database/migrations/0001_01_01_000002_create_jobs_table.php
+No syntax errors detected in database/migrations/2026_08_14_000014_create_admin_rbac_and_activity_logs.php
+No syntax errors detected in database/migrations/2026_08_14_000004_create_marketplace_tables.php
+No syntax errors detected in database/migrations/2026_08_14_000005_add_product_inventory_and_create_carts.php
+No syntax errors detected in database/migrations/2026_08_14_000006_create_orders_and_customer_addresses.php
+No syntax errors detected in database/migrations/2026_08_14_000001_add_aurexsafe_fields_to_users_table.php
+No syntax errors detected in database/migrations/2026_08_14_000002_create_personal_access_tokens_table.php
+No syntax errors detected in database/migrations/2026_08_14_000007_create_service_requests_and_details.php
+No syntax errors detected in database/migrations/2026_08_14_000008_create_support_communication_tables.php
+No syntax errors detected in database/migrations/2026_08_14_000009_create_user_settings_and_profile_fields.php
+No syntax errors detected in database/migrations/2026_08_14_000010_add_ai_metadata_to_chatbot_messages.php
+No syntax errors detected in database/migrations/2026_08_14_000011_create_customer_favorites.php
+No syntax errors detected in database/migrations/2026_08_14_000012_create_customer_addresses_and_reviews.php
+No syntax errors detected in database/migrations/2026_08_14_000013_create_payments_and_device_tokens.php
+No syntax errors detected in database/migrations/2026_08_14_000021_add_vendor_onboarding_fields.php
+No syntax errors detected in database/migrations/2026_08_14_000015_add_admin_status_tracking_fields.php
+No syntax errors detected in database/migrations/2026_08_14_000016_add_catalog_review_tracking_fields.php
+No syntax errors detected in database/migrations/2026_08_14_000017_create_system_settings.php
+No syntax errors detected in database/migrations/2026_08_14_000018_create_finance_and_dispute_tables.php
+No syntax errors detected in database/migrations/2026_08_14_000019_create_marketing_content_tables.php
+No syntax errors detected in database/migrations/2026_08_14_000020_create_finance_workflow_tables.php
+No syntax errors detected in database/migrations/2026_08_14_000022_create_vendor_password_reset_codes_table.php
+No syntax errors detected in database/migrations/2026_08_14_000023_add_vendor_scope_to_chatbot_conversations.php
+No syntax errors detected in database/seeders/DatabaseSeeder.php
+No syntax errors detected in database/factories/UserFactory.php
+No syntax errors detected in tests/Feature/ExampleTest.php
+No syntax errors detected in tests/Feature/CustomerProductCartApiTest.php
+No syntax errors detected in tests/Feature/CustomerOrderApiTest.php
+No syntax errors detected in tests/Feature/CustomerServiceApiTest.php
+No syntax errors detected in tests/Feature/CustomerSupportApiTest.php
+No syntax errors detected in tests/Feature/CustomerAccountApiTest.php
+No syntax errors detected in tests/Feature/CustomerRemainingFeaturesApiTest.php
+No syntax errors detected in tests/Feature/AdminAuthApiTest.php
+No syntax errors detected in tests/Feature/AdminDashboardApiTest.php
+No syntax errors detected in tests/Feature/AdminUsersVendorsApiTest.php
+No syntax errors detected in tests/Feature/AdminCatalogApiTest.php
+No syntax errors detected in tests/Feature/AdminOperationsApiTest.php
+No syntax errors detected in tests/Feature/AdminSupportApiTest.php
+No syntax errors detected in tests/Feature/AdminSystemApiTest.php
+No syntax errors detected in tests/Feature/AdminPaymentApiTest.php
+No syntax errors detected in tests/Feature/AdminFinanceDisputeApiTest.php
+No syntax errors detected in tests/Feature/AdminMarketingApiTest.php
+No syntax errors detected in tests/Feature/AdminFinanceHardeningApiTest.php
+No syntax errors detected in tests/Feature/VendorAuthApiTest.php
+No syntax errors detected in tests/Feature/CustomerBrowseApiTest.php
+No syntax errors detected in tests/Feature/VendorCatalogApiTest.php
+No syntax errors detected in tests/Feature/VendorAccountApiTest.php
+No syntax errors detected in tests/Feature/VendorReportsApiTest.php
+No syntax errors detected in tests/Feature/VendorCommunicationApiTest.php
+No syntax errors detected in tests/Feature/VendorSupportApiTest.php
+No syntax errors detected in tests/Feature/SecurityAuthorizationApiTest.php
+No syntax errors detected in tests/Feature/SecurityFinanceApiTest.php
+No syntax errors detected in tests/Unit/ExampleTest.php
+No syntax errors detected in tests/TestCase.php
+=== COMPOSER AUDIT ===
+No security vulnerability advisories found.
+=== PYTHON TESTS ===
+test_general_response_has_confidence (test_app.ChatbotServiceTest.test_general_response_has_confidence) ... ok
+test_http_endpoint_accepts_only_the_configured_service_key (test_app.ChatbotServiceTest.test_http_endpoint_accepts_only_the_configured_service_key) ... INFO:httpx:HTTP Request: POST http://testserver/v1/chatbot/respond "HTTP/1.1 401 Unauthorized"
+INFO:httpx:HTTP Request: POST http://testserver/v1/chatbot/respond "HTTP/1.1 200 OK"
+ok
+test_http_endpoint_requires_service_key_even_when_environment_is_missing (test_app.ChatbotServiceTest.test_http_endpoint_requires_service_key_even_when_environment_is_missing) ... INFO:httpx:HTTP Request: POST http://testserver/v1/chatbot/respond "HTTP/1.1 401 Unauthorized"
+ok
+test_human_handoff_is_explicit (test_app.ChatbotServiceTest.test_human_handoff_is_explicit) ... ok
+test_order_tracking_uses_scoped_context (test_app.ChatbotServiceTest.test_order_tracking_uses_scoped_context) ... ok
+test_product_fallback_returns_structured_cards (test_app.ChatbotServiceTest.test_product_fallback_returns_structured_cards) ... ok
+test_prompt_injection_does_not_enable_sensitive_action (test_app.ChatbotServiceTest.test_prompt_injection_does_not_enable_sensitive_action) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.006s
+
+OK
+=== SPLIT FLUTTER CHECKS ===
+Customer: 113 Dart files; relative imports resolved
+Vendor: 23 Dart files; relative imports resolved
+Admin: 47 Dart files; relative imports resolved
+Customer: checked 113 Dart files
+Vendor: checked 23 Dart files
+Admin: checked 47 Dart files
+Split Flutter projects Tree-sitter and local-import checks passed.

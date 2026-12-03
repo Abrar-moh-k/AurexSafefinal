@@ -1,0 +1,199 @@
+{
+  "name": "AurexSafe",
+  "version": "2026.11",
+  "description": "Design tokens shared by the four AurexSafe surfaces. Import with Tokens Studio (Figma) → Create variables.",
+  "tokens": {
+    "delivery": {
+      "color": {
+        "bg": {
+          "value": "#FAFAFA",
+          "type": "color"
+        },
+        "surface": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "ink": {
+          "value": "#262629",
+          "type": "color"
+        },
+        "muted": {
+          "value": "#7A7A86",
+          "type": "color"
+        },
+        "primary": {
+          "value": "#262629",
+          "type": "color"
+        },
+        "accent": {
+          "value": "#D6CCFA",
+          "type": "color"
+        },
+        "accent_tint": {
+          "value": "#EEEAFC",
+          "type": "color"
+        },
+        "success": {
+          "value": "#B6F2CF",
+          "type": "color"
+        },
+        "danger": {
+          "value": "#C62828",
+          "type": "color"
+        },
+        "border": {
+          "value": "#ECEAF2",
+          "type": "color"
+        }
+      },
+      "fontFamily": {
+        "value": "Cairo",
+        "type": "fontFamily"
+      }
+    },
+    "customer": {
+      "color": {
+        "bg": {
+          "value": "#FAFAFC",
+          "type": "color"
+        },
+        "surface": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "ink": {
+          "value": "#181A20",
+          "type": "color"
+        },
+        "muted": {
+          "value": "#6E7485",
+          "type": "color"
+        },
+        "primary": {
+          "value": "#FF6A00",
+          "type": "color"
+        },
+        "accent": {
+          "value": "#FFB36B",
+          "type": "color"
+        },
+        "accent_tint": {
+          "value": "#FFF3E8",
+          "type": "color"
+        },
+        "success": {
+          "value": "#10B981",
+          "type": "color"
+        },
+        "danger": {
+          "value": "#C62828",
+          "type": "color"
+        },
+        "border": {
+          "value": "#ECEEF2",
+          "type": "color"
+        }
+      },
+      "fontFamily": {
+        "value": "Cairo",
+        "type": "fontFamily"
+      }
+    },
+    "vendor": {
+      "color": {
+        "bg": {
+          "value": "#FAF8F5",
+          "type": "color"
+        },
+        "surface": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "ink": {
+          "value": "#151726",
+          "type": "color"
+        },
+        "muted": {
+          "value": "#5E6478",
+          "type": "color"
+        },
+        "primary": {
+          "value": "#5B2EFF",
+          "type": "color"
+        },
+        "accent": {
+          "value": "#D99B26",
+          "type": "color"
+        },
+        "accent_tint": {
+          "value": "#E8E0FF",
+          "type": "color"
+        },
+        "success": {
+          "value": "#10B981",
+          "type": "color"
+        },
+        "danger": {
+          "value": "#EF4444",
+          "type": "color"
+        },
+        "border": {
+          "value": "#E6E2DC",
+          "type": "color"
+        }
+      },
+      "fontFamily": {
+        "value": "Cairo",
+        "type": "fontFamily"
+      }
+    },
+    "admin": {
+      "color": {
+        "bg": {
+          "value": "#F5F6FA",
+          "type": "color"
+        },
+        "surface": {
+          "value": "#FFFFFF",
+          "type": "color"
+        },
+        "ink": {
+          "value": "#1C1E26",
+          "type": "color"
+        },
+        "muted": {
+          "value": "#646B82",
+          "type": "color"
+        },
+        "primary": {
+          "value": "#3259E8",
+          "type": "color"
+        },
+        "accent": {
+          "value": "#5B7CFA",
+          "type": "color"
+        },
+        "accent_tint": {
+          "value": "#DCE5FF",
+          "type": "color"
+        },
+        "success": {
+          "value": "#1E9E6A",
+          "type": "color"
+        },
+        "danger": {
+          "value": "#D93848",
+          "type": "color"
+        },
+        "border": {
+          "value": "#E1E5F0",
+          "type": "color"
+        }
+      },
+      "fontFamily": {
+        "value": "Cairo",
+        "type": "fontFamily"
+      }
+    }
+  }
+}
