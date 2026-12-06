@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Feature;
 
 use App\Models\Category;
+use App\Models\Delivery;
 use App\Models\Order;
 use App\Models\OrderItem;
 use App\Models\Product;
@@ -50,6 +51,14 @@ class AdminOperationsApiTest extends TestCase
             'quantity' => 1,
             'line_total' => 100,
             'image_url' => $product->image_url,
+        ]);
+        Delivery::create([
+            'order_id' => $order->id,
+            'pickup_vendor_id' => $vendor->id,
+            'pickup_address' => ['city' => 'صنعاء'],
+            'delivery_address' => ['city' => 'صنعاء'],
+            'status' => 'unassigned',
+            'delivery_fee' => 20,
         ]);
 
         $token = $admin->createToken('admin-orders-test')->plainTextToken;

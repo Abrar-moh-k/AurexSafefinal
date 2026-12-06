@@ -70,6 +70,9 @@ class AdminOrderController extends Controller
             if (!$this->canTransition($currentStatus, $targetStatus)) {
                 abort(Response::HTTP_UNPROCESSABLE_ENTITY, 'انتقال حالة الطلب غير مسموح من الحالة الحالية.');
             }
+            if ($targetStatus === 'shipped' && !$model->delivery()->exists()) {
+                abort(Response::HTTP_UNPROCESSABLE_ENTITY, 'لا يمكن شحن الطلب قبل إنشاء سجل التوصيل وإسناد مساره.');
+            }
 
             $timestamps = match ($targetStatus) {
                 'accepted' => ['accepted_at' => now()],

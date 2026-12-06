@@ -11,7 +11,7 @@ class OrderResource extends JsonResource
 {
     public function toArray(Request $request): array
     {
-        $statuses = ['pending', 'accepted', 'processing', 'shipped', 'delivered'];
+        $statuses = ['pending', 'accepted', 'processing', 'ready_for_pickup', 'shipped', 'delivered'];
         $currentIndex = array_search($this->status, $statuses, true);
         $currentIndex = $currentIndex === false ? 0 : $currentIndex;
 
@@ -56,6 +56,10 @@ class OrderResource extends JsonResource
         return match ($status) {
             'accepted' => 'تم قبول الطلب',
             'processing' => 'جاري التجهيز',
+            'ready_for_pickup' => 'جاهز للاستلام',
+            'cancelled' => 'ملغي',
+            'failed' => 'فشل التسليم',
+            'returned' => 'مرتجع',
             'shipped' => 'تم الشحن',
             'delivered' => 'تم التسليم',
             default => 'قيد المراجعة',

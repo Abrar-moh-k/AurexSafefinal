@@ -268,8 +268,8 @@ class OrderController extends Controller
         return in_array($to, match ($from) {
             'pending' => ['accepted', 'cancelled'],
             'accepted' => ['processing', 'ready_for_pickup', 'cancelled'],
-            'processing' => ['ready_for_pickup', 'shipped', 'cancelled'],
-            'ready_for_pickup' => ['shipped', 'cancelled'],
+            'processing' => ['ready_for_pickup', 'cancelled'],
+            'ready_for_pickup' => ['cancelled'],
             'shipped' => [], // البائع لا يمكنه تحويل الطلب إلى delivered مباشرة (محصور عبر OTP المندوب)
             default => [],
         }, true);

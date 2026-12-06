@@ -60,7 +60,14 @@ class ComplaintController extends Controller
                 ], Response::HTTP_FORBIDDEN);
             }
 
-            $vendorId ??= $order->vendor_id !== null ? (int) $order->vendor_id : null;
+            $orderVendorId = $order->vendor_id !== null ? (int) $order->vendor_id : null;
+            if ($vendorId !== null && $orderVendorId !== null && $vendorId !== $orderVendorId) {
+                return response()->json([
+                    'success' => false,
+                    'message' => 'لا يمكن ربط الشكوى ببائع غير مرتبط بالطلب.',
+                ], Response::HTTP_UNPROCESSABLE_ENTITY);
+            }
+            $vendorId ??= $orderVendorId;
         }
 
         if (!empty($payload['service_request_id'])) {
@@ -76,7 +83,14 @@ class ComplaintController extends Controller
                 ], Response::HTTP_FORBIDDEN);
             }
 
-            $vendorId ??= $serviceRequest->vendor_id !== null ? (int) $serviceRequest->vendor_id : null;
+            $requestVendorId = $serviceRequest->vendor_id !== null ? (int) $serviceRequest->vendor_id : null;
+            if ($vendorId !== null && $requestVendorId !== null && $vendorId !== $requestVendorId) {
+                return response()->json([
+                    'success' => false,
+                    'message' => 'لا يمكن ربط الشكوى ببائع غير مرتبط بطلب الخدمة.',
+                ], Response::HTTP_UNPROCESSABLE_ENTITY);
+            }
+            $vendorId ??= $requestVendorId;
         }
 
         $complaint = DB::transaction(function () use ($payload, $customerId, $vendorId): Complaint {
