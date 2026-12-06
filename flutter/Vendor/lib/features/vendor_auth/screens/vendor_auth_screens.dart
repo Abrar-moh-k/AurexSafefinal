@@ -287,6 +287,7 @@ class _VendorRegisterScreenState extends State<VendorRegisterScreen> {
   final _passwordCtrl = TextEditingController();
   final _confirmCtrl = TextEditingController();
   String _businessType = 'company';
+  bool _termsAccepted = false;
 
   @override
   void dispose() {
@@ -300,7 +301,7 @@ class _VendorRegisterScreenState extends State<VendorRegisterScreen> {
     if (!(_formKey.currentState?.validate() ?? false)) return;
     final ok = await widget.controller.register(
       body: {
-        'name': _nameCtrl.text.trim(),
+        'owner_name': _nameCtrl.text.trim(),
         'email': _emailCtrl.text.trim().toLowerCase(),
         'phone': _phoneCtrl.text.trim(),
         'business_type': _businessType,
@@ -308,6 +309,7 @@ class _VendorRegisterScreenState extends State<VendorRegisterScreen> {
         'store_description': _storeDescCtrl.text.trim(),
         'password': _passwordCtrl.text,
         'password_confirmation': _confirmCtrl.text,
+        'terms_accepted': _termsAccepted,
       },
     );
     if (ok && mounted) {
@@ -437,6 +439,16 @@ class _VendorRegisterScreenState extends State<VendorRegisterScreen> {
                         ],
                       ),
                       const SizedBox(height: 18),
+                      CheckboxListTile(
+                        contentPadding: EdgeInsets.zero,
+                        value: _termsAccepted,
+                        onChanged: widget.controller.isLoading
+                            ? null
+                            : (value) => setState(() => _termsAccepted = value ?? false),
+                        title: const Text('أوافق على الشروط وسياسة الخصوصية *'),
+                        controlAffinity: ListTileControlAffinity.leading,
+                      ),
+                      const SizedBox(height: 8),
                       ElevatedButton.icon(
                         onPressed: widget.controller.isLoading ? null : _submit,
                         icon: const Icon(Icons.arrow_back_rounded, size: 18),

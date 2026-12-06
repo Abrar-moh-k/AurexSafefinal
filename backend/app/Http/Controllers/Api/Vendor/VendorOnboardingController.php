@@ -13,6 +13,7 @@ use App\Models\VendorContactVerification;
 use App\Models\VendorDocument;
 use App\Models\VendorOnboardingReview;
 use App\Models\VendorRepresentative;
+use App\Services\SmsGateway;
 use App\Services\VendorEligibilityService;
 use App\Services\VendorOnboardingRequirementsService;
 use Illuminate\Http\JsonResponse;
@@ -31,7 +32,8 @@ class VendorOnboardingController extends Controller
 {
     public function __construct(
         private readonly VendorOnboardingRequirementsService $requirements,
-        private readonly VendorEligibilityService $eligibility
+        private readonly VendorEligibilityService $eligibility,
+        private readonly SmsGateway $sms,
     ) {
     }
 
@@ -181,14 +183,23 @@ class VendorOnboardingController extends Controller
             'expires_at' => now()->addMinutes(10),
         ]);
 
-        if ($channel === 'email') {
-            try {
+        try {
+            if ($channel === 'email') {
                 Mail::raw("رمز التحقق الخاص بتاجر AurexSafe هو: {$code} (صالح لمدة 10 دقائق).", function ($msg) use ($target): void {
                     $msg->to($target)->subject('AurexSafe Vendor — رمز توثيق البريد الإلكتروني');
                 });
-            } catch (\Throwable $e) {
-                report($e);
+            } else {
+                $this->sms->send($target, "رمز التحقق لتوثيق حساب التاجر في AurexSafe هو: {$code}. صالح لمدة 10 دقائق.");
             }
+        } catch (\Throwable $e) {
+            $verification->delete();
+            report($e);
+
+            return response()->json([
+                'success' => false,
+                'code' => 'delivery_failed',
+                'message' => 'تعذر إرسال رمز التحقق حاليًا. تحقق من إعدادات مزود الرسائل أو البريد وحاول لاحقًا.',
+            ], Response::HTTP_SERVICE_UNAVAILABLE);
         }
 
         $response = [

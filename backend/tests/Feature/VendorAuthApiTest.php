@@ -9,6 +9,7 @@ use App\Notifications\VendorPasswordResetCodeNotification;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Notification;
+use Illuminate\Support\Facades\Config;
 use Tests\TestCase;
 
 class VendorAuthApiTest extends TestCase
@@ -74,5 +75,21 @@ class VendorAuthApiTest extends TestCase
     public function test_vendor_register_requires_strong_password_and_terms(): void
     {
         $this->postJson('/api/vendor/register', ['owner_name' => 'Test', 'email' => 'invalid-vendor@example.com', 'phone' => '777000111', 'store_name' => 'Store', 'store_description' => 'وصف متجر مناسب', 'business_type' => 'security', 'city' => 'صنعاء', 'address' => 'عنوان', 'password' => 'password', 'password_confirmation' => 'password', 'terms_accepted' => false])->assertUnprocessable()->assertJsonValidationErrors(['password', 'terms_accepted']);
+    }
+
+    public function test_vendor_contact_otp_fails_explicitly_when_sms_provider_is_not_configured(): void
+    {
+        $this->seed();
+        Config::set('services.sms.driver', '');
+        $user = User::factory()->create(['role' => 'vendor', 'status' => 'pending']);
+        $vendor = $user->vendor()->create(['store_name' => 'OTP Store', 'status' => 'pending']);
+        $token = $user->createToken('test', ['vendor:onboarding'])->plainTextToken;
+
+        $this->withHeader('Authorization', 'Bearer ' . $token)
+            ->postJson('/api/vendor/onboarding/contact/send-otp', ['channel' => 'phone'])
+            ->assertStatus(503)
+            ->assertJsonPath('code', 'delivery_failed');
+
+        $this->assertDatabaseMissing('vendor_contact_verifications', ['vendor_id' => $vendor->id, 'channel' => 'phone']);
     }
 }
