@@ -509,6 +509,36 @@ class VendorOnboardingRequirementsService
         ];
     }
 
+    /**
+     * Return blockers for the administrative approval decision. Submission
+     * proves that records were supplied; approval additionally requires every
+     * pre-approval document to be reviewed and approved.
+     *
+     * @return array<int, string>
+     */
+    public function approvalBlockers(Vendor $vendor): array
+    {
+        $evaluation = $this->evaluateVendor($vendor);
+        $blockers = $evaluation['approval_missing_items'];
+
+        foreach ($evaluation['document_checklist'] as $document) {
+            if (($document['mandatory_stage'] ?? null) !== 'before_approval') {
+                continue;
+            }
+
+            if (($document['status'] ?? 'missing') !== 'approved') {
+                $blockers[] = match ($document['status'] ?? 'missing') {
+                    'pending' => 'بانتظار مراجعة وثيقة: ' . $document['title_ar'],
+                    'rejected', 'resubmission_required' => 'إعادة رفع وثيقة: ' . $document['title_ar'],
+                    'expired' => 'تجديد وثيقة منتهية: ' . $document['title_ar'],
+                    default => 'وثيقة مفقودة: ' . $document['title_ar'],
+                };
+            }
+        }
+
+        return array_values(array_unique($blockers));
+    }
+
     public function syncAutoProgressState(Vendor $vendor): Vendor
     {
         $eval = $this->evaluateVendor($vendor);

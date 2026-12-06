@@ -41,6 +41,7 @@ final class AdminPermissionRegistry
         'view-audit-logs',
         'export-reports',
         'approve-vendors',
+        'manage-delivery-documents',
     ];
 
     /**
@@ -81,7 +82,9 @@ final class AdminPermissionRegistry
                 'manage-service-requests' => ['label' => 'إدارة طلبات الخدمات', 'action' => 'manage'],
             ],
             'delivery' => [
-                'manage-delivery-ops' => ['label' => 'إدارة عمليات التوصيل (مناوبات/وثائق/بلاغات)', 'action' => 'manage'],
+                'manage-delivery-ops' => ['label' => 'إدارة عمليات التوصيل والمناوبات والبلاغات', 'action' => 'manage'],
+                'manage-delivery-documents' => ['label' => 'مراجعة وثائق المندوبين والوصول إليها', 'action' => 'approve'],
+                'manage-delivery-support' => ['label' => 'إدارة تذاكر دعم المندوبين', 'action' => 'manage'],
                 'assign-deliveries' => ['label' => 'إسناد الشحنات للمندوبين', 'action' => 'assign'],
                 'manage-delivery-payouts' => ['label' => 'اعتماد تحويلات أرباح المندوبين', 'action' => 'approve'],
             ],
@@ -174,7 +177,7 @@ final class AdminPermissionRegistry
                     'manage-service-requests', 'manage-complaints', 'manage-notifications',
                     'view-reports', 'export-reports', 'view-payments', 'manage-payments',
                     'view-commissions', 'manage-commissions', 'view-wallets', 'manage-disputes',
-                    'manage-delivery-ops', 'assign-deliveries', 'use-admin-chatbot',
+                    'manage-delivery-ops', 'manage-delivery-documents', 'manage-delivery-support', 'assign-deliveries', 'use-admin-chatbot',
                 ],
             ],
             'operations-manager' => [
@@ -183,7 +186,7 @@ final class AdminPermissionRegistry
                 'description' => 'متابعة الطلبات والتوصيل والشكاوى اليومية.',
                 'permissions' => [
                     'view-dashboard', 'manage-orders', 'manage-service-requests',
-                    'manage-delivery-ops', 'assign-deliveries', 'manage-complaints',
+                    'manage-delivery-ops', 'manage-delivery-support', 'assign-deliveries', 'manage-complaints',
                     'manage-notifications', 'view-reports', 'use-admin-chatbot',
                 ],
             ],
@@ -253,7 +256,7 @@ final class AdminPermissionRegistry
                 'description' => 'إدارة المندوبين وإسناد الشحنات وعمليات التوصيل.',
                 'permissions' => [
                     'view-dashboard', 'manage-orders', 'manage-delivery-ops',
-                    'assign-deliveries', 'manage-delivery-payouts', 'view-reports',
+                    'manage-delivery-documents', 'manage-delivery-support', 'assign-deliveries', 'manage-delivery-payouts', 'view-reports',
                 ],
             ],
             'support' => [
@@ -263,7 +266,7 @@ final class AdminPermissionRegistry
                 'permissions' => [
                     'view-dashboard', 'manage-users', 'manage-orders',
                     'manage-service-requests', 'manage-complaints', 'manage-notifications',
-                    'manage-delivery-ops', 'use-admin-chatbot',
+                    'manage-delivery-support', 'use-admin-chatbot',
                 ],
             ],
             'marketing-manager' => [

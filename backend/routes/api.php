@@ -235,14 +235,14 @@ Route::prefix('admin')->group(function (): void {
         Route::get('delivery/shifts', [AdminDeliveryOpsController::class, 'shifts'])->middleware('admin.permission:manage-delivery-ops,manage-orders');
         Route::post('delivery/shifts', [AdminDeliveryOpsController::class, 'storeShift'])->middleware('admin.permission:manage-delivery-ops,manage-orders');
         Route::delete('delivery/shifts/{shift}', [AdminDeliveryOpsController::class, 'destroyShift'])->middleware('admin.permission:manage-delivery-ops,manage-orders')->whereNumber('shift');
-        Route::get('delivery/documents', [AdminDeliveryOpsController::class, 'documents'])->middleware('admin.permission:manage-delivery-ops,manage-orders');
-        Route::get('delivery/documents/{document}/download', [AdminDeliveryOpsController::class, 'downloadDocument'])->middleware('admin.permission:manage-delivery-ops,manage-orders')->whereNumber('document');
-        Route::put('delivery/documents/{document}/review', [AdminDeliveryOpsController::class, 'reviewDocument'])->middleware('admin.permission:manage-delivery-ops,manage-orders')->whereNumber('document');
+        Route::get('delivery/documents', [AdminDeliveryOpsController::class, 'documents'])->middleware('admin.permission:manage-delivery-documents');
+        Route::get('delivery/documents/{document}/download', [AdminDeliveryOpsController::class, 'downloadDocument'])->middleware('admin.permission:manage-delivery-documents')->whereNumber('document');
+        Route::put('delivery/documents/{document}/review', [AdminDeliveryOpsController::class, 'reviewDocument'])->middleware('admin.permission:manage-delivery-documents')->whereNumber('document');
         Route::get('delivery/safety-incidents', [AdminDeliveryOpsController::class, 'safetyIncidents'])->middleware('admin.permission:manage-delivery-ops,manage-orders');
         Route::put('delivery/safety-incidents/{incident}', [AdminDeliveryOpsController::class, 'updateIncident'])->middleware('admin.permission:manage-delivery-ops,manage-orders')->whereNumber('incident');
-        Route::get('delivery/support-tickets', [AdminDeliveryOpsController::class, 'supportTickets'])->middleware('admin.permission:manage-delivery-ops,manage-orders');
-        Route::post('delivery/support-tickets/{ticket}/reply', [AdminDeliveryOpsController::class, 'replyTicket'])->middleware('admin.permission:manage-delivery-ops,manage-orders')->whereNumber('ticket');
-        Route::put('delivery/support-tickets/{ticket}', [AdminDeliveryOpsController::class, 'updateTicket'])->middleware('admin.permission:manage-delivery-ops,manage-orders')->whereNumber('ticket');
+        Route::get('delivery/support-tickets', [AdminDeliveryOpsController::class, 'supportTickets'])->middleware('admin.permission:manage-delivery-support');
+        Route::post('delivery/support-tickets/{ticket}/reply', [AdminDeliveryOpsController::class, 'replyTicket'])->middleware('admin.permission:manage-delivery-support')->whereNumber('ticket');
+        Route::put('delivery/support-tickets/{ticket}', [AdminDeliveryOpsController::class, 'updateTicket'])->middleware('admin.permission:manage-delivery-support')->whereNumber('ticket');
         Route::get('delivery/payouts', [AdminDeliveryOpsController::class, 'payouts'])->middleware('admin.permission:manage-delivery-payouts,manage-payments');
         Route::put('delivery/payouts/{payout}', [AdminDeliveryOpsController::class, 'reviewPayout'])->middleware('admin.permission:manage-delivery-payouts,manage-payments')->whereNumber('payout');
         Route::get('delivery/rewards', [AdminDeliveryOpsController::class, 'rewards'])->middleware('admin.permission:manage-delivery-ops,manage-orders');
@@ -532,4 +532,3 @@ Route::prefix('vendor')->group(function (): void {
         Route::put('services/{service}/availability', [VendorServiceController::class, 'availability']);
     });
 });
-

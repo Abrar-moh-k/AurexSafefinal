@@ -213,6 +213,15 @@ class VendorOnboardingKybApiTest extends TestCase
             ->assertOk()
             ->assertJsonPath('data.vendor.onboarding_status', 'submitted');
 
+        // Submission does not approve documents. The admin must review each
+        // uploaded document before the final vendor approval can succeed.
+        foreach ($vendor->fresh()->documents as $document) {
+            $this->asBearer($adminToken)
+                ->postJson('/api/admin/vendors/' . $vendor->id . '/documents/' . $document->id . '/review', [
+                    'status' => 'approved',
+                ])->assertOk();
+        }
+
         $bankId = $vendor->primaryBankAccount()->firstOrFail()->id;
         $this->asBearer($adminToken)
             ->postJson('/api/admin/vendors/' . $vendor->id . '/bank-accounts/' . $bankId . '/review', [

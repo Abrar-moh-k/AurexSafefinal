@@ -12,6 +12,7 @@ use App\Models\VendorCategoryQualification;
 use App\Models\VendorDocument;
 use App\Models\VendorOnboardingReview;
 use App\Services\ActivityLogger;
+use App\Services\VendorOnboardingRequirementsService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -22,6 +23,8 @@ use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class AdminVendorController extends Controller
 {
+    public function __construct(private readonly VendorOnboardingRequirementsService $requirements) {}
+
     public function index(Request $request): JsonResponse
     {
         $query = Vendor::query()->with('user')->withCount(['products', 'services']);
@@ -279,6 +282,16 @@ class AdminVendorController extends Controller
             return response()->json(['success' => false, 'message' => 'لا يوجد حساب مستخدم مرتبط بهذا التاجر.'], Response::HTTP_UNPROCESSABLE_ENTITY);
         }
 
+        $blockers = $this->requirements->approvalBlockers($vendor);
+        if ($blockers !== []) {
+            return response()->json([
+                'success' => false,
+                'code' => 'approval_requirements_incomplete',
+                'message' => 'لا يمكن اعتماد التاجر قبل استكمال ومراجعة جميع متطلبات الاعتماد.',
+                'data' => ['blockers' => $blockers],
+            ], Response::HTTP_UNPROCESSABLE_ENTITY);
+        }
+
         $previous = (string) ($vendor->onboarding_status ?: 'pending');
         DB::transaction(function () use ($vendor, $previous, $activityLogger, $request): void {
             $vendor->update([
@@ -291,11 +304,6 @@ class AdminVendorController extends Controller
                 'suspended_at' => null,
             ]);
             $vendor->user->update(['status' => 'active', 'status_reason' => null, 'status_changed_at' => now()]);
-            $vendor->documents()->where('verification_status', 'pending')->update([
-                'verification_status' => 'approved',
-                'reviewed_by' => $request->user()?->id,
-                'reviewed_at' => now(),
-            ]);
             VendorOnboardingReview::create([
                 'vendor_id' => $vendor->id,
                 'reviewer_id' => $request->user()?->id,
