@@ -11,17 +11,14 @@ class AppConstants {
   static String get defaultApiBaseUrl {
     if (_envApiBaseUrl.isNotEmpty) return _envApiBaseUrl;
     if (_envLanHost.isNotEmpty) return 'http://$_envLanHost:8000/api';
-    if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
-      return 'http://192.168.43.58:8000/api';
+    if (kReleaseMode) {
+      throw StateError('Release builds require --dart-define=API_BASE_URL=https://...');
     }
-    return 'http://192.168.43.58:8000/api';
+    if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
+      return 'http://10.0.2.2:8000/api';
+    }
+    return 'http://127.0.0.1:8000/api';
   }
-
-  static String get apiBaseUrl => defaultApiBaseUrl;
-
-  /// Mirrors the guard the Customer/Vendor/Admin apps already apply: a Release
-  /// build must not talk to the API over plain HTTP. Debug/profile keep local
-  /// http URLs so emulators and LAN devices still work.
   static String validateApiBaseUrl(String value) {
     final uri = Uri.tryParse(value);
     if (kReleaseMode && (uri == null || uri.scheme != 'https')) {

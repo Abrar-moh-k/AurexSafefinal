@@ -3,23 +3,25 @@ import 'package:flutter/foundation.dart';
 class AppConstants {
   const AppConstants._();
 
-  // Smart platform-aware API endpoint resolution:
-  // 1) Explicit --dart-define=API_BASE_URL=http://192.168.8.192:8000/api (physical Wi-Fi phone)
-  // 2) Shortcut --dart-define=LAN_HOST=192.168.8.192
-  // 3) Android Emulator (emulator-5554): http://192.168.43.58:8000/api (immune to DHCP / VMware VMnet adapters)
-  // 4) Desktop / Chrome / iOS Simulator: http://192.168.43.58:8000/api
+  // API endpoint resolution:
+  // 1) Explicit --dart-define=API_BASE_URL=https://api.example.test/api
+  // 2) Debug-only shortcut --dart-define=LAN_HOST=<local-lan-host>
+  // 3) Debug Android Emulator: http://10.0.2.2:8000/api
+  // 4) Debug desktop / Chrome / iOS Simulator: http://127.0.0.1:8000/api
   static const String _envApiBaseUrl = String.fromEnvironment('API_BASE_URL');
   static const String _envLanHost = String.fromEnvironment('LAN_HOST');
 
   static String get apiBaseUrl {
     if (_envApiBaseUrl.isNotEmpty) return _envApiBaseUrl;
     if (_envLanHost.isNotEmpty) return 'http://$_envLanHost:8000/api';
-    if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
-      return 'http://192.168.43.58:8000/api';
+    if (kReleaseMode) {
+      throw StateError('Release builds require --dart-define=API_BASE_URL=https://...');
     }
-    return 'http://192.168.43.58:8000/api';
+    if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
+      return 'http://10.0.2.2:8000/api';
+    }
+    return 'http://127.0.0.1:8000/api';
   }
-
   static String validateApiBaseUrl(String value) {
     final uri = Uri.tryParse(value);
     if (kReleaseMode && (uri == null || uri.scheme != 'https')) {

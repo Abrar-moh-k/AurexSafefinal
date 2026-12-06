@@ -8,30 +8,16 @@ class AppConstants {
   static const String _envLanHost = String.fromEnvironment('LAN_HOST');
 
   static String get apiBaseUrl {
-    // 1. رابط API الممرر عند التشغيل
-    if (_envApiBaseUrl.isNotEmpty) {
-      return _envApiBaseUrl;
+    if (_envApiBaseUrl.isNotEmpty) return _envApiBaseUrl;
+    if (_envLanHost.isNotEmpty) return 'http://$_envLanHost:8000/api';
+    if (kReleaseMode) {
+      throw StateError('Release builds require --dart-define=API_BASE_URL=https://...');
     }
-
-    // 2. عنوان LAN الممرر عند التشغيل
-    if (_envLanHost.isNotEmpty) {
-      return 'http://$_envLanHost:8000/api';
+    if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
+      return 'http://10.0.2.2:8000/api';
     }
-
-    // 3. Flutter Web Server / Chrome
-    if (kIsWeb) {
-      return 'http://172.0.0.1:8000/api';
-    }
-
-    // 4. Android Emulator
-    if (defaultTargetPlatform == TargetPlatform.android) {
-      return 'http://192.168.43.58:8000/api';
-    }
-
-    // 5. باقي المنصات
-    return 'http://192.168.43.58:8000/api';
+    return 'http://127.0.0.1:8000/api';
   }
-
   static String validateApiBaseUrl(String value) {
     final uri = Uri.tryParse(value);
     if (kReleaseMode && (uri == null || uri.scheme != 'https')) {
