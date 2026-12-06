@@ -115,7 +115,7 @@ class AppTheme {
           color: textPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: pureSurface,
         surfaceTintColor: Colors.transparent,
         elevation: 0,

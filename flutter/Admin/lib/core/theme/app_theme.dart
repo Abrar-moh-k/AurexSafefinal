@@ -113,7 +113,7 @@ class AppTheme {
           color: _textPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: Colors.white,
         surfaceTintColor: Colors.transparent,
         elevation: 0,
@@ -123,7 +123,7 @@ class AppTheme {
           side: const BorderSide(color: _border),
         ),
       ),
-      dialogTheme: DialogTheme(
+      dialogTheme: DialogThemeData(
         backgroundColor: Colors.white,
         surfaceTintColor: Colors.transparent,
         elevation: 4,
@@ -274,7 +274,7 @@ class AppTheme {
         elevation: 0,
         surfaceTintColor: Colors.transparent,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: _darkCard,
         surfaceTintColor: Colors.transparent,
         elevation: 0,

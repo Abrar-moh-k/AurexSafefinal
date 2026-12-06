@@ -156,7 +156,7 @@ class AppTheme {
         ),
         toolbarHeight: 60,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: surface,
         surfaceTintColor: Colors.transparent,
         elevation: 0,
@@ -282,7 +282,7 @@ class AppTheme {
         subtitleTextStyle: TextStyle(color: textSecondary, fontFamily: 'Cairo', fontSize: 12),
         titleTextStyle: TextStyle(color: textPrimary, fontFamily: 'Cairo', fontWeight: FontWeight.w700, fontSize: 14),
       ),
-      dialogTheme: DialogTheme(
+      dialogTheme: DialogThemeData(
         backgroundColor: surface,
         surfaceTintColor: Colors.transparent,
         elevation: 0,
@@ -318,7 +318,7 @@ class AppTheme {
           ),
         ),
       ),
-      tabBarTheme: TabBarTheme(
+      tabBarTheme: TabBarThemeData(
         labelColor: basePrimary,
         unselectedLabelColor: textSecondary,
         indicatorColor: basePrimary,

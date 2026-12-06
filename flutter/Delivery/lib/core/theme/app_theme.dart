@@ -163,7 +163,7 @@ class AurexDeliveryTheme {
         titleTextStyle:
             textTheme.titleLarge?.copyWith(color: AppColors.pureWhite),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 0,
         color: AppColors.pureWhite,
         surfaceTintColor: Colors.transparent,
@@ -345,7 +345,7 @@ class AurexDeliveryTheme {
         titleTextStyle:
             textTheme.titleLarge?.copyWith(color: AppColors.darkTextPrimary),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 0,
         color: AppColors.darkSurface,
         surfaceTintColor: Colors.transparent,
