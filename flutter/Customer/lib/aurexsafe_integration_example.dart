@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'core/auth/session_expiry_controller.dart';
+import 'core/deep_links/customer_deep_link_service.dart';
 import 'core/notifications/push_notification_service.dart';
 import 'core/constants/app_constants.dart';
 import 'core/localization/app_locale_controller.dart';
@@ -54,9 +55,12 @@ class AurexSafeAppExample extends StatefulWidget {
 }
 
 class _AurexSafeAppExampleState extends State<AurexSafeAppExample> {
+  final CustomerDeepLinkService _deepLinks = CustomerDeepLinkService();
+
   @override
   void initState() {
     super.initState();
+    _deepLinks.start(onLink: _handleResetPasswordLink);
     // Push is optional: when Firebase is not configured for this build the app
     // continues with the HTTP-based inbox instead of failing to start.
     //
@@ -66,6 +70,25 @@ class _AurexSafeAppExampleState extends State<AurexSafeAppExample> {
     PushNotificationService.instance.init(onTap: _handlePushTap).then((ready) async {
       if (ready) await PushNotificationService.instance.registerForCurrentUser();
     });
+  }
+
+  void _handleResetPasswordLink(ResetPasswordLink link) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final navigator = _customerNavigatorKey.currentState;
+      if (navigator == null) return;
+      navigator.pushNamedAndRemoveUntil(
+        AppRoutes.resetPassword,
+        (_) => false,
+        arguments: <String, String>{'email': link.email, 'token': link.token},
+      );
+    });
+  }
+
+  @override
+  void dispose() {
+    _deepLinks.dispose();
+    super.dispose();
   }
 
   /// Routes a tapped notification to the real destination. The backend sends
@@ -402,4 +425,3 @@ class _AurexSafeAppExampleState extends State<AurexSafeAppExample> {
     );
   }
 }
-
