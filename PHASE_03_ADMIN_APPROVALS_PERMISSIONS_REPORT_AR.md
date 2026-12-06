@@ -5,7 +5,7 @@
 - **الفرع الأب:** `phase/02-password-reset-sessions`
 - **SHA الأب:** `1eee12647ee127d01ec51abc166c2489171c56bf`
 - **فرع الإصلاح:** `phase/03-admin-approvals-permissions`
-- **Commit SHA الناتج:** سيُسجل بعد الاعتماد المحلي
+- **Commit SHA لإصلاحات المرحلة:** `12819e0b79911a34910f297a2e6db6a46c23bd3c`
 - **Pull Request:** لم يُنشأ بناءً على تعليمات عدم الدمج أو إنشاء PR دون موافقة المستخدم
 - **الحالة:** `PARTIAL` مع اختبارات Laravel التشغيلية `BLOCKED`
 
