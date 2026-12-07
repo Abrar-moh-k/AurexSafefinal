@@ -1,0 +1,102 @@
+name: AurexSafe verification
+
+on:
+  push:
+    branches:
+      - main
+      - 'phase/**'
+  pull_request:
+    branches:
+      - main
+      - 'phase/**'
+
+permissions:
+  contents: read
+
+jobs:
+  security-static:
+    name: Security static regression
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile Python sources
+        run: python -m compileall -q python/chatbot_ai
+      - name: Run static security regression
+        run: python tools/phase8_security_regression.py
+      - name: Check patch whitespace
+        run: git diff --check
+
+  backend:
+    name: Laravel PHPUnit and feature tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: mbstring, dom, fileinfo, sqlite3, pdo_sqlite
+          coverage: none
+      - name: Install locked Composer dependencies
+        run: composer install --no-interaction --no-progress --prefer-dist --no-dev=false
+      - name: Configure isolated SQLite environment
+        run: |
+          cp .env.example .env
+          sed -i 's/^DB_CONNECTION=.*/DB_CONNECTION=sqlite/' .env
+          sed -i 's/^DB_DATABASE=.*/DB_DATABASE=database\/database.sqlite/' .env
+          touch database/database.sqlite
+          php artisan key:generate --force
+          php artisan migrate --force
+      - name: Run Laravel tests
+        run: php artisan test --colors=never
+
+  chatbot:
+    name: Python chatbot tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: python/chatbot_ai
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: python/chatbot_ai/requirements.txt
+      - name: Install locked-range runtime dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+      - name: Run unittest suite without provider opt-in
+        env:
+          ALLOW_LIVE_PROVIDER_TEST: ''
+        run: python -m unittest discover -s . -p 'test_*.py' -v
+
+  flutter:
+    name: Flutter ${{ matrix.app }} analyze test build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [Admin, Customer, Delivery, Vendor]
+    defaults:
+      run:
+        working-directory: flutter/${{ matrix.app }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.22.1'
+          channel: stable
+          cache: true
+      - name: Install locked Dart dependencies
+        run: flutter pub get --enforce-lockfile
+      - name: Analyze
+        run: flutter analyze
+      - name: Unit and widget tests
+        run: flutter test
+      - name: Release Android build
+        run: flutter build apk --release --dart-define=API_BASE_URL=https://api.example.invalid/api
