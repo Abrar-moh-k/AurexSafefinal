@@ -9,13 +9,12 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from dotenv import load_dotenv
-
-
 def main() -> int:
     if os.getenv("ALLOW_LIVE_PROVIDER_TEST") != "1":
         print("Live provider probe disabled; set ALLOW_LIVE_PROVIDER_TEST=1 only after review.")
         return 2
+    from dotenv import load_dotenv
+
     load_dotenv(Path(__file__).resolve().parent / ".env", override=False)
     base_url = os.getenv("AI_BASE_URL", "").rstrip("/")
     key = os.getenv("AI_API_KEY", "")

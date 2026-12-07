@@ -1,12 +1,12 @@
 import os
 import asyncio
-import httpx
-from dotenv import load_dotenv
-
 async def main():
     if os.getenv("ALLOW_LIVE_PROVIDER_TEST") != "1":
         print("Live provider probe disabled; set ALLOW_LIVE_PROVIDER_TEST=1 only after review.")
         return
+    import httpx
+    from dotenv import load_dotenv
+
     load_dotenv(".env", override=False)
     key = os.getenv("AI_API_KEY", "").strip()
     model = "nvidia/nemotron-3.5-lightning:free"

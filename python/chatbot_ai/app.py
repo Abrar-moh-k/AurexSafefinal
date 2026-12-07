@@ -6,13 +6,14 @@ import logging
 import os
 import re
 import secrets
+import time
 import uuid
 from pathlib import Path
 from typing import Any, Literal
 
 import httpx
 from dotenv import load_dotenv
-from fastapi import FastAPI, Header, HTTPException
+from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, ValidationError
 
@@ -918,6 +919,28 @@ class LLMProvider:
 
 provider = LLMProvider()
 
+_RATE_LIMIT_WINDOW_SECONDS = max(1, int(os.getenv("CHATBOT_RATE_LIMIT_WINDOW_SECONDS", "60")))
+_RATE_LIMIT_MAX_REQUESTS = max(1, int(os.getenv("CHATBOT_RATE_LIMIT_MAX_REQUESTS", "60")))
+_rate_limit_buckets: dict[str, list[float]] = {}
+
+
+def _enforce_rate_limit(request: Request, service_key: str) -> None:
+    """Apply a bounded per-process limit without persisting secrets or payloads."""
+    now = time.monotonic()
+    client_host = request.client.host if request.client is not None else "unknown"
+    bucket_key = f"{client_host}:{service_key[:16]}"
+    recent = [stamp for stamp in _rate_limit_buckets.get(bucket_key, []) if now - stamp < _RATE_LIMIT_WINDOW_SECONDS]
+    if len(recent) >= _RATE_LIMIT_MAX_REQUESTS:
+        _rate_limit_buckets[bucket_key] = recent
+        raise HTTPException(status_code=429, detail="Too many chatbot requests")
+    recent.append(now)
+    _rate_limit_buckets[bucket_key] = recent
+    if len(_rate_limit_buckets) > 1000:
+        stale_before = now - _RATE_LIMIT_WINDOW_SECONDS
+        for key in list(_rate_limit_buckets):
+            if not _rate_limit_buckets[key] or _rate_limit_buckets[key][-1] < stale_before:
+                _rate_limit_buckets.pop(key, None)
+
 
 async def generate_response(payload: RespondRequest) -> RespondResponse:
     provider_response = await provider.respond(payload)
@@ -955,6 +978,7 @@ def _resolve_expected_service_key() -> str:
 @app.post("/v1/chatbot/respond", response_model=RespondResponse)
 @app.post("/v1/chat/respond", response_model=RespondResponse)
 async def respond_endpoint(
+    request: Request,
     payload: RespondRequest,
     x_service_key: str | None = Header(default=None, alias="X-Service-Key"),
     x_user_scope: Scope | None = Header(default=None, alias="X-User-Scope"),
@@ -968,6 +992,8 @@ async def respond_endpoint(
 
     if not provided_key or not secrets.compare_digest(provided_key, expected_key):
         raise HTTPException(status_code=401, detail="Invalid service key")
+
+    _enforce_rate_limit(request, provided_key)
 
     if x_user_scope is not None:
         payload.scope = x_user_scope
