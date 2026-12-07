@@ -3,7 +3,8 @@
 - **تاريخ التسليم:** 2026-12-07
 - **المستودع المعتمد:** https://github.com/Abrar-moh-k/AurexSafefinal
 - **الفرع النهائي المرفوع:** `phase/08-security-regression`
-- **SHA النهائي قبل تقرير التسليم:** `9de7420bf355cd3d4ff9794f5991fe2e3c97971c`
+- **SHA إصلاح المرحلة الثامنة:** `9de7420bf355cd3d4ff9794f5991fe2e3c97971c`
+- **SHA آخر commit للتقرير والتسليم:** `98cc4e7c6607b5cf25c606534a6c4ab9193b386d`
 - **main لم يُعدّل ولم يُدمج أي Pull Request.**
 - **التقييم الواقعي:** `PARTIAL / NOT READY FOR PRODUCTION SIGN-OFF` حتى تُشغّل اختبارات runtime في CI مناسبة.
 
